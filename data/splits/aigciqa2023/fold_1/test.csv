@@ -1,0 +1,481 @@
+sample_id,score,prompt
+aigciqa2023_sample_000213,2.999293667463185,a corgi
+aigciqa2023_sample_000576,2.86169130006044,a corgi
+aigciqa2023_sample_002098,2.6771207446002148,a corgi
+aigciqa2023_sample_001463,3.011153699063405,a corgi
+aigciqa2023_sample_001678,3.31440185314798,a corgi
+aigciqa2023_sample_000815,3.2847451440520796,a corgi
+aigciqa2023_sample_000093,3.1969134389194247,a corgi
+aigciqa2023_sample_000955,3.54101974288875,a corgi
+aigciqa2023_sample_000735,2.6282974091918447,a corgi
+aigciqa2023_sample_001605,2.509219343230225,a corgi
+aigciqa2023_sample_000645,2.7450457697877253,a corgi
+aigciqa2023_sample_001571,2.9629146421197152,a corgi
+aigciqa2023_sample_000933,1.90230924653915,a corgi
+aigciqa2023_sample_001891,2.063573543951785,a corgi
+aigciqa2023_sample_002035,2.24709852983624,a corgi
+aigciqa2023_sample_001198,1.891213440317695,a corgi
+aigciqa2023_sample_002033,3.20447897672314,a corgi
+aigciqa2023_sample_000002,2.716392871228115,a corgi
+aigciqa2023_sample_000280,3.2088760580758247,a corgi
+aigciqa2023_sample_001648,3.23341260110402,a corgi
+aigciqa2023_sample_000058,2.7013037539476255,a corgi
+aigciqa2023_sample_000504,2.59183107884383,a corgi
+aigciqa2023_sample_000729,2.5247821043057153,a corgi
+aigciqa2023_sample_000881,2.96267532120071,a corgi
+aigciqa2023_sample_001923,2.8933064649983,a book cover
+aigciqa2023_sample_000776,2.572758955551765,a book cover
+aigciqa2023_sample_001286,2.5771440483573747,a book cover
+aigciqa2023_sample_000382,3.1397020224149697,a book cover
+aigciqa2023_sample_002334,2.5833336074726048,a book cover
+aigciqa2023_sample_000221,2.81263940264655,a book cover
+aigciqa2023_sample_002215,2.9749593039884004,a book cover
+aigciqa2023_sample_000277,2.18969232353802,a book cover
+aigciqa2023_sample_002163,2.6455798276955402,a book cover
+aigciqa2023_sample_000681,2.5252505623054997,a book cover
+aigciqa2023_sample_000075,2.416264505550255,a book cover
+aigciqa2023_sample_000117,2.629528071416725,a book cover
+aigciqa2023_sample_002095,2.75023637176325,a book cover
+aigciqa2023_sample_001473,2.307990400362765,a book cover
+aigciqa2023_sample_001595,2.63034250265137,a book cover
+aigciqa2023_sample_000310,3.0293854488516345,a book cover
+aigciqa2023_sample_001057,2.966967833887505,a book cover
+aigciqa2023_sample_000900,2.5157591751158654,a book cover
+aigciqa2023_sample_001601,2.2193653982788195,a book cover
+aigciqa2023_sample_002290,3.067581887115445,a book cover
+aigciqa2023_sample_001184,2.6753367447501204,a book cover
+aigciqa2023_sample_001379,2.48117362207607,a book cover
+aigciqa2023_sample_000671,2.49215630964798,a book cover
+aigciqa2023_sample_000284,2.7468167443569547,a book cover
+aigciqa2023_sample_001593,2.952867245500515,A red bus is driving on the road
+aigciqa2023_sample_001290,3.127959462629175,A red bus is driving on the road
+aigciqa2023_sample_002379,2.2060372637179846,A red bus is driving on the road
+aigciqa2023_sample_002227,3.1301673260541802,A red bus is driving on the road
+aigciqa2023_sample_000003,3.13739209874511,A red bus is driving on the road
+aigciqa2023_sample_000303,3.12590657003493,A red bus is driving on the road
+aigciqa2023_sample_000907,2.828041882152385,A red bus is driving on the road
+aigciqa2023_sample_001281,2.8994509580612347,A red bus is driving on the road
+aigciqa2023_sample_000981,2.9182248938900504,A red bus is driving on the road
+aigciqa2023_sample_002246,2.71238824376266,A red bus is driving on the road
+aigciqa2023_sample_000427,3.0538349005821446,A red bus is driving on the road
+aigciqa2023_sample_000997,2.936930490523715,A red bus is driving on the road
+aigciqa2023_sample_001125,2.81380423563601,A red bus is driving on the road
+aigciqa2023_sample_001577,2.4497023403584253,A red bus is driving on the road
+aigciqa2023_sample_000309,1.9581308466012295,A red bus is driving on the road
+aigciqa2023_sample_001987,2.05425979793492,A red bus is driving on the road
+aigciqa2023_sample_002180,2.8481947230448403,A red bus is driving on the road
+aigciqa2023_sample_001192,2.95674181643866,A red bus is driving on the road
+aigciqa2023_sample_002162,2.1542194542070146,A red bus is driving on the road
+aigciqa2023_sample_001867,3.3631043037521002,A red bus is driving on the road
+aigciqa2023_sample_001188,2.859227604596935,A red bus is driving on the road
+aigciqa2023_sample_002310,2.656478505602795,A red bus is driving on the road
+aigciqa2023_sample_001301,3.17614648813451,A red bus is driving on the road
+aigciqa2023_sample_001228,2.5429174267869397,A red bus is driving on the road
+aigciqa2023_sample_000778,2.72656626756145,A bowl of Chicken Pho
+aigciqa2023_sample_002055,2.86488456144499,A bowl of Chicken Pho
+aigciqa2023_sample_000291,2.894353598605835,A bowl of Chicken Pho
+aigciqa2023_sample_001230,2.8441084931492897,A bowl of Chicken Pho
+aigciqa2023_sample_001124,3.0099834108747796,A bowl of Chicken Pho
+aigciqa2023_sample_002142,2.741656108525405,A bowl of Chicken Pho
+aigciqa2023_sample_002232,2.9804858752908654,A bowl of Chicken Pho
+aigciqa2023_sample_002296,3.010887691624205,A bowl of Chicken Pho
+aigciqa2023_sample_001267,2.4155084354038845,A bowl of Chicken Pho
+aigciqa2023_sample_002311,2.5877274693790246,A bowl of Chicken Pho
+aigciqa2023_sample_001241,2.330781521373265,A bowl of Chicken Pho
+aigciqa2023_sample_001560,2.59561214419062,A bowl of Chicken Pho
+aigciqa2023_sample_001036,2.2147699666921348,A bowl of Chicken Pho
+aigciqa2023_sample_000704,2.095506506726675,A bowl of Chicken Pho
+aigciqa2023_sample_001802,2.277975649581715,A bowl of Chicken Pho
+aigciqa2023_sample_000547,2.323527583366775,A bowl of Chicken Pho
+aigciqa2023_sample_000750,2.56619096097443,A bowl of Chicken Pho
+aigciqa2023_sample_000950,2.8049056319634302,A bowl of Chicken Pho
+aigciqa2023_sample_001810,2.6768176452027252,A bowl of Chicken Pho
+aigciqa2023_sample_000414,2.7882319150051598,A bowl of Chicken Pho
+aigciqa2023_sample_001591,2.5934354067109497,A bowl of Chicken Pho
+aigciqa2023_sample_000330,2.85197701560765,A bowl of Chicken Pho
+aigciqa2023_sample_000336,1.7295290445556,A bowl of Chicken Pho
+aigciqa2023_sample_002314,2.6304097386160104,A bowl of Chicken Pho
+aigciqa2023_sample_001784,2.027249916732675,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_001491,2.34219848055949,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_001711,2.00691654996276,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_000437,2.2948878860686053,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_001813,2.654769295268595,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_001848,3.2717335085097754,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_001798,3.1003565849263297,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_000816,3.001214021095315,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_002359,1.8143157993005348,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_001721,1.741098817257865,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_000523,2.06132743365405,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_000083,1.798773408432205,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_001488,1.991987536397055,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_002061,1.69858209468113,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_001596,1.849288202081725,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_001514,1.95412383375981,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_001087,2.1525061717563445,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_000379,2.6743902281098952,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_000823,2.2024007260423595,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_000357,2.3275640727127547,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_002205,2.145112451535895,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_001129,2.3464297850105003,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_000646,2.08791502483037,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_000343,2.13445641534112,a grandmother reading a book to her grandson and granddaughter
+aigciqa2023_sample_002179,2.614054429031235,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_001907,2.525319815712885,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_000494,1.9504669265818044,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_002018,2.294248128821915,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_000443,2.3630980232712853,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_000581,2.53619837543663,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_002082,2.50328836189666,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_001059,2.636693214643095,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_001667,2.15091066341874,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_000381,1.9210658145429598,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_002366,2.1998687205404,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_000045,2.0138865893208897,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_001588,2.181595196307205,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_000461,2.080273391494495,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_000942,2.13953333985129,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_002261,2.3753249718062,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_000834,1.9642957911398196,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_002242,2.2877502832932746,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_001401,1.974816081427545,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_001287,2.465511725854595,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_001558,2.351463209492275,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_000507,2.7314322023137,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_001955,2.22636816345617,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_000732,2.108544751897105,a blue semi-truck and its trailer jumping over a row of motorcycles. there are metal ramps on either side of the motorcycles.
+aigciqa2023_sample_001535,2.1466205296316345,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_000157,2.41714420902147,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_000216,2.440884416072755,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_001537,2.662877194214905,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_002143,2.224079555989825,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_000533,2.321224422138355,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_000902,2.72590619186012,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_001860,2.594738742368925,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_000677,2.0634821253739997,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_002132,2.001194419530325,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_001332,2.1775143085619293,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_002378,2.10282064086143,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_000256,1.99054604407774,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_001906,2.240452819107755,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_000421,2.0308757082778546,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_000643,1.8179914837417348,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_001279,2.045193858780325,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_001589,2.4685418361321148,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_000658,2.429222404072485,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_001556,2.9873174533426248,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_000349,2.643428354572435,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_000745,2.308423426991815,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_001440,2.320949285446285,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_001575,2.588764113872995,a pineapple with one beer to its left and two beers on its right
+aigciqa2023_sample_002342,2.9102041434991497,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_000030,3.01742202108527,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_002057,2.884308260977035,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_002155,2.8904586406156003,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_001727,3.30489315047454,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_000752,2.83776000286905,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_002390,3.2929477583293396,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_000583,2.6383604191273347,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_001250,2.4909595132217848,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_002306,3.19601736832742,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_000313,2.560811482899465,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_002339,2.428333389922775,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_000400,2.48472442752682,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_001325,2.694148096174185,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_001687,2.9128237013223246,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_001438,2.5873508406655747,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_000765,3.2629682644762803,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_000285,2.22226283105917,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_000094,3.3849956748747703,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_000386,2.79745982881884,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_000245,2.9803690717396596,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_001682,3.2387880358308947,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_001883,2.250706316621315,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_000685,3.264125742235145,a large white yacht in a calm bay on a sunny day
+aigciqa2023_sample_002250,2.650500406682405,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_001530,2.20578561726548,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_001980,2.1640022626242352,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_001311,2.51143744624504,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_001818,2.3963107667784,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_002156,3.025494915549975,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_000122,2.9260898400096997,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_000836,2.6060263346277353,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_002151,2.235927504201705,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_001976,2.15904605444702,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_000097,2.122850802688755,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_001821,2.367847211158655,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_001689,2.51720963895326,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_002088,1.9130734545600145,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_000636,2.269120327507245,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_000189,2.4396397274593653,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_000771,2.574015208646445,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_002358,2.2491388718282703,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_001794,2.7782097634994454,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_001456,2.46439061273878,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_001917,2.646796691617665,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_001743,2.59315571005242,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_000660,2.6218926180110746,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_002041,2.5397301760089452,a kids' book cover with an illustration of white dog driving a red pickup truck
+aigciqa2023_sample_001920,2.8548648916670247,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_002036,2.88361507575766,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_000217,2.87225339526227,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_002147,2.82793149688782,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_001276,2.8258538134563698,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_001212,3.05000736913017,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_000678,3.3847629175698453,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_002202,3.30894969540796,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_001880,2.5834658839929054,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_000679,2.5204733354167197,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_000703,2.485417455795455,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_001594,2.25102109909689,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_002380,2.6620242357623796,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_000788,2.4338454769978197,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_000866,2.4553366521797546,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_002197,2.47061103297406,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_000676,3.00530198252553,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_000773,2.92899846331581,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_001069,2.6112227839174,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_000456,2.778026185661525,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_000037,2.873927088794,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_001066,2.7059939322082998,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_001336,2.071369569920765,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_001504,2.7579440657810252,A bare kitchen has wood cabinets and white appliances
+aigciqa2023_sample_001430,3.159826751954125,A blue colored dog
+aigciqa2023_sample_001004,2.97209260314911,A blue colored dog
+aigciqa2023_sample_001548,2.548938871333925,A blue colored dog
+aigciqa2023_sample_000306,2.30710340671645,A blue colored dog
+aigciqa2023_sample_000048,2.51802596568502,A blue colored dog
+aigciqa2023_sample_000780,2.41065241409865,A blue colored dog
+aigciqa2023_sample_002186,2.0815042283514353,A blue colored dog
+aigciqa2023_sample_001005,2.09956737549079,A blue colored dog
+aigciqa2023_sample_001403,3.2217518676380847,A blue colored dog
+aigciqa2023_sample_000831,2.56305277370527,A blue colored dog
+aigciqa2023_sample_001012,2.7226793410662653,A blue colored dog
+aigciqa2023_sample_002126,1.985893313096525,A blue colored dog
+aigciqa2023_sample_001603,2.175274098068825,A blue colored dog
+aigciqa2023_sample_000472,2.394447895944225,A blue colored dog
+aigciqa2023_sample_001384,2.258234688752985,A blue colored dog
+aigciqa2023_sample_001367,2.164872098064155,A blue colored dog
+aigciqa2023_sample_002120,2.857806827343965,A blue colored dog
+aigciqa2023_sample_000832,3.12522418329146,A blue colored dog
+aigciqa2023_sample_001557,2.27344115201039,A blue colored dog
+aigciqa2023_sample_001872,2.79661180971316,A blue colored dog
+aigciqa2023_sample_000876,2.945888792745185,A blue colored dog
+aigciqa2023_sample_000105,1.870664018482825,A blue colored dog
+aigciqa2023_sample_002053,3.251606985625235,A blue colored dog
+aigciqa2023_sample_000477,2.9137802228382,A blue colored dog
+aigciqa2023_sample_000397,2.644890546419345,A photo of a panda made of water.
+aigciqa2023_sample_001587,2.51130701767927,A photo of a panda made of water.
+aigciqa2023_sample_000169,2.32485818047523,A photo of a panda made of water.
+aigciqa2023_sample_001152,2.34948614664126,A photo of a panda made of water.
+aigciqa2023_sample_000132,2.743091557524005,A photo of a panda made of water.
+aigciqa2023_sample_002073,2.95262617730834,A photo of a panda made of water.
+aigciqa2023_sample_000984,2.8025082296910995,A photo of a panda made of water.
+aigciqa2023_sample_000365,2.3568905530284043,A photo of a panda made of water.
+aigciqa2023_sample_000228,1.99616149749797,A photo of a panda made of water.
+aigciqa2023_sample_000401,2.38037185457625,A photo of a panda made of water.
+aigciqa2023_sample_000190,2.488061498988345,A photo of a panda made of water.
+aigciqa2023_sample_001284,2.04066137863506,A photo of a panda made of water.
+aigciqa2023_sample_000874,2.234741132282665,A photo of a panda made of water.
+aigciqa2023_sample_002355,2.229979559071045,A photo of a panda made of water.
+aigciqa2023_sample_000451,1.790839939613015,A photo of a panda made of water.
+aigciqa2023_sample_001936,1.859511456153625,A photo of a panda made of water.
+aigciqa2023_sample_000074,2.4084433649419603,A photo of a panda made of water.
+aigciqa2023_sample_002038,2.75275889047081,A photo of a panda made of water.
+aigciqa2023_sample_001674,2.138446839785625,A photo of a panda made of water.
+aigciqa2023_sample_000186,2.03830228092765,A photo of a panda made of water.
+aigciqa2023_sample_000485,1.9752508690449648,A photo of a panda made of water.
+aigciqa2023_sample_001263,2.5621683849732904,A photo of a panda made of water.
+aigciqa2023_sample_001159,2.182290662781055,A photo of a panda made of water.
+aigciqa2023_sample_001895,2.1695714103387447,A photo of a panda made of water.
+aigciqa2023_sample_000377,2.9367228735465103,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_001876,2.819730518985085,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_000159,2.22962791968495,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_000238,2.65271320306357,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_000399,3.151079179113905,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_001355,3.160980710014,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_001582,2.86087272804462,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_001972,2.7211751037245104,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_000808,1.8462380433750045,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_002258,1.77060755769037,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_000572,1.7850223250799249,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_002265,1.91835750254197,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_001341,2.494227941404145,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_000113,2.473854598042875,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_000569,2.33348117613269,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_000102,2.454446767966305,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_002220,2.916422317273315,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_002159,2.5935943442897047,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_000710,2.7919294128538046,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_001856,2.74395989934427,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_000749,2.893550812589095,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_000410,3.0362863714164403,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_001437,3.024095403686945,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_002064,2.5338715195419597,"a portrait of a man wearing sunglasses and a business suit, painting in pop art style"
+aigciqa2023_sample_002037,2.553352997213825,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_002015,2.40405822769725,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_000130,2.632346605288215,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_001220,2.2856998528153,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_000799,2.6477705160848752,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_001638,2.57493648797386,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_000733,2.23439253170629,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_000539,2.53524587998965,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_000842,2.5130020422934454,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_001254,2.36498120258234,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_001268,2.83634557066619,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_000123,2.490360654749545,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_000092,2.6459743375307148,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_001153,2.47541386626045,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_002085,2.5703063476660546,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_000781,2.49058945856748,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_001418,2.762349871818515,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_001990,3.17053397236925,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_001182,2.073128381769965,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_000608,2.631012299007805,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_000853,2.3180238569955,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_000700,2.3230668517325244,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_002332,2.52662026193385,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_000224,2.1588161185375347,a hot air balloon with chameleon logo. the sun is shining and puffy white clouds are in the background.
+aigciqa2023_sample_000598,2.176363167117045,Four cats surrounding a dog
+aigciqa2023_sample_001177,1.780465587812,Four cats surrounding a dog
+aigciqa2023_sample_000604,2.05792759696558,Four cats surrounding a dog
+aigciqa2023_sample_002153,2.126526236625865,Four cats surrounding a dog
+aigciqa2023_sample_000022,2.58079135331292,Four cats surrounding a dog
+aigciqa2023_sample_002062,2.90316055301586,Four cats surrounding a dog
+aigciqa2023_sample_000717,2.0885260298696293,Four cats surrounding a dog
+aigciqa2023_sample_001216,2.694505217895835,Four cats surrounding a dog
+aigciqa2023_sample_001086,2.07935026905932,Four cats surrounding a dog
+aigciqa2023_sample_002236,2.015707479825905,Four cats surrounding a dog
+aigciqa2023_sample_000840,1.872761991050145,Four cats surrounding a dog
+aigciqa2023_sample_000127,2.23014286038658,Four cats surrounding a dog
+aigciqa2023_sample_001986,1.766908227303535,Four cats surrounding a dog
+aigciqa2023_sample_001312,2.0076184119382696,Four cats surrounding a dog
+aigciqa2023_sample_000543,1.801570158667665,Four cats surrounding a dog
+aigciqa2023_sample_000927,2.0418792399613346,Four cats surrounding a dog
+aigciqa2023_sample_001461,2.04221971196319,Four cats surrounding a dog
+aigciqa2023_sample_001774,2.043444075729795,Four cats surrounding a dog
+aigciqa2023_sample_001280,2.3254234774538753,Four cats surrounding a dog
+aigciqa2023_sample_002042,2.2103606675273197,Four cats surrounding a dog
+aigciqa2023_sample_000315,2.4562127638847744,Four cats surrounding a dog
+aigciqa2023_sample_000915,2.3152952037793946,Four cats surrounding a dog
+aigciqa2023_sample_001356,2.07096603615721,Four cats surrounding a dog
+aigciqa2023_sample_001485,2.200949593589265,Four cats surrounding a dog
+aigciqa2023_sample_001315,2.0589899472450703,ten red apples
+aigciqa2023_sample_001852,2.63310800891173,ten red apples
+aigciqa2023_sample_000730,2.298254325187065,ten red apples
+aigciqa2023_sample_001670,2.0371690877455153,ten red apples
+aigciqa2023_sample_001585,2.632955006557695,ten red apples
+aigciqa2023_sample_001550,2.78325325692609,ten red apples
+aigciqa2023_sample_000528,2.5280327650337897,ten red apples
+aigciqa2023_sample_000699,2.762461562720505,ten red apples
+aigciqa2023_sample_001827,2.61085332635709,ten red apples
+aigciqa2023_sample_000040,1.715263059048075,ten red apples
+aigciqa2023_sample_001398,2.22658475362758,ten red apples
+aigciqa2023_sample_001875,2.6126913626978947,ten red apples
+aigciqa2023_sample_001468,2.099427392136505,ten red apples
+aigciqa2023_sample_000784,1.656525130241055,ten red apples
+aigciqa2023_sample_002295,2.1889687744866646,ten red apples
+aigciqa2023_sample_000868,2.2927909826009247,ten red apples
+aigciqa2023_sample_002083,2.41298172309135,ten red apples
+aigciqa2023_sample_001154,2.858992262109805,ten red apples
+aigciqa2023_sample_000110,2.7274950212904905,ten red apples
+aigciqa2023_sample_001172,2.45983655741878,ten red apples
+aigciqa2023_sample_000812,2.322132986985985,ten red apples
+aigciqa2023_sample_001833,2.42945770547011,ten red apples
+aigciqa2023_sample_002072,2.5527050022776097,ten red apples
+aigciqa2023_sample_001020,2.76499139365997,ten red apples
+aigciqa2023_sample_000140,2.480107570201175,Times Square with thousands of dogs running around
+aigciqa2023_sample_000412,2.014380688206375,Times Square with thousands of dogs running around
+aigciqa2023_sample_001424,2.68970901282298,Times Square with thousands of dogs running around
+aigciqa2023_sample_001873,2.3879032104610802,Times Square with thousands of dogs running around
+aigciqa2023_sample_000468,2.080253567062395,Times Square with thousands of dogs running around
+aigciqa2023_sample_001010,2.5570764186850954,Times Square with thousands of dogs running around
+aigciqa2023_sample_000302,2.622677592441115,Times Square with thousands of dogs running around
+aigciqa2023_sample_001472,2.6623884190427347,Times Square with thousands of dogs running around
+aigciqa2023_sample_000666,1.9400225280049548,Times Square with thousands of dogs running around
+aigciqa2023_sample_000651,1.9251664438758551,Times Square with thousands of dogs running around
+aigciqa2023_sample_001158,2.227234773752215,Times Square with thousands of dogs running around
+aigciqa2023_sample_002200,1.8731966121261145,Times Square with thousands of dogs running around
+aigciqa2023_sample_002104,2.30653154720197,Times Square with thousands of dogs running around
+aigciqa2023_sample_000542,2.2610490736752644,Times Square with thousands of dogs running around
+aigciqa2023_sample_002208,2.44039582309126,Times Square with thousands of dogs running around
+aigciqa2023_sample_000107,2.1267143226445953,Times Square with thousands of dogs running around
+aigciqa2023_sample_001996,2.4956238289705097,Times Square with thousands of dogs running around
+aigciqa2023_sample_001203,2.24009356052867,Times Square with thousands of dogs running around
+aigciqa2023_sample_000198,2.5779395453730296,Times Square with thousands of dogs running around
+aigciqa2023_sample_002228,2.60277534575081,Times Square with thousands of dogs running around
+aigciqa2023_sample_001686,2.2713819971042146,Times Square with thousands of dogs running around
+aigciqa2023_sample_001628,2.40553608771989,Times Square with thousands of dogs running around
+aigciqa2023_sample_000361,2.0421497959712203,Times Square with thousands of dogs running around
+aigciqa2023_sample_001725,2.736762487036095,Times Square with thousands of dogs running around
+aigciqa2023_sample_001684,2.1492435257985396,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_002381,2.7212553931482253,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_001850,2.7994346628003197,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_002127,2.483306169983075,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_002216,2.9250705427777195,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_001075,3.2004116340042947,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_002091,2.82754617493861,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_001566,2.7899722644085303,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_001708,2.274003415341675,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_001173,2.0810981416007897,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_000929,2.1085517061885244,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_002292,1.95778852872559,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_001252,2.2789730527313394,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_001236,2.088127124790835,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_000259,1.6949633197139948,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_002372,2.003540445612855,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_002324,3.0019929040136,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_001483,2.5832005303038095,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_000057,3.0521384785025045,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_002286,1.9029263404587198,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_001112,2.62621531990831,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_002203,2.694416012934175,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_000073,2.78170347907439,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_002164,2.411993222669055,an overhead view of a pickup truck with boxes in its flatbed
+aigciqa2023_sample_002068,2.253470540694495,a closet without clothes
+aigciqa2023_sample_002193,2.020726924874035,a closet without clothes
+aigciqa2023_sample_000873,2.12955624824361,a closet without clothes
+aigciqa2023_sample_002063,1.64807738142695,a closet without clothes
+aigciqa2023_sample_000905,3.0580161897712097,a closet without clothes
+aigciqa2023_sample_000653,2.6359427814298297,a closet without clothes
+aigciqa2023_sample_001746,2.5835185910478797,a closet without clothes
+aigciqa2023_sample_001655,3.2113475402722798,a closet without clothes
+aigciqa2023_sample_000366,2.1843669199845195,a closet without clothes
+aigciqa2023_sample_001369,2.5660697996674253,a closet without clothes
+aigciqa2023_sample_000869,2.1685527111974197,a closet without clothes
+aigciqa2023_sample_001702,2.123366821604685,a closet without clothes
+aigciqa2023_sample_002264,1.6223320241133448,a closet without clothes
+aigciqa2023_sample_000721,2.106790027800395,a closet without clothes
+aigciqa2023_sample_001894,2.0030910213663096,a closet without clothes
+aigciqa2023_sample_001354,2.0041374762195048,a closet without clothes
+aigciqa2023_sample_001450,2.22532523254152,a closet without clothes
+aigciqa2023_sample_000286,2.112770258973065,a closet without clothes
+aigciqa2023_sample_001257,1.9008476690940945,a closet without clothes
+aigciqa2023_sample_001567,1.9261418932236951,a closet without clothes
+aigciqa2023_sample_002016,2.0820553344078947,a closet without clothes
+aigciqa2023_sample_000650,2.024989610897245,a closet without clothes
+aigciqa2023_sample_002374,2.382209337503845,a closet without clothes
+aigciqa2023_sample_000767,1.6940211485232402,a closet without clothes
+aigciqa2023_sample_001997,2.28957825582824,a plate that has no bananas on it. there is a glass without orange juice next to it.
+aigciqa2023_sample_002029,2.287906148863475,a plate that has no bananas on it. there is a glass without orange juice next to it.
+aigciqa2023_sample_000015,2.603132674244195,a plate that has no bananas on it. there is a glass without orange juice next to it.
+aigciqa2023_sample_001952,2.359720873798545,a plate that has no bananas on it. there is a glass without orange juice next to it.
+aigciqa2023_sample_002146,1.8911411678632095,a plate that has no bananas on it. there is a glass without orange juice next to it.
+aigciqa2023_sample_001929,2.02716248458305,a plate that has no bananas on it. there is a glass without orange juice next to it.
+aigciqa2023_sample_000532,2.3085163808751448,a plate that has no bananas on it. there is a glass without orange juice next to it.
+aigciqa2023_sample_001404,2.110795934026855,a plate that has no bananas on it. there is a glass without orange juice next to it.
+aigciqa2023_sample_000525,2.086919574797725,a plate that has no bananas on it. there is a glass without orange juice next to it.
+aigciqa2023_sample_000501,2.1720539189211947,a plate that has no bananas on it. there is a glass without orange juice next to it.
+aigciqa2023_sample_002026,2.00805194500997,a plate that has no bananas on it. there is a glass without orange juice next to it.
+aigciqa2023_sample_000854,2.161631849927825,a plate that has no bananas on it. there is a glass without orange juice next to it.
+aigciqa2023_sample_001462,1.75890396723296,a plate that has no bananas on it. there is a glass without orange juice next to it.
+aigciqa2023_sample_001157,1.5961240797323102,a plate that has no bananas on it. there is a glass without orange juice next to it.
+aigciqa2023_sample_000453,1.8858001910845297,a plate that has no bananas on it. there is a glass without orange juice next to it.
+aigciqa2023_sample_001376,1.7044328594584646,a plate that has no bananas on it. there is a glass without orange juice next to it.
+aigciqa2023_sample_001365,2.37333984589923,a plate that has no bananas on it. there is a glass without orange juice next to it.
+aigciqa2023_sample_001251,2.3501670905285894,a plate that has no bananas on it. there is a glass without orange juice next to it.
+aigciqa2023_sample_000214,1.81008045890853,a plate that has no bananas on it. there is a glass without orange juice next to it.
+aigciqa2023_sample_000864,2.552848661651475,a plate that has no bananas on it. there is a glass without orange juice next to it.
+aigciqa2023_sample_001047,2.27023474654416,a plate that has no bananas on it. there is a glass without orange juice next to it.
+aigciqa2023_sample_000797,2.1466032784787195,a plate that has no bananas on it. there is a glass without orange juice next to it.
+aigciqa2023_sample_001382,2.18242196226559,a plate that has no bananas on it. there is a glass without orange juice next to it.
+aigciqa2023_sample_000922,2.094702602644725,a plate that has no bananas on it. there is a glass without orange juice next to it.

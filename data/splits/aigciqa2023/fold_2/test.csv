@@ -1,0 +1,481 @@
+sample_id,score,prompt
+aigciqa2023_sample_002001,2.5723957831699753,a boat in the canals of venice
+aigciqa2023_sample_002130,2.41161656715565,a boat in the canals of venice
+aigciqa2023_sample_000202,2.523116353003095,a boat in the canals of venice
+aigciqa2023_sample_000018,2.80252446954194,a boat in the canals of venice
+aigciqa2023_sample_002273,2.790678673190275,a boat in the canals of venice
+aigciqa2023_sample_002285,3.0412655589796698,a boat in the canals of venice
+aigciqa2023_sample_002305,2.962806172293855,a boat in the canals of venice
+aigciqa2023_sample_002066,2.6201039698012702,a boat in the canals of venice
+aigciqa2023_sample_001262,2.2608299546083948,a boat in the canals of venice
+aigciqa2023_sample_000046,2.4981501836591997,a boat in the canals of venice
+aigciqa2023_sample_000928,2.376794657782415,a boat in the canals of venice
+aigciqa2023_sample_001672,2.56345940715236,a boat in the canals of venice
+aigciqa2023_sample_000249,2.2709245624933,a boat in the canals of venice
+aigciqa2023_sample_000464,2.6559220328246096,a boat in the canals of venice
+aigciqa2023_sample_001040,2.96988046870727,a boat in the canals of venice
+aigciqa2023_sample_001197,2.561707502259845,a boat in the canals of venice
+aigciqa2023_sample_000150,2.7559353108386153,a boat in the canals of venice
+aigciqa2023_sample_001499,2.800935818118485,a boat in the canals of venice
+aigciqa2023_sample_002344,2.78562633905839,a boat in the canals of venice
+aigciqa2023_sample_000895,2.5603342158569404,a boat in the canals of venice
+aigciqa2023_sample_000614,2.75928583531744,a boat in the canals of venice
+aigciqa2023_sample_000619,2.3193552174365095,a boat in the canals of venice
+aigciqa2023_sample_002122,2.7679932412072,a boat in the canals of venice
+aigciqa2023_sample_001940,3.31889189718157,a boat in the canals of venice
+aigciqa2023_sample_000949,2.041861373190165,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_000555,1.985602210521825,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_001970,2.064855958815515,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_000965,2.42709981249344,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_001408,2.124480883203975,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_001946,2.087747855181435,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_000124,2.10763954636539,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_000028,2.065508721370645,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_000674,1.9095332239629645,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_000457,2.16956844311538,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_001063,1.888014040368795,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_000109,1.9809887659519696,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_001253,1.9884675758057548,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_000402,1.9202697114930949,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_000106,1.842732313245955,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_000061,1.9415056485841196,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_001001,2.073262601642855,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_000906,2.45837113449338,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_001644,2.09046708925439,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_001651,2.06951545075928,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_001647,2.168012027692825,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_000082,2.42545492025737,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_001044,1.7210595474111252,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_000897,2.239118852004035,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.
+aigciqa2023_sample_002140,2.675312407047615,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_000029,2.0761710910726046,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_000611,2.649185425542415,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_000149,2.307577069853465,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_000324,2.975169039972,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_001659,2.963273085225935,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_001233,3.064046275255325,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_001808,2.7204108381102348,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_000175,1.9794417215305895,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_000725,1.95762746529871,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_000642,2.0122879951683346,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_001285,2.179583196147175,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_002367,2.21823619619679,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_002168,2.69702926657423,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_000047,2.06857778062122,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_000573,2.460396235722695,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_000120,2.4215282930069595,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_001994,2.309560131522065,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_001261,2.17539029291004,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_001961,2.719813374909945,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_001967,2.655561765342645,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_000801,2.7893436810372303,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_000178,2.5162295001623347,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_001024,1.9829660112123395,a tree reflected in the sunroof of a blue car
+aigciqa2023_sample_000529,2.32706039816258,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_000672,2.7115720592030703,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_001340,2.2658866824115202,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_000740,2.69501917548487,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_001211,2.3777317369951896,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_001330,2.0431230176742248,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_001853,2.59154525135742,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_002167,2.641436470785475,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_000849,1.835945799330515,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_001346,1.9680321309405948,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_002222,1.8193772400710895,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_001941,2.03346212566725,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_000125,1.85901064366975,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_001868,1.77254350469493,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_000663,1.7787622249351696,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_000044,2.0483104970358603,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_000062,2.10443405765732,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_000518,2.153385137537385,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_000039,2.15790029964329,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_001051,1.97046518453167,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_001706,1.986341426652015,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_001162,2.322515906546215,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_000544,2.4155651992094347,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_001496,2.4533276679918,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like colorful macarons. All of the macarons are wearing cowboy hats."
+aigciqa2023_sample_001308,2.926105817834095,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_002243,2.9107367317001405,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_002194,3.06781475594214,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_000444,2.67592895805217,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_001610,2.95465637130134,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_000099,2.566512796979425,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_002116,3.27088072389568,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_002327,3.09048288137788,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_000495,2.302059472210965,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_001385,2.2956176320696695,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_000223,2.2389508076176945,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_001195,2.3596198968656497,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_001652,2.03675849775482,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_000025,2.131720369360515,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_001100,1.914771402875115,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_000438,2.06627942074539,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_002362,2.820156769872915,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_000483,2.88829503935351,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_001555,2.5963273908377147,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_001800,3.3591415933953153,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_000938,3.10217441551488,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_000064,2.5862202438925452,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_001828,2.5320251201404447,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_001840,2.710491264344155,A cozy living room with a painting of a corgi on the wall above a couch and a round coffee table in front of a couch and a vase of flowers on a coffee table
+aigciqa2023_sample_001337,2.7887461336997,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_002397,2.9327605750840946,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_000580,2.979483852563165,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_000135,3.20985838153272,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_002377,3.1025969261707704,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_001602,3.031489737350545,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_002056,2.8720304857388053,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_001690,2.9008001433306845,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_000354,3.186288131719755,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_001121,2.76160634698157,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_000482,2.651035106396995,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_000606,2.7245293100700247,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_000540,2.5402865461790802,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_000033,2.66044137006394,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_002198,2.194251246689895,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_001148,2.5518192130405004,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_002201,2.502690318063525,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_000847,2.381998731112985,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_000006,3.2059128225900353,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_002046,3.14168981129604,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_000237,2.846548440279895,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_001988,3.0783655544473696,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_000085,2.3656893864895197,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_001789,2.984542329135085,Snow mountain and tree reflection in the lake
+aigciqa2023_sample_001294,2.58355284308721,a library filled with kids reading books
+aigciqa2023_sample_002267,2.5667841336001853,a library filled with kids reading books
+aigciqa2023_sample_002321,2.3245994581503444,a library filled with kids reading books
+aigciqa2023_sample_000434,2.89140118106971,a library filled with kids reading books
+aigciqa2023_sample_001512,2.1957786739721,a library filled with kids reading books
+aigciqa2023_sample_001817,2.64679132611558,a library filled with kids reading books
+aigciqa2023_sample_001615,2.59146912980488,a library filled with kids reading books
+aigciqa2023_sample_000889,2.7141624684338153,a library filled with kids reading books
+aigciqa2023_sample_000862,2.15403368347553,a library filled with kids reading books
+aigciqa2023_sample_002328,2.398213958909235,a library filled with kids reading books
+aigciqa2023_sample_001864,1.9016448708258649,a library filled with kids reading books
+aigciqa2023_sample_001222,2.26648326933207,a library filled with kids reading books
+aigciqa2023_sample_000804,2.642068099919575,a library filled with kids reading books
+aigciqa2023_sample_002081,2.431885340013785,a library filled with kids reading books
+aigciqa2023_sample_002108,2.49265582777085,a library filled with kids reading books
+aigciqa2023_sample_000570,2.25435223205853,a library filled with kids reading books
+aigciqa2023_sample_001624,2.9801692596861002,a library filled with kids reading books
+aigciqa2023_sample_001960,3.0769834540822547,a library filled with kids reading books
+aigciqa2023_sample_000156,2.8752274228913297,a library filled with kids reading books
+aigciqa2023_sample_001009,2.619530516905665,a library filled with kids reading books
+aigciqa2023_sample_001013,2.5300960270662904,a library filled with kids reading books
+aigciqa2023_sample_000290,1.882339601784665,a library filled with kids reading books
+aigciqa2023_sample_000691,2.116911394652235,a library filled with kids reading books
+aigciqa2023_sample_002235,2.333545964691085,a library filled with kids reading books
+aigciqa2023_sample_000319,2.512402341796385,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_001926,2.414400053045775,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_001101,2.7474349123658004,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_001713,2.394659796378065,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_000351,2.40290626589522,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_001389,2.29235373272443,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_002239,2.426264789153865,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_000373,2.27858412948866,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_001922,2.066041984775125,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_001324,2.172579073316175,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_000552,2.108572930510065,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_002097,2.0642887973025252,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_002229,1.9317695653957045,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_000886,1.88188265223372,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_001244,1.9987942862463346,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_001333,2.267240604853525,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_000940,2.6443181759170447,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_002323,2.03331555904977,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_001948,1.7219193686876348,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_000289,2.553978895080935,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_000654,1.892679669435515,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_002005,2.1803879882573654,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_001508,2.4039782130564897,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_001645,2.273385275435215,A bowl of soup that looks like a monster with tofu says deep learning
+aigciqa2023_sample_001282,2.2339679162590302,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_000901,2.550104494518335,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_002297,2.348432683217355,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_001507,2.2812632523580896,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_001736,2.20419131933212,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_001705,2.5872694960853897,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_000276,2.425199689076775,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_000824,2.3231711280762743,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_001054,2.141605172457475,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_000689,2.06776639585991,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_000278,2.0767950100950747,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_000288,2.158046321099965,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_001046,2.190344184030185,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_002157,2.0603231089817102,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_001328,2.0925592344990447,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_001238,2.19673150732081,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_000662,2.289152100604375,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_000726,2.1930563328590797,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_000916,2.014835412426535,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_000926,2.48382573569056,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_001055,2.22667591593711,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_001921,2.417361694066175,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_000754,2.4197740065548996,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_001229,2.596365125645085,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.
+aigciqa2023_sample_000622,2.6543909850544,A spaceship made of cardboard.
+aigciqa2023_sample_000449,3.06297482862762,A spaceship made of cardboard.
+aigciqa2023_sample_000977,2.747128885217215,A spaceship made of cardboard.
+aigciqa2023_sample_001835,3.19482025965026,A spaceship made of cardboard.
+aigciqa2023_sample_000096,2.3014776654441,A spaceship made of cardboard.
+aigciqa2023_sample_000394,2.8477746770407952,A spaceship made of cardboard.
+aigciqa2023_sample_001998,3.36604058512667,A spaceship made of cardboard.
+aigciqa2023_sample_000826,2.76152283317983,A spaceship made of cardboard.
+aigciqa2023_sample_001137,2.12751373922061,A spaceship made of cardboard.
+aigciqa2023_sample_000918,1.9740063534939751,A spaceship made of cardboard.
+aigciqa2023_sample_000945,1.9820459350431399,A spaceship made of cardboard.
+aigciqa2023_sample_000084,1.92695240410413,A spaceship made of cardboard.
+aigciqa2023_sample_000805,2.478198752558225,A spaceship made of cardboard.
+aigciqa2023_sample_001745,2.2004996451769845,A spaceship made of cardboard.
+aigciqa2023_sample_001319,2.541489688653055,A spaceship made of cardboard.
+aigciqa2023_sample_000167,2.022530531492865,A spaceship made of cardboard.
+aigciqa2023_sample_000698,2.110685510234085,A spaceship made of cardboard.
+aigciqa2023_sample_002307,3.3094538944954053,A spaceship made of cardboard.
+aigciqa2023_sample_001749,2.40212166728381,A spaceship made of cardboard.
+aigciqa2023_sample_000811,2.94492135594992,A spaceship made of cardboard.
+aigciqa2023_sample_001776,2.065755861315415,A spaceship made of cardboard.
+aigciqa2023_sample_001985,2.5974996210105648,A spaceship made of cardboard.
+aigciqa2023_sample_000822,1.908514121422815,A spaceship made of cardboard.
+aigciqa2023_sample_001085,2.0470366656411696,A spaceship made of cardboard.
+aigciqa2023_sample_000248,2.41966947221057,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_000499,2.3112580457929397,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_001924,2.35660402144754,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_001131,2.31727274200932,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_000903,2.0991863442638046,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_001634,3.111596162764105,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_000711,2.8021332857145347,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_001893,2.50455547898907,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_000690,1.9439693871686246,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_001614,2.1147468577254998,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_001186,2.4677615742899253,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_001392,2.2289302609197152,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_000728,2.55995914900516,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_000833,2.0620538139950852,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_001331,2.08212525273478,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_001534,2.18597415682328,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_000206,2.49003419254295,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_000005,1.8638098825821245,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_000488,2.493095383698835,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_000389,2.3847497209242547,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_002240,2.10207951751123,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_001882,2.34830723682001,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_001934,2.3261572925485,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_000210,2.3476322891372052,"an emoji of a baby penguin wearing a blue hat, red gloves, green shirt, and yellow pants"
+aigciqa2023_sample_002031,2.367777435909755,the word 'HELLO' on a girl's face
+aigciqa2023_sample_000839,2.26050391804573,the word 'HELLO' on a girl's face
+aigciqa2023_sample_001903,2.455230604712415,the word 'HELLO' on a girl's face
+aigciqa2023_sample_001640,2.0577022852994644,the word 'HELLO' on a girl's face
+aigciqa2023_sample_000962,2.449342670571105,the word 'HELLO' on a girl's face
+aigciqa2023_sample_000090,2.748247865339055,the word 'HELLO' on a girl's face
+aigciqa2023_sample_001722,2.657862533152635,the word 'HELLO' on a girl's face
+aigciqa2023_sample_001862,2.84239271424318,the word 'HELLO' on a girl's face
+aigciqa2023_sample_000983,1.486396834565975,the word 'HELLO' on a girl's face
+aigciqa2023_sample_000841,1.685451088448795,the word 'HELLO' on a girl's face
+aigciqa2023_sample_001050,1.802352552846165,the word 'HELLO' on a girl's face
+aigciqa2023_sample_000326,2.05617105627833,the word 'HELLO' on a girl's face
+aigciqa2023_sample_000492,1.3846290350791601,the word 'HELLO' on a girl's face
+aigciqa2023_sample_000861,1.9779336656005295,the word 'HELLO' on a girl's face
+aigciqa2023_sample_001950,1.53683490631599,the word 'HELLO' on a girl's face
+aigciqa2023_sample_000887,1.7605204095413498,the word 'HELLO' on a girl's face
+aigciqa2023_sample_000923,1.8861337597295948,the word 'HELLO' on a girl's face
+aigciqa2023_sample_002304,2.21898163369104,the word 'HELLO' on a girl's face
+aigciqa2023_sample_002078,2.21995612701003,the word 'HELLO' on a girl's face
+aigciqa2023_sample_000777,2.4429512585258046,the word 'HELLO' on a girl's face
+aigciqa2023_sample_000673,2.16766784209781,the word 'HELLO' on a girl's face
+aigciqa2023_sample_002027,2.0402831804348,the word 'HELLO' on a girl's face
+aigciqa2023_sample_002059,2.75458982598561,the word 'HELLO' on a girl's face
+aigciqa2023_sample_000582,1.8866497308715948,the word 'HELLO' on a girl's face
+aigciqa2023_sample_000301,2.398602158224645,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_000272,2.515328594664925,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_002361,2.2354699183638944,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_000318,2.4649700222962196,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_002302,2.48483078123112,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_002371,2.28521626803964,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_000233,2.35957692047613,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_001516,2.47655929153421,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_001669,2.086544066108105,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_001169,2.257135400501145,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_001878,1.81101056904136,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_001503,2.092722589202875,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_001489,1.9371294284514446,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_001751,1.95470349028801,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_001334,2.0300995028161495,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_001909,1.956676230873165,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_002191,2.24824730549178,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_000112,2.37681459312362,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_001536,2.6559143873380204,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_000231,2.579044691024785,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_001118,2.272246649607785,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_000056,2.9189909438578647,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_001945,2.02558481155104,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_002154,2.3683029579187895,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other."
+aigciqa2023_sample_000316,2.4843891812754046,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_000481,2.41323228170684,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_000205,2.256604048389575,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_000067,2.506614920691625,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_002263,2.6483931476379303,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_000756,2.356621458211325,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_001531,2.414056702004025,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_000857,2.227971872269455,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_000846,2.1297043954086146,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_000892,1.95582335017953,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_002281,1.7909730758367601,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_000627,1.79381737199998,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_001510,2.08473211184482,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_001673,1.9639831924871096,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_000748,2.165435585285635,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_000872,2.24783754297261,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_000345,2.2834264269154,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_001755,2.2043789907964446,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_000226,2.432291149800575,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_001608,2.36718105799867,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_000734,2.3483908306778103,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_001273,2.5584056711173297,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_000066,2.98671852509969,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_000051,1.8917807127109851,"a yellow wall with 'Hello, world.' written on it"
+aigciqa2023_sample_001643,2.5921884543490203,three green peppers
+aigciqa2023_sample_001412,2.482651548025755,three green peppers
+aigciqa2023_sample_001307,2.4709794078043195,three green peppers
+aigciqa2023_sample_001622,2.39876361022485,three green peppers
+aigciqa2023_sample_002028,3.2552756251408397,three green peppers
+aigciqa2023_sample_000134,3.334746125315955,three green peppers
+aigciqa2023_sample_000702,3.1830359557432852,three green peppers
+aigciqa2023_sample_002144,3.3297312798497254,three green peppers
+aigciqa2023_sample_001523,2.1509471244349196,three green peppers
+aigciqa2023_sample_000304,2.14570463694929,three green peppers
+aigciqa2023_sample_001458,2.7631680715113447,three green peppers
+aigciqa2023_sample_001264,2.432861785471055,three green peppers
+aigciqa2023_sample_000356,2.2066958547942948,three green peppers
+aigciqa2023_sample_000114,1.8978627095539748,three green peppers
+aigciqa2023_sample_001235,1.8293526292513245,three green peppers
+aigciqa2023_sample_000850,1.8731634046503751,three green peppers
+aigciqa2023_sample_000705,3.182802984818005,three green peppers
+aigciqa2023_sample_002301,2.2668626556052147,three green peppers
+aigciqa2023_sample_001497,2.3556020651295,three green peppers
+aigciqa2023_sample_000174,2.5480531325688998,three green peppers
+aigciqa2023_sample_000053,2.00850651336305,three green peppers
+aigciqa2023_sample_000325,2.49437479861007,three green peppers
+aigciqa2023_sample_000782,2.131070314644295,three green peppers
+aigciqa2023_sample_001834,2.214320802680665,three green peppers
+aigciqa2023_sample_002176,2.965385609422645,a cross-section view of a walnut
+aigciqa2023_sample_000027,2.7781498567929552,a cross-section view of a walnut
+aigciqa2023_sample_002315,2.192409068642605,a cross-section view of a walnut
+aigciqa2023_sample_001913,2.698161322416255,a cross-section view of a walnut
+aigciqa2023_sample_002136,2.77536850662068,a cross-section view of a walnut
+aigciqa2023_sample_001049,2.80812140123036,a cross-section view of a walnut
+aigciqa2023_sample_002337,2.79658237491409,a cross-section view of a walnut
+aigciqa2023_sample_000418,2.882448099053555,a cross-section view of a walnut
+aigciqa2023_sample_001542,1.9396981994933449,a cross-section view of a walnut
+aigciqa2023_sample_000098,2.1299842445993002,a cross-section view of a walnut
+aigciqa2023_sample_000235,2.05549681379045,a cross-section view of a walnut
+aigciqa2023_sample_002022,2.1162505554271247,a cross-section view of a walnut
+aigciqa2023_sample_000079,2.14394256870272,a cross-section view of a walnut
+aigciqa2023_sample_001954,2.2143116364773547,a cross-section view of a walnut
+aigciqa2023_sample_001223,2.419222636601375,a cross-section view of a walnut
+aigciqa2023_sample_001274,2.246749626642675,a cross-section view of a walnut
+aigciqa2023_sample_002117,3.35337275903782,a cross-section view of a walnut
+aigciqa2023_sample_002348,2.92336424214309,a cross-section view of a walnut
+aigciqa2023_sample_000413,2.942481401712455,a cross-section view of a walnut
+aigciqa2023_sample_002309,2.784389727094765,a cross-section view of a walnut
+aigciqa2023_sample_000512,2.150948735876685,a cross-section view of a walnut
+aigciqa2023_sample_000405,2.64588480989346,a cross-section view of a walnut
+aigciqa2023_sample_001912,1.8480494530644151,a cross-section view of a walnut
+aigciqa2023_sample_002387,2.1511452958208,a cross-section view of a walnut
+aigciqa2023_sample_000661,2.449652428818955,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_001099,2.24502325862341,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_001378,2.3320705014773497,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_001178,2.33308192397809,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_001156,2.69599958974764,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_000508,2.536645946394125,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_000594,2.10263722001329,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_001018,2.788508027985905,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_000558,2.027856665541605,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_001377,2.00063182147487,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_000762,2.00424793592661,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_001763,2.135668161695095,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_000274,1.9702572267076248,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_000957,2.15550517769187,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_000852,2.26437173024988,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_001167,2.0682566581259696,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_000372,2.5412443014263246,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_001246,2.380384173431655,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_000669,1.988707978790345,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_002257,2.5708595987917504,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_000845,1.999931602355875,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_001823,2.17602686050593,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_001768,2.4929680203019497,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_000390,2.0217361665078544,A robot with a black visor and the number 42 on its chest. It stands proudly in front of an F1 race car. The sun is setting on a cityscape in the background. wide-angle view. comic book illustration.
+aigciqa2023_sample_000964,2.85668987143025,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_001007,2.967593722107305,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_001831,2.76009410086347,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_001422,3.358854414522005,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_002024,3.044487130475515,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_000859,3.1250784992914546,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_000251,3.2088719978492595,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_001769,2.663274586343855,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_001115,2.26396804938751,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_001765,2.1329901047043593,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_001052,2.29395289112243,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_000087,2.345749785066625,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_000855,2.938810158678325,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_001310,2.7225880411576,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_000934,2.774499023286205,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_001701,2.804355371207095,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_001857,2.973043073348335,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_002369,3.2705577232888206,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_001981,2.40667106035755,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_001797,2.83502313273494,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_001609,3.175591247426705,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_001090,3.08654309780351,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_000920,2.90933511732036,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_001716,1.744208088149205,an aerial photo of a sandy island in the ocean
+aigciqa2023_sample_001444,3.43661931036356,an aerial view of the Great Wall
+aigciqa2023_sample_000560,2.79779716763421,an aerial view of the Great Wall
+aigciqa2023_sample_001326,2.8945875229115,an aerial view of the Great Wall
+aigciqa2023_sample_002013,3.2110381854484253,an aerial view of the Great Wall
+aigciqa2023_sample_002121,3.0172619308467046,an aerial view of the Great Wall
+aigciqa2023_sample_001359,3.15094365276091,an aerial view of the Great Wall
+aigciqa2023_sample_002188,2.8957032368178997,an aerial view of the Great Wall
+aigciqa2023_sample_002099,2.9219201529151553,an aerial view of the Great Wall
+aigciqa2023_sample_001016,2.68695023440722,an aerial view of the Great Wall
+aigciqa2023_sample_000701,2.826880702355155,an aerial view of the Great Wall
+aigciqa2023_sample_000257,2.4115766134808645,an aerial view of the Great Wall
+aigciqa2023_sample_002373,3.0079699798465,an aerial view of the Great Wall
+aigciqa2023_sample_001753,2.3502585561932547,an aerial view of the Great Wall
+aigciqa2023_sample_002353,2.364246539838525,an aerial view of the Great Wall
+aigciqa2023_sample_001134,2.151261813150435,an aerial view of the Great Wall
+aigciqa2023_sample_002011,2.23931796003931,an aerial view of the Great Wall
+aigciqa2023_sample_000020,3.05290574080159,an aerial view of the Great Wall
+aigciqa2023_sample_001518,3.4301991552197397,an aerial view of the Great Wall
+aigciqa2023_sample_000269,3.020784077310835,an aerial view of the Great Wall
+aigciqa2023_sample_001277,2.54178168122398,an aerial view of the Great Wall
+aigciqa2023_sample_000772,2.49676234421051,an aerial view of the Great Wall
+aigciqa2023_sample_001107,2.6871258117452053,an aerial view of the Great Wall
+aigciqa2023_sample_000682,2.383065437422935,an aerial view of the Great Wall
+aigciqa2023_sample_001613,2.63870812935578,an aerial view of the Great Wall
+aigciqa2023_sample_001653,2.52803077326438,A bird gives an apple to a squirrel
+aigciqa2023_sample_001409,1.990289964560465,A bird gives an apple to a squirrel
+aigciqa2023_sample_001394,2.06016555908904,A bird gives an apple to a squirrel
+aigciqa2023_sample_000715,2.199245493605305,A bird gives an apple to a squirrel
+aigciqa2023_sample_002241,3.1006249041126748,A bird gives an apple to a squirrel
+aigciqa2023_sample_001654,1.8671639706134,A bird gives an apple to a squirrel
+aigciqa2023_sample_002023,2.1440265382247645,A bird gives an apple to a squirrel
+aigciqa2023_sample_000409,2.548449245240565,A bird gives an apple to a squirrel
+aigciqa2023_sample_001568,2.165219005176635,A bird gives an apple to a squirrel
+aigciqa2023_sample_000032,2.217635263125185,A bird gives an apple to a squirrel
+aigciqa2023_sample_001191,2.28969662421183,A bird gives an apple to a squirrel
+aigciqa2023_sample_002210,2.16656300021587,A bird gives an apple to a squirrel
+aigciqa2023_sample_000931,2.0124925383419394,A bird gives an apple to a squirrel
+aigciqa2023_sample_001898,1.998752129888005,A bird gives an apple to a squirrel
+aigciqa2023_sample_001006,2.064508409105455,A bird gives an apple to a squirrel
+aigciqa2023_sample_001937,1.8705104087327395,A bird gives an apple to a squirrel
+aigciqa2023_sample_000362,2.142746985995425,A bird gives an apple to a squirrel
+aigciqa2023_sample_001901,2.741290856617375,A bird gives an apple to a squirrel
+aigciqa2023_sample_001752,2.142037764033465,A bird gives an apple to a squirrel
+aigciqa2023_sample_002357,2.19503113052691,A bird gives an apple to a squirrel
+aigciqa2023_sample_001214,2.1236901778699,A bird gives an apple to a squirrel
+aigciqa2023_sample_001799,2.026269502348195,A bird gives an apple to a squirrel
+aigciqa2023_sample_000524,2.644125927195615,A bird gives an apple to a squirrel
+aigciqa2023_sample_001519,2.10801696800345,A bird gives an apple to a squirrel

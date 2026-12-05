@@ -1,0 +1,321 @@
+sample_id,score,prompt
+pku_i2iqa_sample_000000,3.5814,"corgi, standing on a train track, happy"
+pku_i2iqa_sample_001200,3.8333,"corgi, standing on a train track, happy"
+pku_i2iqa_sample_000001,4.0167,"corgi, standing on a train track, happy"
+pku_i2iqa_sample_000002,3.4871,"corgi, standing on a train track, happy"
+pku_i2iqa_sample_000600,4.415,"corgi, standing on a train track, happy"
+pku_i2iqa_sample_001400,4.1817,"corgi, standing on a train track, happy"
+pku_i2iqa_sample_000601,4.3737,"corgi, standing on a train track, happy"
+pku_i2iqa_sample_000602,4.2543,"corgi, standing on a train track, happy"
+pku_i2iqa_sample_000078,3.708,"angry, black cat with yellow eyes laying on the ground"
+pku_i2iqa_sample_001226,4.1167,"angry, black cat with yellow eyes laying on the ground"
+pku_i2iqa_sample_000079,3.81,"angry, black cat with yellow eyes laying on the ground"
+pku_i2iqa_sample_000080,3.3814,"angry, black cat with yellow eyes laying on the ground"
+pku_i2iqa_sample_000678,4.2033,"angry, black cat with yellow eyes laying on the ground"
+pku_i2iqa_sample_000679,4.0529,"angry, black cat with yellow eyes laying on the ground"
+pku_i2iqa_sample_000680,4.253,"angry, black cat with yellow eyes laying on the ground"
+pku_i2iqa_sample_001426,4.355,"angry, black cat with yellow eyes laying on the ground"
+pku_i2iqa_sample_000099,3.7683,a tiger walking in the snow with its mouth open
+pku_i2iqa_sample_000100,4.1878,a tiger walking in the snow with its mouth open
+pku_i2iqa_sample_001233,4.435,a tiger walking in the snow with its mouth open
+pku_i2iqa_sample_000101,4.232,a tiger walking in the snow with its mouth open
+pku_i2iqa_sample_000699,4.4414,a tiger walking in the snow with its mouth open
+pku_i2iqa_sample_001433,4.4522,a tiger walking in the snow with its mouth open
+pku_i2iqa_sample_000700,4.488,a tiger walking in the snow with its mouth open
+pku_i2iqa_sample_000701,4.208,a tiger walking in the snow with its mouth open
+pku_i2iqa_sample_000111,4.455,there is a butterfly that is sitting on a flower
+pku_i2iqa_sample_000112,4.3243,there is a butterfly that is sitting on a flower
+pku_i2iqa_sample_000113,4.3367,there is a butterfly that is sitting on a flower
+pku_i2iqa_sample_001237,4.4344,there is a butterfly that is sitting on a flower
+pku_i2iqa_sample_001437,3.5667,there is a butterfly that is sitting on a flower
+pku_i2iqa_sample_000711,3.9467,there is a butterfly that is sitting on a flower
+pku_i2iqa_sample_000712,3.9775,there is a butterfly that is sitting on a flower
+pku_i2iqa_sample_000713,3.3333,there is a butterfly that is sitting on a flower
+pku_i2iqa_sample_000138,4.2975,"two hippos, standing next to each other on the grass"
+pku_i2iqa_sample_000139,4.18,"two hippos, standing next to each other on the grass"
+pku_i2iqa_sample_001246,4.2633,"two hippos, standing next to each other on the grass"
+pku_i2iqa_sample_000140,3.55,"two hippos, standing next to each other on the grass"
+pku_i2iqa_sample_000738,4.3838,"two hippos, standing next to each other on the grass"
+pku_i2iqa_sample_000739,3.21,"two hippos, standing next to each other on the grass"
+pku_i2iqa_sample_000740,3.9412,"two hippos, standing next to each other on the grass"
+pku_i2iqa_sample_001446,4.1911,"two hippos, standing next to each other on the grass"
+pku_i2iqa_sample_000150,4.1825,girl in a pink dress and hat sitting on a bench reading a book
+pku_i2iqa_sample_000151,4.2411,girl in a pink dress and hat sitting on a bench reading a book
+pku_i2iqa_sample_000152,4.3,girl in a pink dress and hat sitting on a bench reading a book
+pku_i2iqa_sample_001250,4.1238,girl in a pink dress and hat sitting on a bench reading a book
+pku_i2iqa_sample_000750,4.4329,girl in a pink dress and hat sitting on a bench reading a book
+pku_i2iqa_sample_000751,3.9586,girl in a pink dress and hat sitting on a bench reading a book
+pku_i2iqa_sample_000752,4.2262,girl in a pink dress and hat sitting on a bench reading a book
+pku_i2iqa_sample_001450,4.1325,girl in a pink dress and hat sitting on a bench reading a book
+pku_i2iqa_sample_001252,3.8786,"a gorilla with a very strong body, black background"
+pku_i2iqa_sample_000156,4.2538,"a gorilla with a very strong body, black background"
+pku_i2iqa_sample_000157,4.31,"a gorilla with a very strong body, black background"
+pku_i2iqa_sample_000158,3.9033,"a gorilla with a very strong body, black background"
+pku_i2iqa_sample_000756,4.1171,"a gorilla with a very strong body, black background"
+pku_i2iqa_sample_000757,3.68,"a gorilla with a very strong body, black background"
+pku_i2iqa_sample_001452,4.208,"a gorilla with a very strong body, black background"
+pku_i2iqa_sample_000758,4.204,"a gorilla with a very strong body, black background"
+pku_i2iqa_sample_000174,4.2467,there is a cup of coffee on a saucer on a table
+pku_i2iqa_sample_000175,4.3089,there is a cup of coffee on a saucer on a table
+pku_i2iqa_sample_001258,3.9383,there is a cup of coffee on a saucer on a table
+pku_i2iqa_sample_000176,4.2875,there is a cup of coffee on a saucer on a table
+pku_i2iqa_sample_000774,4.0943,there is a cup of coffee on a saucer on a table
+pku_i2iqa_sample_000775,3.516,there is a cup of coffee on a saucer on a table
+pku_i2iqa_sample_001458,4.265,there is a cup of coffee on a saucer on a table
+pku_i2iqa_sample_000776,3.8733,there is a cup of coffee on a saucer on a table
+pku_i2iqa_sample_000177,3.866,"laptop computer, sitting on top of a white desk"
+pku_i2iqa_sample_001259,3.4333,"laptop computer, sitting on top of a white desk"
+pku_i2iqa_sample_000178,3.5475,"laptop computer, sitting on top of a white desk"
+pku_i2iqa_sample_000179,2.9367,"laptop computer, sitting on top of a white desk"
+pku_i2iqa_sample_000777,2.61,"laptop computer, sitting on top of a white desk"
+pku_i2iqa_sample_000778,3.73,"laptop computer, sitting on top of a white desk"
+pku_i2iqa_sample_001459,1.58,"laptop computer, sitting on top of a white desk"
+pku_i2iqa_sample_000779,2.5967,"laptop computer, sitting on top of a white desk"
+pku_i2iqa_sample_001263,2.098,there are two spoons hanging from a hook on a wall
+pku_i2iqa_sample_000189,2.63,there are two spoons hanging from a hook on a wall
+pku_i2iqa_sample_000190,3.4867,there are two spoons hanging from a hook on a wall
+pku_i2iqa_sample_000191,2.4133,there are two spoons hanging from a hook on a wall
+pku_i2iqa_sample_000789,2.736,there are two spoons hanging from a hook on a wall
+pku_i2iqa_sample_000790,3.766,there are two spoons hanging from a hook on a wall
+pku_i2iqa_sample_001463,3.7475,there are two spoons hanging from a hook on a wall
+pku_i2iqa_sample_000791,2.4812,there are two spoons hanging from a hook on a wall
+pku_i2iqa_sample_000198,4.02,book with a magnifying glass on top of it
+pku_i2iqa_sample_001266,4.19,book with a magnifying glass on top of it
+pku_i2iqa_sample_000199,3.775,book with a magnifying glass on top of it
+pku_i2iqa_sample_000200,4.012,book with a magnifying glass on top of it
+pku_i2iqa_sample_001466,3.47,book with a magnifying glass on top of it
+pku_i2iqa_sample_000798,3.65,book with a magnifying glass on top of it
+pku_i2iqa_sample_000799,3.3188,book with a magnifying glass on top of it
+pku_i2iqa_sample_000800,3.42,book with a magnifying glass on top of it
+pku_i2iqa_sample_000207,4.1633,tent on a grassy hill with a view of the mountains
+pku_i2iqa_sample_001269,4.1755,tent on a grassy hill with a view of the mountains
+pku_i2iqa_sample_000208,4.34,tent on a grassy hill with a view of the mountains
+pku_i2iqa_sample_000209,3.8733,tent on a grassy hill with a view of the mountains
+pku_i2iqa_sample_001469,4.055,tent on a grassy hill with a view of the mountains
+pku_i2iqa_sample_000807,3.604,tent on a grassy hill with a view of the mountains
+pku_i2iqa_sample_000808,4.1371,tent on a grassy hill with a view of the mountains
+pku_i2iqa_sample_000809,4.1,tent on a grassy hill with a view of the mountains
+pku_i2iqa_sample_000210,3.8529,there is a bowl of fruit that is sitting on a table
+pku_i2iqa_sample_000211,4.0433,there is a bowl of fruit that is sitting on a table
+pku_i2iqa_sample_000212,4.12,there is a bowl of fruit that is sitting on a table
+pku_i2iqa_sample_001270,3.724,there is a bowl of fruit that is sitting on a table
+pku_i2iqa_sample_001470,4.0933,there is a bowl of fruit that is sitting on a table
+pku_i2iqa_sample_000810,4.104,there is a bowl of fruit that is sitting on a table
+pku_i2iqa_sample_000811,4.0729,there is a bowl of fruit that is sitting on a table
+pku_i2iqa_sample_000812,4.3311,there is a bowl of fruit that is sitting on a table
+pku_i2iqa_sample_000216,3.52,tower in the distance with a lake in the foreground
+pku_i2iqa_sample_001272,3.8614,tower in the distance with a lake in the foreground
+pku_i2iqa_sample_000217,3.47,tower in the distance with a lake in the foreground
+pku_i2iqa_sample_000218,3.77,tower in the distance with a lake in the foreground
+pku_i2iqa_sample_000816,4.0167,tower in the distance with a lake in the foreground
+pku_i2iqa_sample_000817,4.28,tower in the distance with a lake in the foreground
+pku_i2iqa_sample_001472,3.898,tower in the distance with a lake in the foreground
+pku_i2iqa_sample_000818,4.0712,tower in the distance with a lake in the foreground
+pku_i2iqa_sample_001275,3.2857,there is a heron that is standing in the water with a fish in it's mouth
+pku_i2iqa_sample_000225,2.808,there is a heron that is standing in the water with a fish in it's mouth
+pku_i2iqa_sample_000226,3.3178,there is a heron that is standing in the water with a fish in it's mouth
+pku_i2iqa_sample_000227,3.4257,there is a heron that is standing in the water with a fish in it's mouth
+pku_i2iqa_sample_000825,3.4671,there is a heron that is standing in the water with a fish in it's mouth
+pku_i2iqa_sample_000826,3.558,there is a heron that is standing in the water with a fish in it's mouth
+pku_i2iqa_sample_001475,3.07,there is a heron that is standing in the water with a fish in it's mouth
+pku_i2iqa_sample_000827,3.3833,there is a heron that is standing in the water with a fish in it's mouth
+pku_i2iqa_sample_000234,3.4933,there is a white plane flying in the sky
+pku_i2iqa_sample_000235,3.47,there is a white plane flying in the sky
+pku_i2iqa_sample_000236,3.926,there is a white plane flying in the sky
+pku_i2iqa_sample_001278,4.095,there is a white plane flying in the sky
+pku_i2iqa_sample_001478,4.08,there is a white plane flying in the sky
+pku_i2iqa_sample_000834,4.206,there is a white plane flying in the sky
+pku_i2iqa_sample_000835,4.0,there is a white plane flying in the sky
+pku_i2iqa_sample_000836,3.8129,there is a white plane flying in the sky
+pku_i2iqa_sample_000243,1.95,a rifle and a backpack on the ground
+pku_i2iqa_sample_000244,3.435,a rifle and a backpack on the ground
+pku_i2iqa_sample_000245,3.472,a rifle and a backpack on the ground
+pku_i2iqa_sample_001281,2.6571,a rifle and a backpack on the ground
+pku_i2iqa_sample_001481,3.6212,a rifle and a backpack on the ground
+pku_i2iqa_sample_000843,3.88,a rifle and a backpack on the ground
+pku_i2iqa_sample_000844,3.8467,a rifle and a backpack on the ground
+pku_i2iqa_sample_000845,3.3422,a rifle and a backpack on the ground
+pku_i2iqa_sample_001285,4.045,"there are two glasses of different drinks on a bar, colorful coctail, cold drinks"
+pku_i2iqa_sample_000255,3.1867,"there are two glasses of different drinks on a bar, colorful coctail, cold drinks"
+pku_i2iqa_sample_000256,3.4067,"there are two glasses of different drinks on a bar, colorful coctail, cold drinks"
+pku_i2iqa_sample_000257,3.84,"there are two glasses of different drinks on a bar, colorful coctail, cold drinks"
+pku_i2iqa_sample_000855,2.1788,"there are two glasses of different drinks on a bar, colorful coctail, cold drinks"
+pku_i2iqa_sample_001485,3.2538,"there are two glasses of different drinks on a bar, colorful coctail, cold drinks"
+pku_i2iqa_sample_000856,3.6962,"there are two glasses of different drinks on a bar, colorful coctail, cold drinks"
+pku_i2iqa_sample_000857,3.36,"there are two glasses of different drinks on a bar, colorful coctail, cold drinks"
+pku_i2iqa_sample_000258,3.8267,basket with a blue blanket on top
+pku_i2iqa_sample_001286,4.0183,basket with a blue blanket on top
+pku_i2iqa_sample_000259,1.9733,basket with a blue blanket on top
+pku_i2iqa_sample_000260,3.3333,basket with a blue blanket on top
+pku_i2iqa_sample_000858,3.8883,basket with a blue blanket on top
+pku_i2iqa_sample_001486,3.3317,basket with a blue blanket on top
+pku_i2iqa_sample_000859,3.44,basket with a blue blanket on top
+pku_i2iqa_sample_000860,4.0757,basket with a blue blanket on top
+pku_i2iqa_sample_000273,3.206,"there are three birdhouses hanging on the wall with a potted plant, better homes and gardens"
+pku_i2iqa_sample_000274,2.7433,"there are three birdhouses hanging on the wall with a potted plant, better homes and gardens"
+pku_i2iqa_sample_000275,2.4371,"there are three birdhouses hanging on the wall with a potted plant, better homes and gardens"
+pku_i2iqa_sample_001291,3.11,"there are three birdhouses hanging on the wall with a potted plant, better homes and gardens"
+pku_i2iqa_sample_000873,4.0933,"there are three birdhouses hanging on the wall with a potted plant, better homes and gardens"
+pku_i2iqa_sample_000874,3.5533,"there are three birdhouses hanging on the wall with a potted plant, better homes and gardens"
+pku_i2iqa_sample_000875,3.76,"there are three birdhouses hanging on the wall with a potted plant, better homes and gardens"
+pku_i2iqa_sample_001491,4.0337,"there are three birdhouses hanging on the wall with a potted plant, better homes and gardens"
+pku_i2iqa_sample_000282,3.27,a bunch of bullet shells on a table
+pku_i2iqa_sample_000283,3.188,a bunch of bullet shells on a table
+pku_i2iqa_sample_000284,3.4025,a bunch of bullet shells on a table
+pku_i2iqa_sample_001294,3.445,a bunch of bullet shells on a table
+pku_i2iqa_sample_000882,3.75,a bunch of bullet shells on a table
+pku_i2iqa_sample_000883,3.57,a bunch of bullet shells on a table
+pku_i2iqa_sample_001494,3.815,a bunch of bullet shells on a table
+pku_i2iqa_sample_000884,3.725,a bunch of bullet shells on a table
+pku_i2iqa_sample_001298,3.725,"a theater with a curtain and seats, cinematatic lighting"
+pku_i2iqa_sample_000294,4.142,"a theater with a curtain and seats, cinematatic lighting"
+pku_i2iqa_sample_000295,4.1671,"a theater with a curtain and seats, cinematatic lighting"
+pku_i2iqa_sample_000296,4.3425,"a theater with a curtain and seats, cinematatic lighting"
+pku_i2iqa_sample_000894,3.8443,"a theater with a curtain and seats, cinematatic lighting"
+pku_i2iqa_sample_001498,3.385,"a theater with a curtain and seats, cinematatic lighting"
+pku_i2iqa_sample_000895,3.8383,"a theater with a curtain and seats, cinematatic lighting"
+pku_i2iqa_sample_000896,3.725,"a theater with a curtain and seats, cinematatic lighting"
+pku_i2iqa_sample_000306,2.9429,yellow fish in an aquarium with coral and anemons
+pku_i2iqa_sample_000307,3.39,yellow fish in an aquarium with coral and anemons
+pku_i2iqa_sample_000308,3.9767,yellow fish in an aquarium with coral and anemons
+pku_i2iqa_sample_001302,3.662,yellow fish in an aquarium with coral and anemons
+pku_i2iqa_sample_001502,3.9786,yellow fish in an aquarium with coral and anemons
+pku_i2iqa_sample_000906,3.8544,yellow fish in an aquarium with coral and anemons
+pku_i2iqa_sample_000907,4.2957,yellow fish in an aquarium with coral and anemons
+pku_i2iqa_sample_000908,4.0375,yellow fish in an aquarium with coral and anemons
+pku_i2iqa_sample_000315,3.76,a white chrysanthemum with a yellow center on a stem
+pku_i2iqa_sample_000316,3.5267,a white chrysanthemum with a yellow center on a stem
+pku_i2iqa_sample_001305,3.9525,a white chrysanthemum with a yellow center on a stem
+pku_i2iqa_sample_000317,3.16,a white chrysanthemum with a yellow center on a stem
+pku_i2iqa_sample_000915,3.43,a white chrysanthemum with a yellow center on a stem
+pku_i2iqa_sample_000916,4.1633,a white chrysanthemum with a yellow center on a stem
+pku_i2iqa_sample_001505,4.2322,a white chrysanthemum with a yellow center on a stem
+pku_i2iqa_sample_000917,4.22,a white chrysanthemum with a yellow center on a stem
+pku_i2iqa_sample_000324,3.95,a pile of red peppers with a green leaf
+pku_i2iqa_sample_001308,2.6143,a pile of red peppers with a green leaf
+pku_i2iqa_sample_000325,3.74,a pile of red peppers with a green leaf
+pku_i2iqa_sample_000326,3.4112,a pile of red peppers with a green leaf
+pku_i2iqa_sample_000924,4.04,a pile of red peppers with a green leaf
+pku_i2iqa_sample_001508,3.8775,a pile of red peppers with a green leaf
+pku_i2iqa_sample_000925,3.7388,a pile of red peppers with a green leaf
+pku_i2iqa_sample_000926,4.157,a pile of red peppers with a green leaf
+pku_i2iqa_sample_000342,4.187,a bunch of grapes hanging from a vine
+pku_i2iqa_sample_000343,4.124,a bunch of grapes hanging from a vine
+pku_i2iqa_sample_001314,4.0582,a bunch of grapes hanging from a vine
+pku_i2iqa_sample_000344,4.1644,a bunch of grapes hanging from a vine
+pku_i2iqa_sample_000942,4.0636,a bunch of grapes hanging from a vine
+pku_i2iqa_sample_000943,4.1462,a bunch of grapes hanging from a vine
+pku_i2iqa_sample_001514,4.1586,a bunch of grapes hanging from a vine
+pku_i2iqa_sample_000944,4.1857,a bunch of grapes hanging from a vine
+pku_i2iqa_sample_001319,3.745,there is a red lighthouse tower on the pier with people walking around
+pku_i2iqa_sample_000357,4.0129,there is a red lighthouse tower on the pier with people walking around
+pku_i2iqa_sample_000358,3.955,there is a red lighthouse tower on the pier with people walking around
+pku_i2iqa_sample_000359,2.9667,there is a red lighthouse tower on the pier with people walking around
+pku_i2iqa_sample_001519,3.2686,there is a red lighthouse tower on the pier with people walking around
+pku_i2iqa_sample_000957,3.6357,there is a red lighthouse tower on the pier with people walking around
+pku_i2iqa_sample_000958,3.4256,there is a red lighthouse tower on the pier with people walking around
+pku_i2iqa_sample_000959,3.72,there is a red lighthouse tower on the pier with people walking around
+pku_i2iqa_sample_000363,3.4986,there are many durians that are on display together
+pku_i2iqa_sample_000364,3.5575,there are many durians that are on display together
+pku_i2iqa_sample_001321,3.7367,there are many durians that are on display together
+pku_i2iqa_sample_000365,3.25,there are many durians that are on display together
+pku_i2iqa_sample_000963,3.126,there are many durians that are on display together
+pku_i2iqa_sample_000964,3.86,there are many durians that are on display together
+pku_i2iqa_sample_001521,2.644,there are many durians that are on display together
+pku_i2iqa_sample_000965,3.368,there are many durians that are on display together
+pku_i2iqa_sample_001336,3.7367,a man sitting on a stool playing an accordion
+pku_i2iqa_sample_000408,2.925,a man sitting on a stool playing an accordion
+pku_i2iqa_sample_000409,3.2367,a man sitting on a stool playing an accordion
+pku_i2iqa_sample_000410,3.48,a man sitting on a stool playing an accordion
+pku_i2iqa_sample_001008,3.924,a man sitting on a stool playing an accordion
+pku_i2iqa_sample_001536,4.11,a man sitting on a stool playing an accordion
+pku_i2iqa_sample_001009,3.895,a man sitting on a stool playing an accordion
+pku_i2iqa_sample_001010,4.0085,a man sitting on a stool playing an accordion
+pku_i2iqa_sample_000411,3.8467,"a building with a large painting on the side, buddhist architecture, vietnamese temple scene, thai temple"
+pku_i2iqa_sample_001337,3.7286,"a building with a large painting on the side, buddhist architecture, vietnamese temple scene, thai temple"
+pku_i2iqa_sample_000412,2.9671,"a building with a large painting on the side, buddhist architecture, vietnamese temple scene, thai temple"
+pku_i2iqa_sample_000413,3.638,"a building with a large painting on the side, buddhist architecture, vietnamese temple scene, thai temple"
+pku_i2iqa_sample_001537,3.838,"a building with a large painting on the side, buddhist architecture, vietnamese temple scene, thai temple"
+pku_i2iqa_sample_001011,3.86,"a building with a large painting on the side, buddhist architecture, vietnamese temple scene, thai temple"
+pku_i2iqa_sample_001012,3.9086,"a building with a large painting on the side, buddhist architecture, vietnamese temple scene, thai temple"
+pku_i2iqa_sample_001013,3.8443,"a building with a large painting on the side, buddhist architecture, vietnamese temple scene, thai temple"
+pku_i2iqa_sample_000414,4.0314,panda bear sitting on a log in a forest with trees
+pku_i2iqa_sample_000415,4.01,panda bear sitting on a log in a forest with trees
+pku_i2iqa_sample_000416,3.794,panda bear sitting on a log in a forest with trees
+pku_i2iqa_sample_001338,3.75,panda bear sitting on a log in a forest with trees
+pku_i2iqa_sample_001014,4.1071,panda bear sitting on a log in a forest with trees
+pku_i2iqa_sample_001538,4.0125,panda bear sitting on a log in a forest with trees
+pku_i2iqa_sample_001015,3.64,panda bear sitting on a log in a forest with trees
+pku_i2iqa_sample_001016,4.202,panda bear sitting on a log in a forest with trees
+pku_i2iqa_sample_000438,3.4833,a split pomegranate
+pku_i2iqa_sample_001346,3.3514,a split pomegranate
+pku_i2iqa_sample_000439,3.56,a split pomegranate
+pku_i2iqa_sample_000440,3.2983,a split pomegranate
+pku_i2iqa_sample_001038,3.8533,a split pomegranate
+pku_i2iqa_sample_001039,3.8888,a split pomegranate
+pku_i2iqa_sample_001546,3.84,a split pomegranate
+pku_i2iqa_sample_001040,4.0183,a split pomegranate
+pku_i2iqa_sample_000471,3.744,"there is a blue vase with a pattern of white flowers on the surface sitting on a table, style of chinese vase"
+pku_i2iqa_sample_001357,3.1883,"there is a blue vase with a pattern of white flowers on the surface sitting on a table, style of chinese vase"
+pku_i2iqa_sample_000472,3.4683,"there is a blue vase with a pattern of white flowers on the surface sitting on a table, style of chinese vase"
+pku_i2iqa_sample_000473,2.695,"there is a blue vase with a pattern of white flowers on the surface sitting on a table, style of chinese vase"
+pku_i2iqa_sample_001071,3.6017,"there is a blue vase with a pattern of white flowers on the surface sitting on a table, style of chinese vase"
+pku_i2iqa_sample_001557,3.912,"there is a blue vase with a pattern of white flowers on the surface sitting on a table, style of chinese vase"
+pku_i2iqa_sample_001072,3.7617,"there is a blue vase with a pattern of white flowers on the surface sitting on a table, style of chinese vase"
+pku_i2iqa_sample_001073,4.1771,"there is a blue vase with a pattern of white flowers on the surface sitting on a table, style of chinese vase"
+pku_i2iqa_sample_000477,2.7967,a pencil and ruler on a blueprint
+pku_i2iqa_sample_001359,3.0,a pencil and ruler on a blueprint
+pku_i2iqa_sample_000478,2.7071,a pencil and ruler on a blueprint
+pku_i2iqa_sample_000479,2.846,a pencil and ruler on a blueprint
+pku_i2iqa_sample_001077,3.115,a pencil and ruler on a blueprint
+pku_i2iqa_sample_001559,2.295,a pencil and ruler on a blueprint
+pku_i2iqa_sample_001078,3.1514,a pencil and ruler on a blueprint
+pku_i2iqa_sample_001079,3.7689,a pencil and ruler on a blueprint
+pku_i2iqa_sample_000486,4.0162,"a plate with various spices and nuts, folk medicine"
+pku_i2iqa_sample_001362,3.8083,"a plate with various spices and nuts, folk medicine"
+pku_i2iqa_sample_000487,3.5789,"a plate with various spices and nuts, folk medicine"
+pku_i2iqa_sample_000488,3.756,"a plate with various spices and nuts, folk medicine"
+pku_i2iqa_sample_001086,3.1775,"a plate with various spices and nuts, folk medicine"
+pku_i2iqa_sample_001562,2.9633,"a plate with various spices and nuts, folk medicine"
+pku_i2iqa_sample_001087,3.6457,"a plate with various spices and nuts, folk medicine"
+pku_i2iqa_sample_001088,3.1367,"a plate with various spices and nuts, folk medicine"
+pku_i2iqa_sample_000501,4.2738,there is a teddy bear sitting on the ground
+pku_i2iqa_sample_000502,4.2478,there is a teddy bear sitting on the ground
+pku_i2iqa_sample_000503,4.01,there is a teddy bear sitting on the ground
+pku_i2iqa_sample_001367,4.1888,there is a teddy bear sitting on the ground
+pku_i2iqa_sample_001101,3.97,there is a teddy bear sitting on the ground
+pku_i2iqa_sample_001102,4.0956,there is a teddy bear sitting on the ground
+pku_i2iqa_sample_001567,3.9289,there is a teddy bear sitting on the ground
+pku_i2iqa_sample_001103,4.0425,there is a teddy bear sitting on the ground
+pku_i2iqa_sample_000513,3.8575,"trolley car on a city street with people walking around, the city of lisbon"
+pku_i2iqa_sample_001371,3.8438,"trolley car on a city street with people walking around, the city of lisbon"
+pku_i2iqa_sample_000514,3.8871,"trolley car on a city street with people walking around, the city of lisbon"
+pku_i2iqa_sample_000515,4.0862,"trolley car on a city street with people walking around, the city of lisbon"
+pku_i2iqa_sample_001113,4.0014,"trolley car on a city street with people walking around, the city of lisbon"
+pku_i2iqa_sample_001571,4.0964,"trolley car on a city street with people walking around, the city of lisbon"
+pku_i2iqa_sample_001114,4.0988,"trolley car on a city street with people walking around, the city of lisbon"
+pku_i2iqa_sample_001115,3.995,"trolley car on a city street with people walking around, the city of lisbon"
+pku_i2iqa_sample_000522,3.6557,there is a cucumber growing on a vine with a leaf
+pku_i2iqa_sample_000523,3.68,there is a cucumber growing on a vine with a leaf
+pku_i2iqa_sample_001374,3.3771,there is a cucumber growing on a vine with a leaf
+pku_i2iqa_sample_000524,2.6388,there is a cucumber growing on a vine with a leaf
+pku_i2iqa_sample_001122,2.035,there is a cucumber growing on a vine with a leaf
+pku_i2iqa_sample_001123,2.8975,there is a cucumber growing on a vine with a leaf
+pku_i2iqa_sample_001574,2.4557,there is a cucumber growing on a vine with a leaf
+pku_i2iqa_sample_001124,2.8183,there is a cucumber growing on a vine with a leaf
+pku_i2iqa_sample_000534,3.97,raccoon standing on a rock in a stream of water
+pku_i2iqa_sample_000535,3.885,raccoon standing on a rock in a stream of water
+pku_i2iqa_sample_001378,4.0509,raccoon standing on a rock in a stream of water
+pku_i2iqa_sample_000536,3.87,raccoon standing on a rock in a stream of water
+pku_i2iqa_sample_001578,4.0212,raccoon standing on a rock in a stream of water
+pku_i2iqa_sample_001134,3.976,raccoon standing on a rock in a stream of water
+pku_i2iqa_sample_001135,4.0086,raccoon standing on a rock in a stream of water
+pku_i2iqa_sample_001136,4.042,raccoon standing on a rock in a stream of water
+pku_i2iqa_sample_001385,2.5829,two boxes are stacked on top of each other on a table
+pku_i2iqa_sample_000555,2.96,two boxes are stacked on top of each other on a table
+pku_i2iqa_sample_000556,2.5133,two boxes are stacked on top of each other on a table
+pku_i2iqa_sample_000557,2.592,two boxes are stacked on top of each other on a table
+pku_i2iqa_sample_001585,3.1462,two boxes are stacked on top of each other on a table
+pku_i2iqa_sample_001155,3.0875,two boxes are stacked on top of each other on a table
+pku_i2iqa_sample_001156,2.945,two boxes are stacked on top of each other on a table
+pku_i2iqa_sample_001157,2.54,two boxes are stacked on top of each other on a table
