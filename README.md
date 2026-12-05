@@ -4,6 +4,18 @@
 
 <p><strong>Fine-Grained Verification Evidence-Guided Text-to-Image Alignment Assessment and Explanation</strong></p>
 
+<div>
+    Wenzhi Chen<sup>1</sup>&emsp;
+    Bo Hu<sup>1,*</sup>&emsp;
+    Leida Li<sup>2</sup>&emsp;
+    Lihuo He<sup>2</sup>&emsp;
+    Xinbo Gao<sup>1,2,*</sup>
+</div>
+<div>
+    <sup>1</sup>Chongqing University of Posts and Telecommunications, Chongqing 400065, China&emsp;
+    <sup>2</sup>Xidian University, Xi'an 710071, China
+</div>
+
 <a href="assets/pipeline.pdf"><img src="assets/pipeline.png" alt="VEG-T2IAA pipeline" width="100%" /></a>
 
 </div>
@@ -59,3 +71,7 @@ python prepare.py --stage verify --dataset agiqa3k --image-root /path/to/AGIQA-3
 python train_test.py --dataset agiqa3k --device cuda:0 --checkpoint-dir outputs/checkpoints/agiqa3k
 python train_test.py --dataset agiqa3k --device cuda:0 --mode test --checkpoint-dir outputs/checkpoints/agiqa3k
 ```
+
+## Contact
+
+For questions, contact the corresponding authors: [Bo Hu](mailto:hubo90@cqupt.edu.cn) or [Xinbo Gao](mailto:gaoxb@cqupt.edu.cn).
