@@ -74,4 +74,4 @@ python train_test.py --dataset agiqa3k --device cuda:0 --mode test --checkpoint-
 
 ## Contact
 
-For questions, contact the corresponding authors: [Bo Hu](mailto:hubo90@cqupt.edu.cn) or [Xinbo Gao](mailto:gaoxb@cqupt.edu.cn).
+For questions, please contact [d250201005@stu.cqupt.edu.cn](mailto:d250201005@stu.cqupt.edu.cn).
