@@ -1,0 +1,481 @@
+sample_id,score,prompt
+aigciqa2023_sample_000590,3.007594507173445,a bench
+aigciqa2023_sample_000610,3.234746412651745,a bench
+aigciqa2023_sample_002293,2.8381540872469047,a bench
+aigciqa2023_sample_000426,3.258740077183115,a bench
+aigciqa2023_sample_000718,3.255734796922985,a bench
+aigciqa2023_sample_002199,3.036216608196755,a bench
+aigciqa2023_sample_001714,2.7335410669173896,a bench
+aigciqa2023_sample_002336,3.48760003202519,a bench
+aigciqa2023_sample_000199,3.10945866946493,a bench
+aigciqa2023_sample_000103,2.903504643257475,a bench
+aigciqa2023_sample_001559,2.6264773366886502,a bench
+aigciqa2023_sample_001348,2.4713856664616047,a bench
+aigciqa2023_sample_000458,2.458588918247315,a bench
+aigciqa2023_sample_001871,2.04908312129832,a bench
+aigciqa2023_sample_002338,2.622402795920975,a bench
+aigciqa2023_sample_000968,2.116129667724635,a bench
+aigciqa2023_sample_001859,3.2729105713213897,a bench
+aigciqa2023_sample_001984,2.84098784130458,a bench
+aigciqa2023_sample_000943,3.2040477373777696,a bench
+aigciqa2023_sample_001019,2.615682878645545,a bench
+aigciqa2023_sample_000684,2.80429242498448,a bench
+aigciqa2023_sample_001064,2.8508234329091895,a bench
+aigciqa2023_sample_000588,2.7707856145721,a bench
+aigciqa2023_sample_001935,2.4662517789084952,a bench
+aigciqa2023_sample_001170,2.96706337612481,a kitchen
+aigciqa2023_sample_002317,3.48969117884512,a kitchen
+aigciqa2023_sample_001475,2.6358441161283945,a kitchen
+aigciqa2023_sample_001788,3.18404341990922,a kitchen
+aigciqa2023_sample_000890,2.9537553650758404,a kitchen
+aigciqa2023_sample_000993,3.080620240462055,a kitchen
+aigciqa2023_sample_001715,3.09296695700431,a kitchen
+aigciqa2023_sample_001387,3.091641959681265,a kitchen
+aigciqa2023_sample_001521,2.7913407080025348,a kitchen
+aigciqa2023_sample_001791,2.310040366571025,a kitchen
+aigciqa2023_sample_000867,2.8242317543747304,a kitchen
+aigciqa2023_sample_000184,2.538320909242145,a kitchen
+aigciqa2023_sample_002219,2.592174196449405,a kitchen
+aigciqa2023_sample_001221,2.658529798177925,a kitchen
+aigciqa2023_sample_001529,2.9675594700805097,a kitchen
+aigciqa2023_sample_000445,2.745186733927275,a kitchen
+aigciqa2023_sample_002148,2.88096081513588,a kitchen
+aigciqa2023_sample_000519,2.8630965741387246,a kitchen
+aigciqa2023_sample_000600,1.9692786252632049,a kitchen
+aigciqa2023_sample_000275,3.2706581434053543,a kitchen
+aigciqa2023_sample_001474,3.2036078380369197,a kitchen
+aigciqa2023_sample_001109,1.88642627179403,a kitchen
+aigciqa2023_sample_000435,3.01293004397238,a kitchen
+aigciqa2023_sample_000885,3.0996720793209898,a kitchen
+aigciqa2023_sample_000844,2.683990064196045,a fall landscape
+aigciqa2023_sample_002255,2.705871693657345,a fall landscape
+aigciqa2023_sample_001082,2.7248937682630197,a fall landscape
+aigciqa2023_sample_000126,3.1141453167918005,a fall landscape
+aigciqa2023_sample_001352,3.23087684401302,a fall landscape
+aigciqa2023_sample_000803,2.93840183631344,a fall landscape
+aigciqa2023_sample_001226,3.4003747406934304,a fall landscape
+aigciqa2023_sample_000746,3.3030865834005145,a fall landscape
+aigciqa2023_sample_000329,3.131175377016585,a fall landscape
+aigciqa2023_sample_001679,2.612177490341285,a fall landscape
+aigciqa2023_sample_000550,3.18859933369733,a fall landscape
+aigciqa2023_sample_001136,2.778702889740725,a fall landscape
+aigciqa2023_sample_001911,3.031995975353145,a fall landscape
+aigciqa2023_sample_001395,2.636793888325175,a fall landscape
+aigciqa2023_sample_000546,2.9191920977482697,a fall landscape
+aigciqa2023_sample_001320,2.986021594408095,a fall landscape
+aigciqa2023_sample_001419,3.1445329212727096,a fall landscape
+aigciqa2023_sample_001344,2.385722274405045,a fall landscape
+aigciqa2023_sample_002115,2.7558418125941095,a fall landscape
+aigciqa2023_sample_002350,2.879754501832325,a fall landscape
+aigciqa2023_sample_001676,2.983269194700635,a fall landscape
+aigciqa2023_sample_000863,3.104846957486105,a fall landscape
+aigciqa2023_sample_000925,1.8830564637352851,a fall landscape
+aigciqa2023_sample_001110,3.2766952690600397,a fall landscape
+aigciqa2023_sample_001345,2.6989160310363802,A giraffe walking through a green grass covered field
+aigciqa2023_sample_001391,2.8588797705693247,A giraffe walking through a green grass covered field
+aigciqa2023_sample_000369,2.5166123724663496,A giraffe walking through a green grass covered field
+aigciqa2023_sample_000416,1.96314633961677,A giraffe walking through a green grass covered field
+aigciqa2023_sample_000234,3.3434470868328448,A giraffe walking through a green grass covered field
+aigciqa2023_sample_000775,2.65496120051415,A giraffe walking through a green grass covered field
+aigciqa2023_sample_000433,3.243303250330765,A giraffe walking through a green grass covered field
+aigciqa2023_sample_000307,3.02993356610128,A giraffe walking through a green grass covered field
+aigciqa2023_sample_001406,2.32643071080328,A giraffe walking through a green grass covered field
+aigciqa2023_sample_001680,2.483129038402525,A giraffe walking through a green grass covered field
+aigciqa2023_sample_001617,2.68969655171007,A giraffe walking through a green grass covered field
+aigciqa2023_sample_001865,2.3482033461194,A giraffe walking through a green grass covered field
+aigciqa2023_sample_001449,1.901754985698555,A giraffe walking through a green grass covered field
+aigciqa2023_sample_000239,2.23006983870116,A giraffe walking through a green grass covered field
+aigciqa2023_sample_000311,2.11196062835181,A giraffe walking through a green grass covered field
+aigciqa2023_sample_001581,2.151948660871245,A giraffe walking through a green grass covered field
+aigciqa2023_sample_002014,2.9013906593779897,A giraffe walking through a green grass covered field
+aigciqa2023_sample_002299,2.91254039752196,A giraffe walking through a green grass covered field
+aigciqa2023_sample_001434,2.8951997991496654,A giraffe walking through a green grass covered field
+aigciqa2023_sample_000766,1.90148373891595,A giraffe walking through a green grass covered field
+aigciqa2023_sample_001415,3.0418017640045703,A giraffe walking through a green grass covered field
+aigciqa2023_sample_001105,3.06478997286305,A giraffe walking through a green grass covered field
+aigciqa2023_sample_000258,2.61065747039793,A giraffe walking through a green grass covered field
+aigciqa2023_sample_001349,2.8220486234609705,A giraffe walking through a green grass covered field
+aigciqa2023_sample_001958,3.149304506562885,a teddy bear on a skateboard
+aigciqa2023_sample_002322,2.76485070726411,a teddy bear on a skateboard
+aigciqa2023_sample_001065,2.4207419921125646,a teddy bear on a skateboard
+aigciqa2023_sample_000987,2.769736228235105,a teddy bear on a skateboard
+aigciqa2023_sample_000531,2.8401557284021,a teddy bear on a skateboard
+aigciqa2023_sample_001801,2.9813742053648196,a teddy bear on a skateboard
+aigciqa2023_sample_000909,2.78397650364891,a teddy bear on a skateboard
+aigciqa2023_sample_001927,2.92935784513975,a teddy bear on a skateboard
+aigciqa2023_sample_000764,2.0295737773044094,a teddy bear on a skateboard
+aigciqa2023_sample_001023,1.973202072757455,a teddy bear on a skateboard
+aigciqa2023_sample_000428,1.993256888787035,a teddy bear on a skateboard
+aigciqa2023_sample_001914,2.202105897081525,a teddy bear on a skateboard
+aigciqa2023_sample_001600,1.949086914549125,a teddy bear on a skateboard
+aigciqa2023_sample_001364,2.3117027691207253,a teddy bear on a skateboard
+aigciqa2023_sample_000675,2.04278316719331,a teddy bear on a skateboard
+aigciqa2023_sample_001180,2.2566210069043597,a teddy bear on a skateboard
+aigciqa2023_sample_002247,3.1720992303143647,a teddy bear on a skateboard
+aigciqa2023_sample_000819,3.183521274434825,a teddy bear on a skateboard
+aigciqa2023_sample_001335,2.9257241300591446,a teddy bear on a skateboard
+aigciqa2023_sample_000128,2.09937404783444,a teddy bear on a skateboard
+aigciqa2023_sample_001877,2.408108617707315,a teddy bear on a skateboard
+aigciqa2023_sample_000527,2.343756911244235,a teddy bear on a skateboard
+aigciqa2023_sample_000578,2.82054698230009,a teddy bear on a skateboard
+aigciqa2023_sample_001796,2.212533858412385,a teddy bear on a skateboard
+aigciqa2023_sample_000706,2.7835694196891203,A heart made of chocolate
+aigciqa2023_sample_000707,2.80302323858433,A heart made of chocolate
+aigciqa2023_sample_000978,3.053661234758035,A heart made of chocolate
+aigciqa2023_sample_000737,3.110960994772745,A heart made of chocolate
+aigciqa2023_sample_001183,2.76119309604468,A heart made of chocolate
+aigciqa2023_sample_001785,2.52160200730419,A heart made of chocolate
+aigciqa2023_sample_000877,2.71322636573442,A heart made of chocolate
+aigciqa2023_sample_001271,2.855594657066895,A heart made of chocolate
+aigciqa2023_sample_000209,2.054658122910415,A heart made of chocolate
+aigciqa2023_sample_000526,2.236966488325485,A heart made of chocolate
+aigciqa2023_sample_001108,2.745294773976835,A heart made of chocolate
+aigciqa2023_sample_001547,2.7480025436768902,A heart made of chocolate
+aigciqa2023_sample_000215,2.65767821527446,A heart made of chocolate
+aigciqa2023_sample_000723,2.70358760176929,A heart made of chocolate
+aigciqa2023_sample_000387,2.595511722047955,A heart made of chocolate
+aigciqa2023_sample_001597,2.48952650708496,A heart made of chocolate
+aigciqa2023_sample_000741,3.17306681921673,A heart made of chocolate
+aigciqa2023_sample_000391,2.3359079994127048,A heart made of chocolate
+aigciqa2023_sample_000530,3.2283677700508253,A heart made of chocolate
+aigciqa2023_sample_000462,2.8805686246905,A heart made of chocolate
+aigciqa2023_sample_000466,2.009700810067315,A heart made of chocolate
+aigciqa2023_sample_001943,2.95196659378603,A heart made of chocolate
+aigciqa2023_sample_000396,2.8029330656062252,A heart made of chocolate
+aigciqa2023_sample_001201,2.388747033201335,A heart made of chocolate
+aigciqa2023_sample_002152,2.39320227086306,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_000814,1.9393870114266951,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_002266,2.237196558668455,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_001993,2.334249727262065,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_000680,2.86560385182465,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_000195,2.578763319352335,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_001448,2.4839608684496195,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_002256,2.831805775638405,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_000761,1.9473061083954946,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_000440,2.062441482190745,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_001249,2.141964110467115,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_002396,1.980241405993355,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_001662,2.1280417027235896,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_000747,2.0117239471871744,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_000160,2.123229207093775,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_001373,1.6136771661472349,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_001855,2.58131524593407,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_001650,1.950194504720475,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_000071,2.40312787801576,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_000736,2.351339627634755,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_001611,2.163431620847395,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_001029,2.023853250783525,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_000821,2.070092759074135,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_000254,1.949844635786375,a dolphin in an astronaut suit on saturn
+aigciqa2023_sample_000759,2.691599201291715,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_000899,2.9305001982859995,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_000116,2.2294281177237347,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_001641,3.0496806837277,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_001918,3.17803749292777,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_001199,2.342986395677415,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_002395,2.6544692539424055,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_000081,2.54584673677979,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_000585,2.089943924770285,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_001305,2.538068520868385,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_002349,2.47000805623673,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_000055,2.24391278170289,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_000131,2.2298202812973003,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_002139,2.15228204322635,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_001734,2.1964189052225698,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_001426,2.367653985181585,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_002209,2.940806779914435,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_000630,2.75031429269452,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_000976,2.795673360129305,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_000708,2.5867449741309603,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_002093,2.19818526637787,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_001030,2.403595128688255,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_000151,2.8845139206493697,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_000980,2.17956103568053,purple lego dollhouse with a pool and a swing
+aigciqa2023_sample_001303,2.961133250100005,a teddy bear on a skateboard in times square
+aigciqa2023_sample_000182,2.3885217414838698,a teddy bear on a skateboard in times square
+aigciqa2023_sample_000919,3.092029547385205,a teddy bear on a skateboard in times square
+aigciqa2023_sample_001053,3.01381422450784,a teddy bear on a skateboard in times square
+aigciqa2023_sample_001806,2.98609271015626,a teddy bear on a skateboard in times square
+aigciqa2023_sample_000865,3.170582767944285,a teddy bear on a skateboard in times square
+aigciqa2023_sample_001733,3.033419971484145,a teddy bear on a skateboard in times square
+aigciqa2023_sample_001350,2.756693461056015,a teddy bear on a skateboard in times square
+aigciqa2023_sample_002161,2.0498552945062496,a teddy bear on a skateboard in times square
+aigciqa2023_sample_000535,2.0636540745511898,a teddy bear on a skateboard in times square
+aigciqa2023_sample_002039,2.197112036616965,a teddy bear on a skateboard in times square
+aigciqa2023_sample_001383,2.13692133605831,a teddy bear on a skateboard in times square
+aigciqa2023_sample_001464,1.9744333118207449,a teddy bear on a skateboard in times square
+aigciqa2023_sample_000878,1.99509356223897,a teddy bear on a skateboard in times square
+aigciqa2023_sample_000095,2.11727806821126,a teddy bear on a skateboard in times square
+aigciqa2023_sample_001700,1.66244888727481,a teddy bear on a skateboard in times square
+aigciqa2023_sample_000536,2.8443789237642103,a teddy bear on a skateboard in times square
+aigciqa2023_sample_000034,2.93489011832206,a teddy bear on a skateboard in times square
+aigciqa2023_sample_001144,3.0862992187896654,a teddy bear on a skateboard in times square
+aigciqa2023_sample_001202,2.40878867047755,a teddy bear on a skateboard in times square
+aigciqa2023_sample_000450,3.01461337009615,a teddy bear on a skateboard in times square
+aigciqa2023_sample_002100,2.636622168887225,a teddy bear on a skateboard in times square
+aigciqa2023_sample_000757,2.67468152931458,a teddy bear on a skateboard in times square
+aigciqa2023_sample_001119,2.26843356695643,a teddy bear on a skateboard in times square
+aigciqa2023_sample_001490,2.330608734014415,a sword slicing through a loaf of bread
+aigciqa2023_sample_000790,2.6705592246327603,a sword slicing through a loaf of bread
+aigciqa2023_sample_001083,2.7385475655269005,a sword slicing through a loaf of bread
+aigciqa2023_sample_000639,2.7813077753154003,a sword slicing through a loaf of bread
+aigciqa2023_sample_000442,2.53379751933,a sword slicing through a loaf of bread
+aigciqa2023_sample_001296,2.9199343403608498,a sword slicing through a loaf of bread
+aigciqa2023_sample_002069,2.6211474034715696,a sword slicing through a loaf of bread
+aigciqa2023_sample_002221,3.2087157889824045,a sword slicing through a loaf of bread
+aigciqa2023_sample_002189,1.957426653279105,a sword slicing through a loaf of bread
+aigciqa2023_sample_001657,1.9368045941280252,a sword slicing through a loaf of bread
+aigciqa2023_sample_001885,2.1072062398960294,a sword slicing through a loaf of bread
+aigciqa2023_sample_001586,2.010025401114465,a sword slicing through a loaf of bread
+aigciqa2023_sample_000972,1.858068394662785,a sword slicing through a loaf of bread
+aigciqa2023_sample_001546,1.772766402971975,a sword slicing through a loaf of bread
+aigciqa2023_sample_002009,1.8488447617130648,a sword slicing through a loaf of bread
+aigciqa2023_sample_000152,2.087742116723805,a sword slicing through a loaf of bread
+aigciqa2023_sample_000930,3.00305525286438,a sword slicing through a loaf of bread
+aigciqa2023_sample_001014,2.748556841696445,a sword slicing through a loaf of bread
+aigciqa2023_sample_000667,2.6014438842698,a sword slicing through a loaf of bread
+aigciqa2023_sample_000166,1.86055923480571,a sword slicing through a loaf of bread
+aigciqa2023_sample_000624,2.8130591293896403,a sword slicing through a loaf of bread
+aigciqa2023_sample_001841,2.5153662726195254,a sword slicing through a loaf of bread
+aigciqa2023_sample_000185,1.929943506304965,a sword slicing through a loaf of bread
+aigciqa2023_sample_000575,1.959765786865345,a sword slicing through a loaf of bread
+aigciqa2023_sample_001579,2.841299659090625,A photo of a lotus flower made of water.
+aigciqa2023_sample_000441,2.80856164588428,A photo of a lotus flower made of water.
+aigciqa2023_sample_000360,2.6485527846179853,A photo of a lotus flower made of water.
+aigciqa2023_sample_000424,2.615914079803305,A photo of a lotus flower made of water.
+aigciqa2023_sample_000467,2.72388239782193,A photo of a lotus flower made of water.
+aigciqa2023_sample_000798,2.3648910663725444,A photo of a lotus flower made of water.
+aigciqa2023_sample_000713,2.56015710901426,A photo of a lotus flower made of water.
+aigciqa2023_sample_000172,2.6300878485669497,A photo of a lotus flower made of water.
+aigciqa2023_sample_000744,2.24572779021472,A photo of a lotus flower made of water.
+aigciqa2023_sample_001649,2.4138350011912952,A photo of a lotus flower made of water.
+aigciqa2023_sample_000595,2.2571899906329653,A photo of a lotus flower made of water.
+aigciqa2023_sample_002325,2.468937471000185,A photo of a lotus flower made of water.
+aigciqa2023_sample_001845,2.5368798845804497,A photo of a lotus flower made of water.
+aigciqa2023_sample_000574,2.34972630259321,A photo of a lotus flower made of water.
+aigciqa2023_sample_000017,2.0625864338268247,A photo of a lotus flower made of water.
+aigciqa2023_sample_000108,2.240912080028925,A photo of a lotus flower made of water.
+aigciqa2023_sample_002272,2.5717079574742154,A photo of a lotus flower made of water.
+aigciqa2023_sample_000247,2.58757192756128,A photo of a lotus flower made of water.
+aigciqa2023_sample_000577,2.68655112810382,A photo of a lotus flower made of water.
+aigciqa2023_sample_001726,2.90221213619761,A photo of a lotus flower made of water.
+aigciqa2023_sample_001633,2.4066270169564947,A photo of a lotus flower made of water.
+aigciqa2023_sample_001465,2.8436882531959053,A photo of a lotus flower made of water.
+aigciqa2023_sample_001574,2.353072199099305,A photo of a lotus flower made of water.
+aigciqa2023_sample_001778,2.46080317296476,A photo of a lotus flower made of water.
+aigciqa2023_sample_000470,1.85652941861761,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_001166,2.59292237202642,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_002002,1.858047934865485,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_001071,2.3361219538607,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_001902,2.3978676246613646,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_002289,1.93005136103102,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_001532,2.8098414519695902,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_001298,2.3804558538447496,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_001092,2.05279424447164,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_001215,2.2144035156062998,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_002312,2.0366894158278153,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_000503,1.948952811557745,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_001942,1.67972169045396,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_000989,2.22396954594764,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_001042,1.85437833321189,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_002389,1.9947687398938996,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_000383,2.303743571739255,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_000871,1.955880021848625,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_001889,2.037362900549895,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_000137,2.313902331902285,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_000548,2.39175135032393,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_001707,1.90658110765589,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_002308,2.2694238463832446,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_000227,1.949300241336255,"a cartoon of a dog saying ""I see what you did there"""
+aigciqa2023_sample_001120,2.158588077051565,the word 'APPLE' on an apple
+aigciqa2023_sample_000035,2.166207828691765,the word 'APPLE' on an apple
+aigciqa2023_sample_001635,2.333786814414915,the word 'APPLE' on an apple
+aigciqa2023_sample_000521,2.2354049834881353,the word 'APPLE' on an apple
+aigciqa2023_sample_001814,2.41821897517592,the word 'APPLE' on an apple
+aigciqa2023_sample_001553,2.255671607863885,the word 'APPLE' on an apple
+aigciqa2023_sample_001619,3.186313276179795,the word 'APPLE' on an apple
+aigciqa2023_sample_001168,2.529573117824675,the word 'APPLE' on an apple
+aigciqa2023_sample_001454,1.997782471819325,the word 'APPLE' on an apple
+aigciqa2023_sample_000054,2.302321568297705,the word 'APPLE' on an apple
+aigciqa2023_sample_001502,2.201703149129275,the word 'APPLE' on an apple
+aigciqa2023_sample_001869,2.39125922242096,the word 'APPLE' on an apple
+aigciqa2023_sample_001165,1.945465051181955,the word 'APPLE' on an apple
+aigciqa2023_sample_000829,1.9863742059612748,the word 'APPLE' on an apple
+aigciqa2023_sample_002231,1.7802833561551652,the word 'APPLE' on an apple
+aigciqa2023_sample_000375,1.824362435158475,the word 'APPLE' on an apple
+aigciqa2023_sample_001766,2.850991455548055,the word 'APPLE' on an apple
+aigciqa2023_sample_002213,2.17913783039831,the word 'APPLE' on an apple
+aigciqa2023_sample_001570,2.407044041188815,the word 'APPLE' on an apple
+aigciqa2023_sample_000036,2.2682425389663448,the word 'APPLE' on an apple
+aigciqa2023_sample_002335,1.95237530233745,the word 'APPLE' on an apple
+aigciqa2023_sample_001511,2.077832420990865,the word 'APPLE' on an apple
+aigciqa2023_sample_000870,2.174356446752165,the word 'APPLE' on an apple
+aigciqa2023_sample_000982,2.473199806822185,the word 'APPLE' on an apple
+aigciqa2023_sample_001078,2.7789509749184598,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_002270,2.7116357719957302,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_001631,2.4852701215015447,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_002279,2.851447071597385,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_001038,2.68284598165889,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_002278,2.56488552773095,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_000300,2.39857328653359,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_000688,2.3307212343571644,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_002135,2.418427598488455,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_001446,2.01349651899903,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_002388,2.247417913861555,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_000296,2.04761864474546,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_000016,2.060749119569235,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_000308,1.978379083953715,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_000294,2.2356303030316447,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_000452,2.4400795930665544,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_000505,2.2306045884298302,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_000133,2.687748734011115,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_000952,2.40640961287335,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_002185,2.5753726330792297,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_000917,2.1683792482822946,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_001851,2.759615462781685,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_001232,2.407024159256245,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_000314,2.364528489773075,a store front with 'Grassy Meadow' written on it
+aigciqa2023_sample_001712,2.65851891594577,three children on a couch
+aigciqa2023_sample_002347,2.7477758991290404,three children on a couch
+aigciqa2023_sample_000119,2.419583348383825,three children on a couch
+aigciqa2023_sample_002354,1.9346234418161845,three children on a couch
+aigciqa2023_sample_000625,2.8091704861677904,three children on a couch
+aigciqa2023_sample_001549,2.768800457207035,three children on a couch
+aigciqa2023_sample_000279,2.90854255048931,three children on a couch
+aigciqa2023_sample_000883,2.888699269872645,three children on a couch
+aigciqa2023_sample_000602,1.726002500705325,three children on a couch
+aigciqa2023_sample_001565,1.6190316661953998,three children on a couch
+aigciqa2023_sample_000888,1.946218129667415,three children on a couch
+aigciqa2023_sample_001666,1.7778817812119698,three children on a couch
+aigciqa2023_sample_001720,2.14169383749175,three children on a couch
+aigciqa2023_sample_002275,2.108648620209665,three children on a couch
+aigciqa2023_sample_000155,2.459857697484655,three children on a couch
+aigciqa2023_sample_002260,1.9245059446879,three children on a couch
+aigciqa2023_sample_000474,2.6797573790693345,three children on a couch
+aigciqa2023_sample_000338,2.3369413024998247,three children on a couch
+aigciqa2023_sample_002118,2.631786335042865,three children on a couch
+aigciqa2023_sample_001928,1.955156912690155,three children on a couch
+aigciqa2023_sample_001675,2.336572208646995,three children on a couch
+aigciqa2023_sample_002330,3.2032564019957803,three children on a couch
+aigciqa2023_sample_001358,1.9684274574487501,three children on a couch
+aigciqa2023_sample_000641,3.0141448775533455,three children on a couch
+aigciqa2023_sample_001467,2.083070335095875,a tennis court with three yellow cones on it
+aigciqa2023_sample_002145,2.6503594589242,a tennis court with three yellow cones on it
+aigciqa2023_sample_000556,1.8429031453338098,a tennis court with three yellow cones on it
+aigciqa2023_sample_000384,2.12254698234816,a tennis court with three yellow cones on it
+aigciqa2023_sample_001584,2.29177958174458,a tennis court with three yellow cones on it
+aigciqa2023_sample_000007,2.79251124242631,a tennis court with three yellow cones on it
+aigciqa2023_sample_000141,2.794767613238735,a tennis court with three yellow cones on it
+aigciqa2023_sample_000720,2.1681022483836845,a tennis court with three yellow cones on it
+aigciqa2023_sample_001062,2.55393272850444,a tennis court with three yellow cones on it
+aigciqa2023_sample_001275,1.9335064377395246,a tennis court with three yellow cones on it
+aigciqa2023_sample_002110,1.7251639732154551,a tennis court with three yellow cones on it
+aigciqa2023_sample_000817,1.8747777310787601,a tennis court with three yellow cones on it
+aigciqa2023_sample_001854,2.35725948442574,a tennis court with three yellow cones on it
+aigciqa2023_sample_001829,2.1998479843517,a tennis court with three yellow cones on it
+aigciqa2023_sample_000460,2.12928464448695,a tennis court with three yellow cones on it
+aigciqa2023_sample_002343,1.96741540803554,a tennis court with three yellow cones on it
+aigciqa2023_sample_001164,2.0503152711370793,a tennis court with three yellow cones on it
+aigciqa2023_sample_001288,2.145239665054215,a tennis court with three yellow cones on it
+aigciqa2023_sample_000447,2.089867506549195,a tennis court with three yellow cones on it
+aigciqa2023_sample_002012,2.210223845929325,a tennis court with three yellow cones on it
+aigciqa2023_sample_001370,2.301396645301225,a tennis court with three yellow cones on it
+aigciqa2023_sample_000088,2.2009110231000446,a tennis court with three yellow cones on it
+aigciqa2023_sample_000271,2.0425779709275798,a tennis court with three yellow cones on it
+aigciqa2023_sample_001072,2.3457744705069548,a tennis court with three yellow cones on it
+aigciqa2023_sample_000561,2.825847684088605,two people facing each other
+aigciqa2023_sample_001248,2.86617901182673,two people facing each other
+aigciqa2023_sample_000562,2.48693589679605,two people facing each other
+aigciqa2023_sample_000019,2.8824812600370104,two people facing each other
+aigciqa2023_sample_000603,3.1488573510956304,two people facing each other
+aigciqa2023_sample_002287,3.07716353670941,two people facing each other
+aigciqa2023_sample_001304,2.9503298160881704,two people facing each other
+aigciqa2023_sample_001466,3.00508377948979,two people facing each other
+aigciqa2023_sample_000714,1.742282675815765,two people facing each other
+aigciqa2023_sample_000429,1.57670305172629,two people facing each other
+aigciqa2023_sample_002356,1.677335725028375,two people facing each other
+aigciqa2023_sample_001741,1.8552750264562001,two people facing each other
+aigciqa2023_sample_002102,2.1972699828478195,two people facing each other
+aigciqa2023_sample_000008,2.0659705832329047,two people facing each other
+aigciqa2023_sample_000163,2.170408777534985,two people facing each other
+aigciqa2023_sample_002329,2.127050715797545,two people facing each other
+aigciqa2023_sample_000298,2.13512700221221,two people facing each other
+aigciqa2023_sample_001861,1.502269567690575,two people facing each other
+aigciqa2023_sample_001237,3.0911260022930804,two people facing each other
+aigciqa2023_sample_000118,2.48559630071895,two people facing each other
+aigciqa2023_sample_000262,2.4608575825423147,two people facing each other
+aigciqa2023_sample_001742,2.848597220079535,two people facing each other
+aigciqa2023_sample_002368,2.278898330941475,two people facing each other
+aigciqa2023_sample_002045,1.933968912624905,two people facing each other
+aigciqa2023_sample_000072,2.76636224926301,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_000787,3.097556221017395,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_001292,2.90011788137994,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_000138,3.359128915375705,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_000068,3.174592132309555,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_001747,2.56766930195113,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_001224,2.832123263092935,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_001953,2.656948523844955,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_001240,1.8835375500017346,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_000448,2.3486293206479445,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_001420,1.9180740920654695,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_001607,2.02687161566846,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_002025,1.970839633184425,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_001719,2.157850781628505,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_000975,2.0050625010423495,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_002313,2.063990341619055,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_002282,3.0887704556530404,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_001938,2.791856534911905,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_001925,2.0303964002487795,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_001469,2.80670261387998,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_000200,2.79050336437388,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_000146,2.8275153666945303,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_001145,2.5393021250093,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_001032,3.399506316583985,a close-up of an old-fashioned cocktail
+aigciqa2023_sample_002113,2.7187993503638346,We painted the wall with cracks.
+aigciqa2023_sample_000904,3.1316852410776503,We painted the wall with cracks.
+aigciqa2023_sample_000378,2.5873183256481305,We painted the wall with cracks.
+aigciqa2023_sample_001088,2.9382174743917,We painted the wall with cracks.
+aigciqa2023_sample_000353,2.56798192206272,We painted the wall with cracks.
+aigciqa2023_sample_000554,2.5661426223205854,We painted the wall with cracks.
+aigciqa2023_sample_000607,3.0811722894792197,We painted the wall with cracks.
+aigciqa2023_sample_002019,2.91093144570333,We painted the wall with cracks.
+aigciqa2023_sample_001991,1.56735553377156,We painted the wall with cracks.
+aigciqa2023_sample_001527,1.77956786727751,We painted the wall with cracks.
+aigciqa2023_sample_000946,2.091206331280335,We painted the wall with cracks.
+aigciqa2023_sample_001231,1.91345959396931,We painted the wall with cracks.
+aigciqa2023_sample_002262,2.535019587485565,We painted the wall with cracks.
+aigciqa2023_sample_002181,2.384891231780765,We painted the wall with cracks.
+aigciqa2023_sample_002283,2.5037076029600103,We painted the wall with cracks.
+aigciqa2023_sample_001811,2.3053838864443,We painted the wall with cracks.
+aigciqa2023_sample_001790,3.1425748105010047,We painted the wall with cracks.
+aigciqa2023_sample_000509,1.929557846332555,We painted the wall with cracks.
+aigciqa2023_sample_000270,2.652671947278185,We painted the wall with cracks.
+aigciqa2023_sample_002129,3.2770400744078003,We painted the wall with cracks.
+aigciqa2023_sample_002128,2.631981478050385,We painted the wall with cracks.
+aigciqa2023_sample_000292,2.4249798207461497,We painted the wall with cracks.
+aigciqa2023_sample_000944,2.996125160900665,We painted the wall with cracks.
+aigciqa2023_sample_000403,3.0058139685394245,We painted the wall with cracks.
+aigciqa2023_sample_001194,2.265341639073735,a kitchen without a refrigerator
+aigciqa2023_sample_001163,1.91272746475605,a kitchen without a refrigerator
+aigciqa2023_sample_000496,2.051633282232165,a kitchen without a refrigerator
+aigciqa2023_sample_002276,2.7016027795139,a kitchen without a refrigerator
+aigciqa2023_sample_002173,2.4230556682284297,a kitchen without a refrigerator
+aigciqa2023_sample_000742,2.277484341050085,a kitchen without a refrigerator
+aigciqa2023_sample_000211,2.40102562500837,a kitchen without a refrigerator
+aigciqa2023_sample_000323,2.8097719481792898,a kitchen without a refrigerator
+aigciqa2023_sample_000860,2.340136689338155,a kitchen without a refrigerator
+aigciqa2023_sample_002177,2.059885827745055,a kitchen without a refrigerator
+aigciqa2023_sample_001772,2.7917889594272,a kitchen without a refrigerator
+aigciqa2023_sample_002253,2.605530817262215,a kitchen without a refrigerator
+aigciqa2023_sample_002230,2.1885738182294694,a kitchen without a refrigerator
+aigciqa2023_sample_002192,2.378767506348325,a kitchen without a refrigerator
+aigciqa2023_sample_000021,2.68761628637141,a kitchen without a refrigerator
+aigciqa2023_sample_000333,2.172633297789845,a kitchen without a refrigerator
+aigciqa2023_sample_000340,2.7980037877060697,a kitchen without a refrigerator
+aigciqa2023_sample_000563,2.23094024575975,a kitchen without a refrigerator
+aigciqa2023_sample_002166,2.42942687474628,a kitchen without a refrigerator
+aigciqa2023_sample_002008,2.165579953242355,a kitchen without a refrigerator
+aigciqa2023_sample_000738,2.18192395872106,a kitchen without a refrigerator
+aigciqa2023_sample_000191,1.9744077078638549,a kitchen without a refrigerator
+aigciqa2023_sample_000640,2.4506260235450448,a kitchen without a refrigerator
+aigciqa2023_sample_001374,1.9754542518981748,a kitchen without a refrigerator

@@ -1,0 +1,321 @@
+sample_id,score,prompt
+pku_i2iqa_sample_001201,3.3725,"white dog, running on a dirt path, blue collar"
+pku_i2iqa_sample_000003,4.211,"white dog, running on a dirt path, blue collar"
+pku_i2iqa_sample_000004,3.36,"white dog, running on a dirt path, blue collar"
+pku_i2iqa_sample_000005,4.18,"white dog, running on a dirt path, blue collar"
+pku_i2iqa_sample_000603,3.455,"white dog, running on a dirt path, blue collar"
+pku_i2iqa_sample_000604,2.97,"white dog, running on a dirt path, blue collar"
+pku_i2iqa_sample_001401,3.8775,"white dog, running on a dirt path, blue collar"
+pku_i2iqa_sample_000605,4.2438,"white dog, running on a dirt path, blue collar"
+pku_i2iqa_sample_001202,4.155,"white samoyed dog, sitting in the grass with leaves on the ground"
+pku_i2iqa_sample_000006,4.485,"white samoyed dog, sitting in the grass with leaves on the ground"
+pku_i2iqa_sample_000007,3.736,"white samoyed dog, sitting in the grass with leaves on the ground"
+pku_i2iqa_sample_000008,4.13,"white samoyed dog, sitting in the grass with leaves on the ground"
+pku_i2iqa_sample_001402,4.6129,"white samoyed dog, sitting in the grass with leaves on the ground"
+pku_i2iqa_sample_000606,4.516,"white samoyed dog, sitting in the grass with leaves on the ground"
+pku_i2iqa_sample_000607,4.4625,"white samoyed dog, sitting in the grass with leaves on the ground"
+pku_i2iqa_sample_000608,4.55,"white samoyed dog, sitting in the grass with leaves on the ground"
+pku_i2iqa_sample_000018,2.195,"snail, sitting on a green stem"
+pku_i2iqa_sample_000019,3.38,"snail, sitting on a green stem"
+pku_i2iqa_sample_001206,2.0367,"snail, sitting on a green stem"
+pku_i2iqa_sample_000020,2.4886,"snail, sitting on a green stem"
+pku_i2iqa_sample_000618,4.086,"snail, sitting on a green stem"
+pku_i2iqa_sample_000619,3.7773,"snail, sitting on a green stem"
+pku_i2iqa_sample_001406,3.486,"snail, sitting on a green stem"
+pku_i2iqa_sample_000620,3.285,"snail, sitting on a green stem"
+pku_i2iqa_sample_000027,4.2733,"turtle, swimming in the ocean"
+pku_i2iqa_sample_000028,4.502,"turtle, swimming in the ocean"
+pku_i2iqa_sample_000029,4.248,"turtle, swimming in the ocean"
+pku_i2iqa_sample_001209,4.3367,"turtle, swimming in the ocean"
+pku_i2iqa_sample_000627,4.1373,"turtle, swimming in the ocean"
+pku_i2iqa_sample_000628,4.29,"turtle, swimming in the ocean"
+pku_i2iqa_sample_001409,4.1529,"turtle, swimming in the ocean"
+pku_i2iqa_sample_000629,4.3586,"turtle, swimming in the ocean"
+pku_i2iqa_sample_000030,4.2214,"turtle, sitting on top of a rock"
+pku_i2iqa_sample_000031,4.115,"turtle, sitting on top of a rock"
+pku_i2iqa_sample_000032,4.03,"turtle, sitting on top of a rock"
+pku_i2iqa_sample_001210,4.2657,"turtle, sitting on top of a rock"
+pku_i2iqa_sample_000630,4.1667,"turtle, sitting on top of a rock"
+pku_i2iqa_sample_000631,3.9286,"turtle, sitting on top of a rock"
+pku_i2iqa_sample_000632,4.0887,"turtle, sitting on top of a rock"
+pku_i2iqa_sample_001410,3.9217,"turtle, sitting on top of a rock"
+pku_i2iqa_sample_000033,4.1617,"lizard, sitting on a branch of a plant"
+pku_i2iqa_sample_000034,4.1438,"lizard, sitting on a branch of a plant"
+pku_i2iqa_sample_001211,3.94,"lizard, sitting on a branch of a plant"
+pku_i2iqa_sample_000035,4.475,"lizard, sitting on a branch of a plant"
+pku_i2iqa_sample_001411,4.131,"lizard, sitting on a branch of a plant"
+pku_i2iqa_sample_000633,4.2167,"lizard, sitting on a branch of a plant"
+pku_i2iqa_sample_000634,4.1955,"lizard, sitting on a branch of a plant"
+pku_i2iqa_sample_000635,3.8833,"lizard, sitting on a branch of a plant"
+pku_i2iqa_sample_000036,3.9183,"duck, swimming in the water"
+pku_i2iqa_sample_000037,3.6286,"duck, swimming in the water"
+pku_i2iqa_sample_001212,3.8567,"duck, swimming in the water"
+pku_i2iqa_sample_000038,3.6129,"duck, swimming in the water"
+pku_i2iqa_sample_000636,4.1186,"duck, swimming in the water"
+pku_i2iqa_sample_001412,3.6233,"duck, swimming in the water"
+pku_i2iqa_sample_000637,3.145,"duck, swimming in the water"
+pku_i2iqa_sample_000638,4.0711,"duck, swimming in the water"
+pku_i2iqa_sample_001217,3.345,a spider in a web with a flower in the background
+pku_i2iqa_sample_000051,2.544,a spider in a web with a flower in the background
+pku_i2iqa_sample_000052,2.9167,a spider in a web with a flower in the background
+pku_i2iqa_sample_000053,1.7275,a spider in a web with a flower in the background
+pku_i2iqa_sample_000651,3.6457,a spider in a web with a flower in the background
+pku_i2iqa_sample_000652,3.2725,a spider in a web with a flower in the background
+pku_i2iqa_sample_000653,2.088,a spider in a web with a flower in the background
+pku_i2iqa_sample_001417,3.908,a spider in a web with a flower in the background
+pku_i2iqa_sample_001219,4.158,there are many shells that are on a white surface
+pku_i2iqa_sample_000057,1.9133,there are many shells that are on a white surface
+pku_i2iqa_sample_000058,3.986,there are many shells that are on a white surface
+pku_i2iqa_sample_000059,4.135,there are many shells that are on a white surface
+pku_i2iqa_sample_000657,2.6933,there are many shells that are on a white surface
+pku_i2iqa_sample_000658,0.7175,there are many shells that are on a white surface
+pku_i2iqa_sample_000659,4.1812,there are many shells that are on a white surface
+pku_i2iqa_sample_001419,2.102,there are many shells that are on a white surface
+pku_i2iqa_sample_000060,3.9214,a crab on a sandy beach with a pink shell
+pku_i2iqa_sample_001220,3.6533,a crab on a sandy beach with a pink shell
+pku_i2iqa_sample_000061,3.458,a crab on a sandy beach with a pink shell
+pku_i2iqa_sample_000062,3.815,a crab on a sandy beach with a pink shell
+pku_i2iqa_sample_000660,3.5657,a crab on a sandy beach with a pink shell
+pku_i2iqa_sample_000661,3.4383,a crab on a sandy beach with a pink shell
+pku_i2iqa_sample_001420,3.61,a crab on a sandy beach with a pink shell
+pku_i2iqa_sample_000662,2.864,a crab on a sandy beach with a pink shell
+pku_i2iqa_sample_000066,3.2871,there is a wolf standing in the grass with a wolf behind him
+pku_i2iqa_sample_000067,2.8125,there is a wolf standing in the grass with a wolf behind him
+pku_i2iqa_sample_001222,3.2557,there is a wolf standing in the grass with a wolf behind him
+pku_i2iqa_sample_000068,3.4817,there is a wolf standing in the grass with a wolf behind him
+pku_i2iqa_sample_001422,2.9478,there is a wolf standing in the grass with a wolf behind him
+pku_i2iqa_sample_000666,4.155,there is a wolf standing in the grass with a wolf behind him
+pku_i2iqa_sample_000667,4.37,there is a wolf standing in the grass with a wolf behind him
+pku_i2iqa_sample_000668,3.8375,there is a wolf standing in the grass with a wolf behind him
+pku_i2iqa_sample_001223,4.1417,"fox, standing in the grass and flowers"
+pku_i2iqa_sample_000069,3.995,"fox, standing in the grass and flowers"
+pku_i2iqa_sample_000070,3.345,"fox, standing in the grass and flowers"
+pku_i2iqa_sample_000071,3.822,"fox, standing in the grass and flowers"
+pku_i2iqa_sample_001423,0.7163,"fox, standing in the grass and flowers"
+pku_i2iqa_sample_000669,4.0825,"fox, standing in the grass and flowers"
+pku_i2iqa_sample_000670,1.072,"fox, standing in the grass and flowers"
+pku_i2iqa_sample_000671,0.676,"fox, standing in the grass and flowers"
+pku_i2iqa_sample_000087,4.19,"brown bear, standing on a rock in a river"
+pku_i2iqa_sample_000088,3.6633,"brown bear, standing on a rock in a river"
+pku_i2iqa_sample_000089,2.94,"brown bear, standing on a rock in a river"
+pku_i2iqa_sample_001229,4.13,"brown bear, standing on a rock in a river"
+pku_i2iqa_sample_000687,3.99,"brown bear, standing on a rock in a river"
+pku_i2iqa_sample_001429,3.9071,"brown bear, standing on a rock in a river"
+pku_i2iqa_sample_000688,3.7267,"brown bear, standing on a rock in a river"
+pku_i2iqa_sample_000689,3.9386,"brown bear, standing on a rock in a river"
+pku_i2iqa_sample_000102,3.36,there is a grasshopper that is sitting on a branch
+pku_i2iqa_sample_000103,3.3714,there is a grasshopper that is sitting on a branch
+pku_i2iqa_sample_001234,4.0433,there is a grasshopper that is sitting on a branch
+pku_i2iqa_sample_000104,3.495,there is a grasshopper that is sitting on a branch
+pku_i2iqa_sample_000702,3.9,there is a grasshopper that is sitting on a branch
+pku_i2iqa_sample_000703,4.005,there is a grasshopper that is sitting on a branch
+pku_i2iqa_sample_001434,3.595,there is a grasshopper that is sitting on a branch
+pku_i2iqa_sample_000704,3.8225,there is a grasshopper that is sitting on a branch
+pku_i2iqa_sample_000105,4.1362,a dragonfly perched on a twig
+pku_i2iqa_sample_001235,3.49,a dragonfly perched on a twig
+pku_i2iqa_sample_000106,4.155,a dragonfly perched on a twig
+pku_i2iqa_sample_000107,4.0083,a dragonfly perched on a twig
+pku_i2iqa_sample_001435,4.0988,a dragonfly perched on a twig
+pku_i2iqa_sample_000705,3.895,a dragonfly perched on a twig
+pku_i2iqa_sample_000706,3.9225,a dragonfly perched on a twig
+pku_i2iqa_sample_000707,4.1078,a dragonfly perched on a twig
+pku_i2iqa_sample_000117,4.2638,"rabbit, sitting in the grass"
+pku_i2iqa_sample_000118,4.1275,"rabbit, sitting in the grass"
+pku_i2iqa_sample_000119,4.0462,"rabbit, sitting in the grass"
+pku_i2iqa_sample_001239,4.456,"rabbit, sitting in the grass"
+pku_i2iqa_sample_001439,4.36,"rabbit, sitting in the grass"
+pku_i2iqa_sample_000717,4.4962,"rabbit, sitting in the grass"
+pku_i2iqa_sample_000718,4.3112,"rabbit, sitting in the grass"
+pku_i2iqa_sample_000719,4.2657,"rabbit, sitting in the grass"
+pku_i2iqa_sample_000126,3.8243,"squirrel, walking on a fence"
+pku_i2iqa_sample_000127,3.62,"squirrel, walking on a fence"
+pku_i2iqa_sample_000128,3.7525,"squirrel, walking on a fence"
+pku_i2iqa_sample_001242,4.135,"squirrel, walking on a fence"
+pku_i2iqa_sample_000726,3.5433,"squirrel, walking on a fence"
+pku_i2iqa_sample_000727,3.515,"squirrel, walking on a fence"
+pku_i2iqa_sample_001442,3.53,"squirrel, walking on a fence"
+pku_i2iqa_sample_000728,3.9325,"squirrel, walking on a fence"
+pku_i2iqa_sample_000195,4.0414,a red lipstick with a black background
+pku_i2iqa_sample_000196,3.62,a red lipstick with a black background
+pku_i2iqa_sample_000197,4.1567,a red lipstick with a black background
+pku_i2iqa_sample_001265,4.04,a red lipstick with a black background
+pku_i2iqa_sample_000795,0.865,a red lipstick with a black background
+pku_i2iqa_sample_000796,1.1025,a red lipstick with a black background
+pku_i2iqa_sample_000797,1.236,a red lipstick with a black background
+pku_i2iqa_sample_001465,0.9333,a red lipstick with a black background
+pku_i2iqa_sample_001268,3.4933,yellow cabs and taxis are parked in a busy city street
+pku_i2iqa_sample_000204,3.9325,yellow cabs and taxis are parked in a busy city street
+pku_i2iqa_sample_000205,4.0533,yellow cabs and taxis are parked in a busy city street
+pku_i2iqa_sample_000206,3.6343,yellow cabs and taxis are parked in a busy city street
+pku_i2iqa_sample_001468,4.13,yellow cabs and taxis are parked in a busy city street
+pku_i2iqa_sample_000804,4.1257,yellow cabs and taxis are parked in a busy city street
+pku_i2iqa_sample_000805,3.56,yellow cabs and taxis are parked in a busy city street
+pku_i2iqa_sample_000806,4.135,yellow cabs and taxis are parked in a busy city street
+pku_i2iqa_sample_001279,3.2312,ambulance driving down a road with a sign on the side of it
+pku_i2iqa_sample_000237,3.38,ambulance driving down a road with a sign on the side of it
+pku_i2iqa_sample_000238,3.712,ambulance driving down a road with a sign on the side of it
+pku_i2iqa_sample_000239,3.102,ambulance driving down a road with a sign on the side of it
+pku_i2iqa_sample_000837,3.4917,ambulance driving down a road with a sign on the side of it
+pku_i2iqa_sample_000838,3.3362,ambulance driving down a road with a sign on the side of it
+pku_i2iqa_sample_000839,3.148,ambulance driving down a road with a sign on the side of it
+pku_i2iqa_sample_001479,3.116,ambulance driving down a road with a sign on the side of it
+pku_i2iqa_sample_001293,3.498,a broccoli head in a brown bowl
+pku_i2iqa_sample_000279,3.2225,a broccoli head in a brown bowl
+pku_i2iqa_sample_000280,4.0638,a broccoli head in a brown bowl
+pku_i2iqa_sample_000281,3.6267,a broccoli head in a brown bowl
+pku_i2iqa_sample_000879,2.9086,a broccoli head in a brown bowl
+pku_i2iqa_sample_000880,2.465,a broccoli head in a brown bowl
+pku_i2iqa_sample_001493,3.102,a broccoli head in a brown bowl
+pku_i2iqa_sample_000881,3.72,a broccoli head in a brown bowl
+pku_i2iqa_sample_001297,3.71,"a church with a large stained glass window, inspiring gothic architecture"
+pku_i2iqa_sample_000291,3.675,"a church with a large stained glass window, inspiring gothic architecture"
+pku_i2iqa_sample_000292,3.382,"a church with a large stained glass window, inspiring gothic architecture"
+pku_i2iqa_sample_000293,4.1311,"a church with a large stained glass window, inspiring gothic architecture"
+pku_i2iqa_sample_001497,3.2333,"a church with a large stained glass window, inspiring gothic architecture"
+pku_i2iqa_sample_000891,3.8062,"a church with a large stained glass window, inspiring gothic architecture"
+pku_i2iqa_sample_000892,3.75,"a church with a large stained glass window, inspiring gothic architecture"
+pku_i2iqa_sample_000893,3.81,"a church with a large stained glass window, inspiring gothic architecture"
+pku_i2iqa_sample_000303,3.7425,"a jar filled with coins and a string, scattered gold coins, piles of gold coins"
+pku_i2iqa_sample_000304,3.87,"a jar filled with coins and a string, scattered gold coins, piles of gold coins"
+pku_i2iqa_sample_001301,3.764,"a jar filled with coins and a string, scattered gold coins, piles of gold coins"
+pku_i2iqa_sample_000305,3.6,"a jar filled with coins and a string, scattered gold coins, piles of gold coins"
+pku_i2iqa_sample_000903,3.9544,"a jar filled with coins and a string, scattered gold coins, piles of gold coins"
+pku_i2iqa_sample_000904,3.6243,"a jar filled with coins and a string, scattered gold coins, piles of gold coins"
+pku_i2iqa_sample_001501,3.7867,"a jar filled with coins and a string, scattered gold coins, piles of gold coins"
+pku_i2iqa_sample_000905,3.6417,"a jar filled with coins and a string, scattered gold coins, piles of gold coins"
+pku_i2iqa_sample_000309,3.1187,"black phalacrocorax carbo, sitting on a post in the water, outstretched wings"
+pku_i2iqa_sample_001303,3.3833,"black phalacrocorax carbo, sitting on a post in the water, outstretched wings"
+pku_i2iqa_sample_000310,3.98,"black phalacrocorax carbo, sitting on a post in the water, outstretched wings"
+pku_i2iqa_sample_000311,3.0688,"black phalacrocorax carbo, sitting on a post in the water, outstretched wings"
+pku_i2iqa_sample_001503,3.538,"black phalacrocorax carbo, sitting on a post in the water, outstretched wings"
+pku_i2iqa_sample_000909,3.3729,"black phalacrocorax carbo, sitting on a post in the water, outstretched wings"
+pku_i2iqa_sample_000910,2.8778,"black phalacrocorax carbo, sitting on a post in the water, outstretched wings"
+pku_i2iqa_sample_000911,3.4067,"black phalacrocorax carbo, sitting on a post in the water, outstretched wings"
+pku_i2iqa_sample_000318,3.5267,"there is a large yellow bulldozer that is dumping dirt, mining scrap metal"
+pku_i2iqa_sample_000319,3.86,"there is a large yellow bulldozer that is dumping dirt, mining scrap metal"
+pku_i2iqa_sample_000320,3.2813,"there is a large yellow bulldozer that is dumping dirt, mining scrap metal"
+pku_i2iqa_sample_001306,3.7271,"there is a large yellow bulldozer that is dumping dirt, mining scrap metal"
+pku_i2iqa_sample_000918,3.8,"there is a large yellow bulldozer that is dumping dirt, mining scrap metal"
+pku_i2iqa_sample_000919,3.896,"there is a large yellow bulldozer that is dumping dirt, mining scrap metal"
+pku_i2iqa_sample_000920,3.3514,"there is a large yellow bulldozer that is dumping dirt, mining scrap metal"
+pku_i2iqa_sample_001506,3.8167,"there is a large yellow bulldozer that is dumping dirt, mining scrap metal"
+pku_i2iqa_sample_000321,3.46,there is a glass of a drink with a candy cane on it
+pku_i2iqa_sample_000322,2.7012,there is a glass of a drink with a candy cane on it
+pku_i2iqa_sample_000323,2.9829,there is a glass of a drink with a candy cane on it
+pku_i2iqa_sample_001307,3.2087,there is a glass of a drink with a candy cane on it
+pku_i2iqa_sample_001507,3.9878,there is a glass of a drink with a candy cane on it
+pku_i2iqa_sample_000921,3.87,there is a glass of a drink with a candy cane on it
+pku_i2iqa_sample_000922,3.76,there is a glass of a drink with a candy cane on it
+pku_i2iqa_sample_000923,3.5717,there is a glass of a drink with a candy cane on it
+pku_i2iqa_sample_000327,3.4175,there are many peach blossoms on a branch with a bee
+pku_i2iqa_sample_000328,3.618,there are many peach blossoms on a branch with a bee
+pku_i2iqa_sample_000329,2.9856,there are many peach blossoms on a branch with a bee
+pku_i2iqa_sample_001309,3.9583,there are many peach blossoms on a branch with a bee
+pku_i2iqa_sample_000927,4.035,there are many peach blossoms on a branch with a bee
+pku_i2iqa_sample_000928,4.2283,there are many peach blossoms on a branch with a bee
+pku_i2iqa_sample_001509,4.0525,there are many peach blossoms on a branch with a bee
+pku_i2iqa_sample_000929,3.72,there are many peach blossoms on a branch with a bee
+pku_i2iqa_sample_000330,4.001,there are many oranges and a slice of orange on a table
+pku_i2iqa_sample_000331,4.2143,there are many oranges and a slice of orange on a table
+pku_i2iqa_sample_000332,4.1371,there are many oranges and a slice of orange on a table
+pku_i2iqa_sample_001310,3.175,there are many oranges and a slice of orange on a table
+pku_i2iqa_sample_000930,3.97,there are many oranges and a slice of orange on a table
+pku_i2iqa_sample_000931,3.3933,there are many oranges and a slice of orange on a table
+pku_i2iqa_sample_001510,3.6871,there are many oranges and a slice of orange on a table
+pku_i2iqa_sample_000932,3.795,there are many oranges and a slice of orange on a table
+pku_i2iqa_sample_000372,3.545,"a siam fish with a black background, betta fish, long flowing fins, red scales on his back"
+pku_i2iqa_sample_000373,3.626,"a siam fish with a black background, betta fish, long flowing fins, red scales on his back"
+pku_i2iqa_sample_001324,3.73,"a siam fish with a black background, betta fish, long flowing fins, red scales on his back"
+pku_i2iqa_sample_000374,3.652,"a siam fish with a black background, betta fish, long flowing fins, red scales on his back"
+pku_i2iqa_sample_001524,4.07,"a siam fish with a black background, betta fish, long flowing fins, red scales on his back"
+pku_i2iqa_sample_000972,3.9186,"a siam fish with a black background, betta fish, long flowing fins, red scales on his back"
+pku_i2iqa_sample_000973,3.31,"a siam fish with a black background, betta fish, long flowing fins, red scales on his back"
+pku_i2iqa_sample_000974,3.8833,"a siam fish with a black background, betta fish, long flowing fins, red scales on his back"
+pku_i2iqa_sample_000384,3.532,"there is a red couch and a table with a lamp on it, thomas kinkade. cute cozy room, warm colored furniture, popular interior design style"
+pku_i2iqa_sample_000385,3.4883,"there is a red couch and a table with a lamp on it, thomas kinkade. cute cozy room, warm colored furniture, popular interior design style"
+pku_i2iqa_sample_001328,3.385,"there is a red couch and a table with a lamp on it, thomas kinkade. cute cozy room, warm colored furniture, popular interior design style"
+pku_i2iqa_sample_000386,3.7233,"there is a red couch and a table with a lamp on it, thomas kinkade. cute cozy room, warm colored furniture, popular interior design style"
+pku_i2iqa_sample_001528,3.9271,"there is a red couch and a table with a lamp on it, thomas kinkade. cute cozy room, warm colored furniture, popular interior design style"
+pku_i2iqa_sample_000984,4.028,"there is a red couch and a table with a lamp on it, thomas kinkade. cute cozy room, warm colored furniture, popular interior design style"
+pku_i2iqa_sample_000985,3.9667,"there is a red couch and a table with a lamp on it, thomas kinkade. cute cozy room, warm colored furniture, popular interior design style"
+pku_i2iqa_sample_000986,4.0933,"there is a red couch and a table with a lamp on it, thomas kinkade. cute cozy room, warm colored furniture, popular interior design style"
+pku_i2iqa_sample_001330,3.2371,bridge over a body of water with a boat in the water
+pku_i2iqa_sample_000390,3.4,bridge over a body of water with a boat in the water
+pku_i2iqa_sample_000391,3.1367,bridge over a body of water with a boat in the water
+pku_i2iqa_sample_000392,3.01,bridge over a body of water with a boat in the water
+pku_i2iqa_sample_000990,4.0557,bridge over a body of water with a boat in the water
+pku_i2iqa_sample_000991,3.9675,bridge over a body of water with a boat in the water
+pku_i2iqa_sample_000992,2.8671,bridge over a body of water with a boat in the water
+pku_i2iqa_sample_001530,4.0344,bridge over a body of water with a boat in the water
+pku_i2iqa_sample_000396,3.4786,there is a microphone with headphones on it and a microphone stand
+pku_i2iqa_sample_001332,3.3314,there is a microphone with headphones on it and a microphone stand
+pku_i2iqa_sample_000397,2.25,there is a microphone with headphones on it and a microphone stand
+pku_i2iqa_sample_000398,2.9963,there is a microphone with headphones on it and a microphone stand
+pku_i2iqa_sample_001532,2.6533,there is a microphone with headphones on it and a microphone stand
+pku_i2iqa_sample_000996,2.195,there is a microphone with headphones on it and a microphone stand
+pku_i2iqa_sample_000997,2.4267,there is a microphone with headphones on it and a microphone stand
+pku_i2iqa_sample_000998,2.806,there is a microphone with headphones on it and a microphone stand
+pku_i2iqa_sample_000420,2.6712,there are some oak acorns hanging from a tree branch with leaves
+pku_i2iqa_sample_001340,2.9167,there are some oak acorns hanging from a tree branch with leaves
+pku_i2iqa_sample_000421,2.9975,there are some oak acorns hanging from a tree branch with leaves
+pku_i2iqa_sample_000422,3.2517,there are some oak acorns hanging from a tree branch with leaves
+pku_i2iqa_sample_001020,3.6886,there are some oak acorns hanging from a tree branch with leaves
+pku_i2iqa_sample_001021,3.8967,there are some oak acorns hanging from a tree branch with leaves
+pku_i2iqa_sample_001540,4.188,there are some oak acorns hanging from a tree branch with leaves
+pku_i2iqa_sample_001022,3.854,there are some oak acorns hanging from a tree branch with leaves
+pku_i2iqa_sample_001348,3.264,"someone is making a vase on a potters wheel with a small piece of clay, handmade pottery, hand built ceramics"
+pku_i2iqa_sample_000444,2.7643,"someone is making a vase on a potters wheel with a small piece of clay, handmade pottery, hand built ceramics"
+pku_i2iqa_sample_000445,3.05,"someone is making a vase on a potters wheel with a small piece of clay, handmade pottery, hand built ceramics"
+pku_i2iqa_sample_000446,3.618,"someone is making a vase on a potters wheel with a small piece of clay, handmade pottery, hand built ceramics"
+pku_i2iqa_sample_001044,3.704,"someone is making a vase on a potters wheel with a small piece of clay, handmade pottery, hand built ceramics"
+pku_i2iqa_sample_001548,3.5917,"someone is making a vase on a potters wheel with a small piece of clay, handmade pottery, hand built ceramics"
+pku_i2iqa_sample_001045,4.1525,"someone is making a vase on a potters wheel with a small piece of clay, handmade pottery, hand built ceramics"
+pku_i2iqa_sample_001046,3.8725,"someone is making a vase on a potters wheel with a small piece of clay, handmade pottery, hand built ceramics"
+pku_i2iqa_sample_000468,2.2438,a couple of nuts and a bolt on a ground
+pku_i2iqa_sample_000469,2.634,a couple of nuts and a bolt on a ground
+pku_i2iqa_sample_000470,3.06,a couple of nuts and a bolt on a ground
+pku_i2iqa_sample_001356,2.74,a couple of nuts and a bolt on a ground
+pku_i2iqa_sample_001556,1.4317,a couple of nuts and a bolt on a ground
+pku_i2iqa_sample_001068,1.9733,a couple of nuts and a bolt on a ground
+pku_i2iqa_sample_001069,1.104,a couple of nuts and a bolt on a ground
+pku_i2iqa_sample_001070,1.2544,a couple of nuts and a bolt on a ground
+pku_i2iqa_sample_001380,3.928,there are many sunflowers that are blooming in the field
+pku_i2iqa_sample_000540,4.174,there are many sunflowers that are blooming in the field
+pku_i2iqa_sample_000541,3.8225,there are many sunflowers that are blooming in the field
+pku_i2iqa_sample_000542,4.116,there are many sunflowers that are blooming in the field
+pku_i2iqa_sample_001580,4.0857,there are many sunflowers that are blooming in the field
+pku_i2iqa_sample_001140,2.465,there are many sunflowers that are blooming in the field
+pku_i2iqa_sample_001141,3.9311,there are many sunflowers that are blooming in the field
+pku_i2iqa_sample_001142,4.075,there are many sunflowers that are blooming in the field
+pku_i2iqa_sample_001384,3.8543,there is a toilet and a shower in a bathroom with tiled walls
+pku_i2iqa_sample_000552,2.486,there is a toilet and a shower in a bathroom with tiled walls
+pku_i2iqa_sample_000553,3.028,there is a toilet and a shower in a bathroom with tiled walls
+pku_i2iqa_sample_000554,3.3333,there is a toilet and a shower in a bathroom with tiled walls
+pku_i2iqa_sample_001152,4.0075,there is a toilet and a shower in a bathroom with tiled walls
+pku_i2iqa_sample_001153,3.442,there is a toilet and a shower in a bathroom with tiled walls
+pku_i2iqa_sample_001584,3.8971,there is a toilet and a shower in a bathroom with tiled walls
+pku_i2iqa_sample_001154,3.4333,there is a toilet and a shower in a bathroom with tiled walls
+pku_i2iqa_sample_000576,2.8086,a man playing drums on the beach
+pku_i2iqa_sample_000577,3.17,a man playing drums on the beach
+pku_i2iqa_sample_000578,3.654,a man playing drums on the beach
+pku_i2iqa_sample_001392,3.8967,a man playing drums on the beach
+pku_i2iqa_sample_001176,4.0243,a man playing drums on the beach
+pku_i2iqa_sample_001592,4.05,a man playing drums on the beach
+pku_i2iqa_sample_001177,4.1578,a man playing drums on the beach
+pku_i2iqa_sample_001178,3.8338,a man playing drums on the beach
+pku_i2iqa_sample_001395,3.7286,a radio sitting on a table with a blurry background
+pku_i2iqa_sample_000585,3.3889,a radio sitting on a table with a blurry background
+pku_i2iqa_sample_000586,3.589,a radio sitting on a table with a blurry background
+pku_i2iqa_sample_000587,4.0725,a radio sitting on a table with a blurry background
+pku_i2iqa_sample_001185,3.3317,a radio sitting on a table with a blurry background
+pku_i2iqa_sample_001186,3.8171,a radio sitting on a table with a blurry background
+pku_i2iqa_sample_001187,3.838,a radio sitting on a table with a blurry background
+pku_i2iqa_sample_001595,2.4625,a radio sitting on a table with a blurry background
+pku_i2iqa_sample_000591,3.382,there is a scale with two coins on it and a gold plate
+pku_i2iqa_sample_001397,2.6217,there is a scale with two coins on it and a gold plate
+pku_i2iqa_sample_000592,3.4762,there is a scale with two coins on it and a gold plate
+pku_i2iqa_sample_000593,3.248,there is a scale with two coins on it and a gold plate
+pku_i2iqa_sample_001191,3.64,there is a scale with two coins on it and a gold plate
+pku_i2iqa_sample_001192,3.3275,there is a scale with two coins on it and a gold plate
+pku_i2iqa_sample_001597,3.8,there is a scale with two coins on it and a gold plate
+pku_i2iqa_sample_001193,3.74,there is a scale with two coins on it and a gold plate

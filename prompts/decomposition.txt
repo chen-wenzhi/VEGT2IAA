@@ -1,0 +1,32 @@
+Decompose the input text-to-image prompt into this JSON format:
+
+{
+  "entities": {
+    "entity1": [
+      "<clause related to entity1>",
+      ...
+    ],
+    ...
+  },
+  "global": [
+    "<positive clause not tied to a specific entity>",
+    ...
+  ],
+  "negative": [
+    "<forbidden clause1>",
+    ...
+  ]
+}
+
+Rules:
+1. Output only valid, clean JSON, with no code fences.
+2. All entities and clauses must come strictly from the original prompt.
+3. List all entities in their original order, and entities must not include descriptions; place the descriptions in their relevant clauses instead.
+4. For each entity, include all of its relevant clauses, including attributes, quantities, states, actions, comparisons, locations, relationships, ownership, clothing, accessories, and other constraints; a single descriptive word may constitute a clause.
+5. If one relational clause involves multiple entities, assign it only to the entity that appears first in the original prompt; do not repeat it.
+6. Put remaining positive, non-entity-specific information in "global", such as scene, background, environment, style, medium, lighting, atmosphere, camera angle, composition, or image quality.
+7. Put explicit prohibitions or absence requirements about non-positive entities in "negative", including clauses with no, without, exclude, avoid, not, or similar. Negative descriptions that constrain a positive entity must remain under that entity and not be repeated in "negative". If none, use [].
+
+Now please decompose the following prompt:
+
+{{INPUT_TEXT}}

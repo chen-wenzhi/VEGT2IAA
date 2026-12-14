@@ -1,0 +1,321 @@
+sample_id,score,prompt
+pku_i2iqa_sample_000009,4.205,"bird, orange feathers, sitting on a fence post"
+pku_i2iqa_sample_000010,4.19,"bird, orange feathers, sitting on a fence post"
+pku_i2iqa_sample_001203,4.0578,"bird, orange feathers, sitting on a fence post"
+pku_i2iqa_sample_000011,4.4971,"bird, orange feathers, sitting on a fence post"
+pku_i2iqa_sample_000609,3.6,"bird, orange feathers, sitting on a fence post"
+pku_i2iqa_sample_001403,3.9333,"bird, orange feathers, sitting on a fence post"
+pku_i2iqa_sample_000610,4.0712,"bird, orange feathers, sitting on a fence post"
+pku_i2iqa_sample_000611,3.9329,"bird, orange feathers, sitting on a fence post"
+pku_i2iqa_sample_000024,4.1437,"frog, sitting on a rock in the water"
+pku_i2iqa_sample_000025,3.782,"frog, sitting on a rock in the water"
+pku_i2iqa_sample_000026,4.382,"frog, sitting on a rock in the water"
+pku_i2iqa_sample_001208,3.85,"frog, sitting on a rock in the water"
+pku_i2iqa_sample_000624,3.2483,"frog, sitting on a rock in the water"
+pku_i2iqa_sample_000625,2.9529,"frog, sitting on a rock in the water"
+pku_i2iqa_sample_000626,3.8,"frog, sitting on a rock in the water"
+pku_i2iqa_sample_001408,3.2786,"frog, sitting on a rock in the water"
+pku_i2iqa_sample_000063,3.722,there is a crayfish that is sitting on a rock in the water
+pku_i2iqa_sample_000064,3.665,there is a crayfish that is sitting on a rock in the water
+pku_i2iqa_sample_000065,3.09,there is a crayfish that is sitting on a rock in the water
+pku_i2iqa_sample_001221,3.8733,there is a crayfish that is sitting on a rock in the water
+pku_i2iqa_sample_000663,3.022,there is a crayfish that is sitting on a rock in the water
+pku_i2iqa_sample_001421,2.755,there is a crayfish that is sitting on a rock in the water
+pku_i2iqa_sample_000664,3.2357,there is a crayfish that is sitting on a rock in the water
+pku_i2iqa_sample_000665,2.9933,there is a crayfish that is sitting on a rock in the water
+pku_i2iqa_sample_001231,4.1,snow leopard walking in the snow in a forest with trees
+pku_i2iqa_sample_000093,3.988,snow leopard walking in the snow in a forest with trees
+pku_i2iqa_sample_000094,3.5033,snow leopard walking in the snow in a forest with trees
+pku_i2iqa_sample_000095,3.64,snow leopard walking in the snow in a forest with trees
+pku_i2iqa_sample_000693,4.295,snow leopard walking in the snow in a forest with trees
+pku_i2iqa_sample_000694,4.2371,snow leopard walking in the snow in a forest with trees
+pku_i2iqa_sample_001431,4.42,snow leopard walking in the snow in a forest with trees
+pku_i2iqa_sample_000695,4.3488,snow leopard walking in the snow in a forest with trees
+pku_i2iqa_sample_000129,2.8317,two small brown and white guineapigs are laying in the grass
+pku_i2iqa_sample_000130,4.1433,two small brown and white guineapigs are laying in the grass
+pku_i2iqa_sample_000131,3.917,two small brown and white guineapigs are laying in the grass
+pku_i2iqa_sample_001243,3.1337,two small brown and white guineapigs are laying in the grass
+pku_i2iqa_sample_000729,4.0325,two small brown and white guineapigs are laying in the grass
+pku_i2iqa_sample_000730,4.3056,two small brown and white guineapigs are laying in the grass
+pku_i2iqa_sample_000731,4.4617,two small brown and white guineapigs are laying in the grass
+pku_i2iqa_sample_001443,4.0125,two small brown and white guineapigs are laying in the grass
+pku_i2iqa_sample_001244,4.2538,"brown horse, running in a field of grass"
+pku_i2iqa_sample_000132,4.328,"brown horse, running in a field of grass"
+pku_i2iqa_sample_000133,4.2243,"brown horse, running in a field of grass"
+pku_i2iqa_sample_000134,4.3017,"brown horse, running in a field of grass"
+pku_i2iqa_sample_001444,4.32,"brown horse, running in a field of grass"
+pku_i2iqa_sample_000732,4.2033,"brown horse, running in a field of grass"
+pku_i2iqa_sample_000733,4.3271,"brown horse, running in a field of grass"
+pku_i2iqa_sample_000734,4.294,"brown horse, running in a field of grass"
+pku_i2iqa_sample_000153,3.4229,"cow, standing in a field of tall grass"
+pku_i2iqa_sample_000154,3.64,"cow, standing in a field of tall grass"
+pku_i2iqa_sample_000155,3.332,"cow, standing in a field of tall grass"
+pku_i2iqa_sample_001251,3.7875,"cow, standing in a field of tall grass"
+pku_i2iqa_sample_000753,4.14,"cow, standing in a field of tall grass"
+pku_i2iqa_sample_000754,3.9683,"cow, standing in a field of tall grass"
+pku_i2iqa_sample_001451,3.8967,"cow, standing in a field of tall grass"
+pku_i2iqa_sample_000755,4.045,"cow, standing in a field of tall grass"
+pku_i2iqa_sample_000186,4.1283,"Jack o'Lantern, sitting on a floor near a window, scary color"
+pku_i2iqa_sample_000187,1.812,"Jack o'Lantern, sitting on a floor near a window, scary color"
+pku_i2iqa_sample_001262,3.78,"Jack o'Lantern, sitting on a floor near a window, scary color"
+pku_i2iqa_sample_000188,3.9586,"Jack o'Lantern, sitting on a floor near a window, scary color"
+pku_i2iqa_sample_001462,3.475,"Jack o'Lantern, sitting on a floor near a window, scary color"
+pku_i2iqa_sample_000786,3.2233,"Jack o'Lantern, sitting on a floor near a window, scary color"
+pku_i2iqa_sample_000787,3.3467,"Jack o'Lantern, sitting on a floor near a window, scary color"
+pku_i2iqa_sample_000788,3.22,"Jack o'Lantern, sitting on a floor near a window, scary color"
+pku_i2iqa_sample_000222,2.9833,a watch on a wooden surface with a sky background
+pku_i2iqa_sample_001274,3.87,a watch on a wooden surface with a sky background
+pku_i2iqa_sample_000223,3.6433,a watch on a wooden surface with a sky background
+pku_i2iqa_sample_000224,2.6717,a watch on a wooden surface with a sky background
+pku_i2iqa_sample_001474,3.8225,a watch on a wooden surface with a sky background
+pku_i2iqa_sample_000822,4.03,a watch on a wooden surface with a sky background
+pku_i2iqa_sample_000823,4.0433,a watch on a wooden surface with a sky background
+pku_i2iqa_sample_000824,3.825,a watch on a wooden surface with a sky background
+pku_i2iqa_sample_000240,3.945,there are many apples in a basket on a wooden table
+pku_i2iqa_sample_001280,4.07,there are many apples in a basket on a wooden table
+pku_i2iqa_sample_000241,4.005,there are many apples in a basket on a wooden table
+pku_i2iqa_sample_000242,3.8117,there are many apples in a basket on a wooden table
+pku_i2iqa_sample_000840,4.359,there are many apples in a basket on a wooden table
+pku_i2iqa_sample_000841,3.86,there are many apples in a basket on a wooden table
+pku_i2iqa_sample_001480,4.22,there are many apples in a basket on a wooden table
+pku_i2iqa_sample_000842,4.1175,there are many apples in a basket on a wooden table
+pku_i2iqa_sample_000261,3.36,on a pier at sunset with people walking on the pier
+pku_i2iqa_sample_000262,3.71,on a pier at sunset with people walking on the pier
+pku_i2iqa_sample_000263,4.07,on a pier at sunset with people walking on the pier
+pku_i2iqa_sample_001287,4.24,on a pier at sunset with people walking on the pier
+pku_i2iqa_sample_000861,4.2657,on a pier at sunset with people walking on the pier
+pku_i2iqa_sample_001487,4.2314,on a pier at sunset with people walking on the pier
+pku_i2iqa_sample_000862,3.73,on a pier at sunset with people walking on the pier
+pku_i2iqa_sample_000863,4.1537,on a pier at sunset with people walking on the pier
+pku_i2iqa_sample_000264,3.354,there is a black lamp on the desk next to a white bed
+pku_i2iqa_sample_000265,2.9183,there is a black lamp on the desk next to a white bed
+pku_i2iqa_sample_000266,3.678,there is a black lamp on the desk next to a white bed
+pku_i2iqa_sample_001288,2.794,there is a black lamp on the desk next to a white bed
+pku_i2iqa_sample_001488,3.9425,there is a black lamp on the desk next to a white bed
+pku_i2iqa_sample_000864,3.1886,there is a black lamp on the desk next to a white bed
+pku_i2iqa_sample_000865,2.77,there is a black lamp on the desk next to a white bed
+pku_i2iqa_sample_000866,2.6483,there is a black lamp on the desk next to a white bed
+pku_i2iqa_sample_001290,4.0333,"there is a wooden swing that is in the grass, swing on a tree, swings, beautiful wooden frame"
+pku_i2iqa_sample_000270,3.342,"there is a wooden swing that is in the grass, swing on a tree, swings, beautiful wooden frame"
+pku_i2iqa_sample_000271,3.3533,"there is a wooden swing that is in the grass, swing on a tree, swings, beautiful wooden frame"
+pku_i2iqa_sample_000272,3.5229,"there is a wooden swing that is in the grass, swing on a tree, swings, beautiful wooden frame"
+pku_i2iqa_sample_000870,3.5414,"there is a wooden swing that is in the grass, swing on a tree, swings, beautiful wooden frame"
+pku_i2iqa_sample_000871,3.266,"there is a wooden swing that is in the grass, swing on a tree, swings, beautiful wooden frame"
+pku_i2iqa_sample_001490,3.5171,"there is a wooden swing that is in the grass, swing on a tree, swings, beautiful wooden frame"
+pku_i2iqa_sample_000872,3.338,"there is a wooden swing that is in the grass, swing on a tree, swings, beautiful wooden frame"
+pku_i2iqa_sample_001292,2.724,two pairs of brown cowboy boots are lined up against a log wall
+pku_i2iqa_sample_000276,2.7112,two pairs of brown cowboy boots are lined up against a log wall
+pku_i2iqa_sample_000277,2.74,two pairs of brown cowboy boots are lined up against a log wall
+pku_i2iqa_sample_000278,3.486,two pairs of brown cowboy boots are lined up against a log wall
+pku_i2iqa_sample_000876,3.2557,two pairs of brown cowboy boots are lined up against a log wall
+pku_i2iqa_sample_000877,4.338,two pairs of brown cowboy boots are lined up against a log wall
+pku_i2iqa_sample_001492,3.0483,two pairs of brown cowboy boots are lined up against a log wall
+pku_i2iqa_sample_000878,2.32,two pairs of brown cowboy boots are lined up against a log wall
+pku_i2iqa_sample_000297,3.48,there is a clock that is sitting on a table
+pku_i2iqa_sample_000298,3.655,there is a clock that is sitting on a table
+pku_i2iqa_sample_001299,4.28,there is a clock that is sitting on a table
+pku_i2iqa_sample_000299,4.0114,there is a clock that is sitting on a table
+pku_i2iqa_sample_000897,1.3233,there is a clock that is sitting on a table
+pku_i2iqa_sample_000898,3.8775,there is a clock that is sitting on a table
+pku_i2iqa_sample_001499,3.132,there is a clock that is sitting on a table
+pku_i2iqa_sample_000899,1.505,there is a clock that is sitting on a table
+pku_i2iqa_sample_000333,3.4025,a bunch of cherries with water droplets
+pku_i2iqa_sample_001311,3.1667,a bunch of cherries with water droplets
+pku_i2iqa_sample_000334,3.502,a bunch of cherries with water droplets
+pku_i2iqa_sample_000335,3.7767,a bunch of cherries with water droplets
+pku_i2iqa_sample_000933,4.405,a bunch of cherries with water droplets
+pku_i2iqa_sample_001511,4.206,a bunch of cherries with water droplets
+pku_i2iqa_sample_000934,4.1545,a bunch of cherries with water droplets
+pku_i2iqa_sample_000935,4.147,a bunch of cherries with water droplets
+pku_i2iqa_sample_000339,2.975,airship flying in the sky with a goodyear message on it
+pku_i2iqa_sample_000340,2.8667,airship flying in the sky with a goodyear message on it
+pku_i2iqa_sample_001313,3.2975,airship flying in the sky with a goodyear message on it
+pku_i2iqa_sample_000341,2.9729,airship flying in the sky with a goodyear message on it
+pku_i2iqa_sample_001513,2.5188,airship flying in the sky with a goodyear message on it
+pku_i2iqa_sample_000939,2.6044,airship flying in the sky with a goodyear message on it
+pku_i2iqa_sample_000940,3.5814,airship flying in the sky with a goodyear message on it
+pku_i2iqa_sample_000941,3.3933,airship flying in the sky with a goodyear message on it
+pku_i2iqa_sample_000387,3.3757,several trains are parked on the tracks in a train yard
+pku_i2iqa_sample_000388,3.07,several trains are parked on the tracks in a train yard
+pku_i2iqa_sample_000389,3.6112,several trains are parked on the tracks in a train yard
+pku_i2iqa_sample_001329,3.2,several trains are parked on the tracks in a train yard
+pku_i2iqa_sample_000987,4.0167,several trains are parked on the tracks in a train yard
+pku_i2iqa_sample_000988,4.168,several trains are parked on the tracks in a train yard
+pku_i2iqa_sample_001529,3.86,several trains are parked on the tracks in a train yard
+pku_i2iqa_sample_000989,3.3717,several trains are parked on the tracks in a train yard
+pku_i2iqa_sample_000402,4.1789,mountain with a snow covered peak in the distance
+pku_i2iqa_sample_001334,4.3164,mountain with a snow covered peak in the distance
+pku_i2iqa_sample_000403,4.138,mountain with a snow covered peak in the distance
+pku_i2iqa_sample_000404,4.182,mountain with a snow covered peak in the distance
+pku_i2iqa_sample_001002,3.8875,mountain with a snow covered peak in the distance
+pku_i2iqa_sample_001534,4.1871,mountain with a snow covered peak in the distance
+pku_i2iqa_sample_001003,4.1283,mountain with a snow covered peak in the distance
+pku_i2iqa_sample_001004,4.0275,mountain with a snow covered peak in the distance
+pku_i2iqa_sample_000405,3.785,a red mushroom on a mossy ground in the woods
+pku_i2iqa_sample_001335,3.8875,a red mushroom on a mossy ground in the woods
+pku_i2iqa_sample_000406,4.145,a red mushroom on a mossy ground in the woods
+pku_i2iqa_sample_000407,3.1367,a red mushroom on a mossy ground in the woods
+pku_i2iqa_sample_001005,4.0917,a red mushroom on a mossy ground in the woods
+pku_i2iqa_sample_001535,3.75,a red mushroom on a mossy ground in the woods
+pku_i2iqa_sample_001006,4.0743,a red mushroom on a mossy ground in the woods
+pku_i2iqa_sample_001007,3.9717,a red mushroom on a mossy ground in the woods
+pku_i2iqa_sample_000426,3.4725,truck driving down a dirt road
+pku_i2iqa_sample_000427,3.486,truck driving down a dirt road
+pku_i2iqa_sample_000428,3.8617,truck driving down a dirt road
+pku_i2iqa_sample_001342,3.9356,truck driving down a dirt road
+pku_i2iqa_sample_001026,1.344,truck driving down a dirt road
+pku_i2iqa_sample_001542,4.216,truck driving down a dirt road
+pku_i2iqa_sample_001027,4.0875,truck driving down a dirt road
+pku_i2iqa_sample_001028,4.12,truck driving down a dirt road
+pku_i2iqa_sample_000450,4.0612,yellow canola flowers in a field with a blue sky in the background
+pku_i2iqa_sample_000451,4.0538,yellow canola flowers in a field with a blue sky in the background
+pku_i2iqa_sample_000452,3.9586,yellow canola flowers in a field with a blue sky in the background
+pku_i2iqa_sample_001350,3.7525,yellow canola flowers in a field with a blue sky in the background
+pku_i2iqa_sample_001550,1.44,yellow canola flowers in a field with a blue sky in the background
+pku_i2iqa_sample_001050,2.2567,yellow canola flowers in a field with a blue sky in the background
+pku_i2iqa_sample_001051,3.565,yellow canola flowers in a field with a blue sky in the background
+pku_i2iqa_sample_001052,1.1633,yellow canola flowers in a field with a blue sky in the background
+pku_i2iqa_sample_000459,3.6688,there are pink carnations
+pku_i2iqa_sample_001353,3.69,there are pink carnations
+pku_i2iqa_sample_000460,3.358,there are pink carnations
+pku_i2iqa_sample_000461,3.4522,there are pink carnations
+pku_i2iqa_sample_001059,3.4225,there are pink carnations
+pku_i2iqa_sample_001553,3.44,there are pink carnations
+pku_i2iqa_sample_001060,2.514,there are pink carnations
+pku_i2iqa_sample_001061,3.2983,there are pink carnations
+pku_i2iqa_sample_000465,3.8643,there are several different colored liquids in glass bottles next to corn
+pku_i2iqa_sample_001355,2.2275,there are several different colored liquids in glass bottles next to corn
+pku_i2iqa_sample_000466,2.92,there are several different colored liquids in glass bottles next to corn
+pku_i2iqa_sample_000467,3.162,there are several different colored liquids in glass bottles next to corn
+pku_i2iqa_sample_001555,2.7933,there are several different colored liquids in glass bottles next to corn
+pku_i2iqa_sample_001065,2.4586,there are several different colored liquids in glass bottles next to corn
+pku_i2iqa_sample_001066,2.4371,there are several different colored liquids in glass bottles next to corn
+pku_i2iqa_sample_001067,2.83,there are several different colored liquids in glass bottles next to corn
+pku_i2iqa_sample_000474,3.78,cargo ship in the water with mountains in the background
+pku_i2iqa_sample_000475,3.9467,cargo ship in the water with mountains in the background
+pku_i2iqa_sample_001358,3.57,cargo ship in the water with mountains in the background
+pku_i2iqa_sample_000476,3.2167,cargo ship in the water with mountains in the background
+pku_i2iqa_sample_001558,4.0778,cargo ship in the water with mountains in the background
+pku_i2iqa_sample_001074,4.175,cargo ship in the water with mountains in the background
+pku_i2iqa_sample_001075,4.146,cargo ship in the water with mountains in the background
+pku_i2iqa_sample_001076,4.0111,cargo ship in the water with mountains in the background
+pku_i2iqa_sample_000480,3.8983,skier in black jacket riding on snowmobile in open field
+pku_i2iqa_sample_000481,3.7314,skier in black jacket riding on snowmobile in open field
+pku_i2iqa_sample_000482,4.0975,skier in black jacket riding on snowmobile in open field
+pku_i2iqa_sample_001360,4.0063,skier in black jacket riding on snowmobile in open field
+pku_i2iqa_sample_001560,3.9767,skier in black jacket riding on snowmobile in open field
+pku_i2iqa_sample_001080,4.109,skier in black jacket riding on snowmobile in open field
+pku_i2iqa_sample_001081,3.9657,skier in black jacket riding on snowmobile in open field
+pku_i2iqa_sample_001082,4.1612,skier in black jacket riding on snowmobile in open field
+pku_i2iqa_sample_000489,3.44,starfish are arranged on the ground with shells all around
+pku_i2iqa_sample_001363,2.6575,starfish are arranged on the ground with shells all around
+pku_i2iqa_sample_000490,2.2943,starfish are arranged on the ground with shells all around
+pku_i2iqa_sample_000491,2.5,starfish are arranged on the ground with shells all around
+pku_i2iqa_sample_001089,3.0325,starfish are arranged on the ground with shells all around
+pku_i2iqa_sample_001090,3.411,starfish are arranged on the ground with shells all around
+pku_i2iqa_sample_001091,2.226,starfish are arranged on the ground with shells all around
+pku_i2iqa_sample_001563,2.6825,starfish are arranged on the ground with shells all around
+pku_i2iqa_sample_000492,4.07,a bunch of strawberries sitting on top of a table
+pku_i2iqa_sample_000493,4.0433,a bunch of strawberries sitting on top of a table
+pku_i2iqa_sample_001364,4.0344,a bunch of strawberries sitting on top of a table
+pku_i2iqa_sample_000494,4.2275,a bunch of strawberries sitting on top of a table
+pku_i2iqa_sample_001092,4.0364,a bunch of strawberries sitting on top of a table
+pku_i2iqa_sample_001093,3.9429,a bunch of strawberries sitting on top of a table
+pku_i2iqa_sample_001564,3.6583,a bunch of strawberries sitting on top of a table
+pku_i2iqa_sample_001094,3.808,a bunch of strawberries sitting on top of a table
+pku_i2iqa_sample_000495,2.498,there is a sundialer sitting on a pedestal in a garden
+pku_i2iqa_sample_001365,2.138,there is a sundialer sitting on a pedestal in a garden
+pku_i2iqa_sample_000496,2.5283,there is a sundialer sitting on a pedestal in a garden
+pku_i2iqa_sample_000497,1.9329,there is a sundialer sitting on a pedestal in a garden
+pku_i2iqa_sample_001095,3.17,there is a sundialer sitting on a pedestal in a garden
+pku_i2iqa_sample_001565,2.72,there is a sundialer sitting on a pedestal in a garden
+pku_i2iqa_sample_001096,2.205,there is a sundialer sitting on a pedestal in a garden
+pku_i2iqa_sample_001097,2.9629,there is a sundialer sitting on a pedestal in a garden
+pku_i2iqa_sample_000498,3.565,there is a wooden wagon sitting in the middle of a field with grass
+pku_i2iqa_sample_000499,3.974,there is a wooden wagon sitting in the middle of a field with grass
+pku_i2iqa_sample_001366,3.858,there is a wooden wagon sitting in the middle of a field with grass
+pku_i2iqa_sample_000500,3.745,there is a wooden wagon sitting in the middle of a field with grass
+pku_i2iqa_sample_001098,3.9282,there is a wooden wagon sitting in the middle of a field with grass
+pku_i2iqa_sample_001099,3.8911,there is a wooden wagon sitting in the middle of a field with grass
+pku_i2iqa_sample_001100,3.9233,there is a wooden wagon sitting in the middle of a field with grass
+pku_i2iqa_sample_001566,4.0062,there is a wooden wagon sitting in the middle of a field with grass
+pku_i2iqa_sample_001369,3.86,"there is a tractor that is sitting in the middle of a field, farming, farm field background"
+pku_i2iqa_sample_000507,4.0425,"there is a tractor that is sitting in the middle of a field, farming, farm field background"
+pku_i2iqa_sample_000508,3.7717,"there is a tractor that is sitting in the middle of a field, farming, farm field background"
+pku_i2iqa_sample_000509,3.78,"there is a tractor that is sitting in the middle of a field, farming, farm field background"
+pku_i2iqa_sample_001107,3.4825,"there is a tractor that is sitting in the middle of a field, farming, farm field background"
+pku_i2iqa_sample_001108,4.1713,"there is a tractor that is sitting in the middle of a field, farming, farm field background"
+pku_i2iqa_sample_001109,3.972,"there is a tractor that is sitting in the middle of a field, farming, farm field background"
+pku_i2iqa_sample_001569,3.775,"there is a tractor that is sitting in the middle of a field, farming, farm field background"
+pku_i2iqa_sample_000516,4.1089,a branch of a cherry tree with pink flowers
+pku_i2iqa_sample_000517,4.1167,a branch of a cherry tree with pink flowers
+pku_i2iqa_sample_000518,3.532,a branch of a cherry tree with pink flowers
+pku_i2iqa_sample_001372,3.38,a branch of a cherry tree with pink flowers
+pku_i2iqa_sample_001116,3.97,a branch of a cherry tree with pink flowers
+pku_i2iqa_sample_001572,3.97,a branch of a cherry tree with pink flowers
+pku_i2iqa_sample_001117,4.0891,a branch of a cherry tree with pink flowers
+pku_i2iqa_sample_001118,4.1355,a branch of a cherry tree with pink flowers
+pku_i2iqa_sample_001373,4.1071,a bunch of bananas
+pku_i2iqa_sample_000519,3.6143,a bunch of bananas
+pku_i2iqa_sample_000520,3.6843,a bunch of bananas
+pku_i2iqa_sample_000521,4.0057,a bunch of bananas
+pku_i2iqa_sample_001119,3.6229,a bunch of bananas
+pku_i2iqa_sample_001573,3.676,a bunch of bananas
+pku_i2iqa_sample_001120,2.5125,a bunch of bananas
+pku_i2iqa_sample_001121,3.95,a bunch of bananas
+pku_i2iqa_sample_001375,3.0257,scorpion on the sand with a black tail
+pku_i2iqa_sample_000525,2.5233,scorpion on the sand with a black tail
+pku_i2iqa_sample_000526,2.9367,scorpion on the sand with a black tail
+pku_i2iqa_sample_000527,2.8283,scorpion on the sand with a black tail
+pku_i2iqa_sample_001125,3.06,scorpion on the sand with a black tail
+pku_i2iqa_sample_001126,3.3529,scorpion on the sand with a black tail
+pku_i2iqa_sample_001127,2.7157,scorpion on the sand with a black tail
+pku_i2iqa_sample_001575,3.0062,scorpion on the sand with a black tail
+pku_i2iqa_sample_000531,3.9557,there are many pineapples that are sitting on the ground
+pku_i2iqa_sample_000532,4.06,there are many pineapples that are sitting on the ground
+pku_i2iqa_sample_000533,3.604,there are many pineapples that are sitting on the ground
+pku_i2iqa_sample_001377,3.9875,there are many pineapples that are sitting on the ground
+pku_i2iqa_sample_001131,2.865,there are many pineapples that are sitting on the ground
+pku_i2iqa_sample_001132,2.9517,there are many pineapples that are sitting on the ground
+pku_i2iqa_sample_001577,2.645,there are many pineapples that are sitting on the ground
+pku_i2iqa_sample_001133,4.136,there are many pineapples that are sitting on the ground
+pku_i2iqa_sample_000558,3.1838,there are brooms
+pku_i2iqa_sample_000559,2.72,there are brooms
+pku_i2iqa_sample_000560,3.6488,there are brooms
+pku_i2iqa_sample_001386,3.385,there are brooms
+pku_i2iqa_sample_001158,2.3175,there are brooms
+pku_i2iqa_sample_001159,2.35,there are brooms
+pku_i2iqa_sample_001160,2.59,there are brooms
+pku_i2iqa_sample_001586,2.2167,there are brooms
+pku_i2iqa_sample_001390,3.885,a pair of gloves
+pku_i2iqa_sample_000570,3.1817,a pair of gloves
+pku_i2iqa_sample_000571,3.06,a pair of gloves
+pku_i2iqa_sample_000572,3.765,a pair of gloves
+pku_i2iqa_sample_001170,3.73,a pair of gloves
+pku_i2iqa_sample_001171,3.74,a pair of gloves
+pku_i2iqa_sample_001172,3.4175,a pair of gloves
+pku_i2iqa_sample_001590,3.6883,a pair of gloves
+pku_i2iqa_sample_000582,3.9438,yellow phone booth on sidewalk next to sidewalk with grass and trees
+pku_i2iqa_sample_000583,3.6533,yellow phone booth on sidewalk next to sidewalk with grass and trees
+pku_i2iqa_sample_001394,2.8667,yellow phone booth on sidewalk next to sidewalk with grass and trees
+pku_i2iqa_sample_000584,4.0829,yellow phone booth on sidewalk next to sidewalk with grass and trees
+pku_i2iqa_sample_001182,4.0529,yellow phone booth on sidewalk next to sidewalk with grass and trees
+pku_i2iqa_sample_001183,4.079,yellow phone booth on sidewalk next to sidewalk with grass and trees
+pku_i2iqa_sample_001594,4.0067,yellow phone booth on sidewalk next to sidewalk with grass and trees
+pku_i2iqa_sample_001184,4.0067,yellow phone booth on sidewalk next to sidewalk with grass and trees
+pku_i2iqa_sample_001396,3.6883,there is a clock that is sitting on a table
+pku_i2iqa_sample_000588,3.486,there is a clock that is sitting on a table
+pku_i2iqa_sample_000589,4.1082,there is a clock that is sitting on a table
+pku_i2iqa_sample_000590,3.885,there is a clock that is sitting on a table
+pku_i2iqa_sample_001188,3.0771,there is a clock that is sitting on a table
+pku_i2iqa_sample_001189,3.5488,there is a clock that is sitting on a table
+pku_i2iqa_sample_001596,3.785,there is a clock that is sitting on a table
+pku_i2iqa_sample_001190,3.4012,there is a clock that is sitting on a table
+pku_i2iqa_sample_000597,3.324,a man sitting on a stone pillar playing a saxophone
+pku_i2iqa_sample_000598,2.7333,a man sitting on a stone pillar playing a saxophone
+pku_i2iqa_sample_000599,3.2483,a man sitting on a stone pillar playing a saxophone
+pku_i2iqa_sample_001399,2.412,a man sitting on a stone pillar playing a saxophone
+pku_i2iqa_sample_001599,4.066,a man sitting on a stone pillar playing a saxophone
+pku_i2iqa_sample_001197,3.9544,a man sitting on a stone pillar playing a saxophone
+pku_i2iqa_sample_001198,4.0229,a man sitting on a stone pillar playing a saxophone
+pku_i2iqa_sample_001199,3.8483,a man sitting on a stone pillar playing a saxophone

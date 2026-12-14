@@ -1,0 +1,599 @@
+sample_id,score,prompt
+agiqa3k_sample_000010,0.178657573,face shot of a woman
+agiqa3k_sample_000309,3.159306031,face shot of a woman
+agiqa3k_sample_000600,0.341602936,face shot of a woman
+agiqa3k_sample_000900,3.592509994,face shot of a woman
+agiqa3k_sample_001196,4.286204297,face shot of a woman
+agiqa3k_sample_001492,1.460690493,face shot of a woman
+agiqa3k_sample_001792,3.763463406,face shot of a woman
+agiqa3k_sample_002092,3.915003482,face shot of a woman
+agiqa3k_sample_002392,3.576346344,face shot of a woman
+agiqa3k_sample_002692,3.814814682,face shot of a woman
+agiqa3k_sample_000024,0.310309712,goddess of mystic unity
+agiqa3k_sample_000323,2.701605789,goddess of mystic unity
+agiqa3k_sample_000614,0.528272961,goddess of mystic unity
+agiqa3k_sample_000914,3.4459796,goddess of mystic unity
+agiqa3k_sample_001210,4.014160821,goddess of mystic unity
+agiqa3k_sample_001506,3.432908534,goddess of mystic unity
+agiqa3k_sample_001806,3.006960745,goddess of mystic unity
+agiqa3k_sample_002106,3.524109368,goddess of mystic unity
+agiqa3k_sample_002406,3.535509472,goddess of mystic unity
+agiqa3k_sample_002706,3.854712392,goddess of mystic unity
+agiqa3k_sample_000028,0.686697692,maroon to black gradient
+agiqa3k_sample_000327,1.809261893,maroon to black gradient
+agiqa3k_sample_000618,1.209905872,maroon to black gradient
+agiqa3k_sample_000918,1.482013745,maroon to black gradient
+agiqa3k_sample_001214,2.338498523,maroon to black gradient
+agiqa3k_sample_001510,1.152883399,maroon to black gradient
+agiqa3k_sample_001810,0.642169337,maroon to black gradient
+agiqa3k_sample_002110,1.920999368,maroon to black gradient
+agiqa3k_sample_002410,1.229744947,maroon to black gradient
+agiqa3k_sample_002710,2.199589058,maroon to black gradient
+agiqa3k_sample_000029,0.530505137,legendary river of slugs
+agiqa3k_sample_000328,1.846024102,legendary river of slugs
+agiqa3k_sample_000619,1.225743967,legendary river of slugs
+agiqa3k_sample_000919,2.589300817,legendary river of slugs
+agiqa3k_sample_001215,3.422276555,legendary river of slugs
+agiqa3k_sample_001511,2.956517697,legendary river of slugs
+agiqa3k_sample_001811,2.35091786,legendary river of slugs
+agiqa3k_sample_002111,2.824865559,legendary river of slugs
+agiqa3k_sample_002411,1.934023105,legendary river of slugs
+agiqa3k_sample_002711,2.917022056,legendary river of slugs
+agiqa3k_sample_000030,0.605682672,brand logo fruit company
+agiqa3k_sample_000329,3.180285613,brand logo fruit company
+agiqa3k_sample_000620,1.164287781,brand logo fruit company
+agiqa3k_sample_000920,2.616373046,brand logo fruit company
+agiqa3k_sample_001216,2.988713021,brand logo fruit company
+agiqa3k_sample_001512,3.280058289,brand logo fruit company
+agiqa3k_sample_001812,2.851195987,brand logo fruit company
+agiqa3k_sample_002112,3.055730638,brand logo fruit company
+agiqa3k_sample_002412,3.247078147,brand logo fruit company
+agiqa3k_sample_002712,2.817302903,brand logo fruit company
+agiqa3k_sample_000031,0.742358137,black mickey mouse skull
+agiqa3k_sample_000330,2.495735212,black mickey mouse skull
+agiqa3k_sample_000621,0.915909549,black mickey mouse skull
+agiqa3k_sample_000921,2.951467196,black mickey mouse skull
+agiqa3k_sample_001217,3.825421812,black mickey mouse skull
+agiqa3k_sample_001513,3.031176323,black mickey mouse skull
+agiqa3k_sample_001813,1.916465803,black mickey mouse skull
+agiqa3k_sample_002113,2.315698314,black mickey mouse skull
+agiqa3k_sample_002413,2.74673979,black mickey mouse skull
+agiqa3k_sample_002713,0.564086878,black mickey mouse skull
+agiqa3k_sample_000036,0.468583101,gnome warfare at walmart
+agiqa3k_sample_000335,1.62084518,gnome warfare at walmart
+agiqa3k_sample_000626,0.554208182,gnome warfare at walmart
+agiqa3k_sample_000926,2.342844724,gnome warfare at walmart
+agiqa3k_sample_001222,2.971918712,gnome warfare at walmart
+agiqa3k_sample_001518,1.996643532,gnome warfare at walmart
+agiqa3k_sample_001818,1.958245193,gnome warfare at walmart
+agiqa3k_sample_002118,1.982792998,gnome warfare at walmart
+agiqa3k_sample_002418,2.580818479,gnome warfare at walmart
+agiqa3k_sample_002718,2.976297746,gnome warfare at walmart
+agiqa3k_sample_000048,0.519696217,scottish highlands at dawn
+agiqa3k_sample_000346,3.572455852,scottish highlands at dawn
+agiqa3k_sample_000638,2.452499565,scottish highlands at dawn
+agiqa3k_sample_000937,2.486006301,scottish highlands at dawn
+agiqa3k_sample_001233,3.50130916,scottish highlands at dawn
+agiqa3k_sample_001530,3.93726766,scottish highlands at dawn
+agiqa3k_sample_001830,3.455708742,scottish highlands at dawn
+agiqa3k_sample_002130,3.336157521,scottish highlands at dawn
+agiqa3k_sample_002430,3.93726766,scottish highlands at dawn
+agiqa3k_sample_002730,3.273307074,scottish highlands at dawn
+agiqa3k_sample_000049,0.288039227,portrait of evil alchemist
+agiqa3k_sample_000347,3.483126252,portrait of evil alchemist
+agiqa3k_sample_000639,0.571482359,portrait of evil alchemist
+agiqa3k_sample_000938,3.173394589,portrait of evil alchemist
+agiqa3k_sample_001234,3.708798973,portrait of evil alchemist
+agiqa3k_sample_001531,3.505237211,portrait of evil alchemist
+agiqa3k_sample_001831,2.181720144,portrait of evil alchemist
+agiqa3k_sample_002131,3.604391931,portrait of evil alchemist
+agiqa3k_sample_002431,2.885703528,portrait of evil alchemist
+agiqa3k_sample_002731,3.584646223,portrait of evil alchemist
+agiqa3k_sample_000050,0.178657573,logo design of a full moon
+agiqa3k_sample_000348,3.10133505,logo design of a full moon
+agiqa3k_sample_000640,1.916694664,logo design of a full moon
+agiqa3k_sample_000939,2.068271365,logo design of a full moon
+agiqa3k_sample_001235,2.548396068,logo design of a full moon
+agiqa3k_sample_001532,1.775520954,logo design of a full moon
+agiqa3k_sample_001832,4.004060194,logo design of a full moon
+agiqa3k_sample_002132,2.963619274,logo design of a full moon
+agiqa3k_sample_002432,3.130750884,logo design of a full moon
+agiqa3k_sample_002732,3.386001822,logo design of a full moon
+agiqa3k_sample_000051,0.981735619,hanging gardens of babylon
+agiqa3k_sample_000349,2.139899198,hanging gardens of babylon
+agiqa3k_sample_000641,1.60050067,hanging gardens of babylon
+agiqa3k_sample_000940,3.369510326,hanging gardens of babylon
+agiqa3k_sample_001236,3.847029211,hanging gardens of babylon
+agiqa3k_sample_001533,3.514248281,hanging gardens of babylon
+agiqa3k_sample_001833,3.055730638,hanging gardens of babylon
+agiqa3k_sample_002133,3.581040815,hanging gardens of babylon
+agiqa3k_sample_002433,3.592172903,hanging gardens of babylon
+agiqa3k_sample_002733,3.478508951,hanging gardens of babylon
+agiqa3k_sample_000055,0.504397017,a small ocean full of life
+agiqa3k_sample_000353,2.963882471,a small ocean full of life
+agiqa3k_sample_000645,3.082998995,a small ocean full of life
+agiqa3k_sample_000944,1.495178959,a small ocean full of life
+agiqa3k_sample_001240,3.080115584,a small ocean full of life
+agiqa3k_sample_001537,3.720100101,a small ocean full of life
+agiqa3k_sample_001837,3.813376788,a small ocean full of life
+agiqa3k_sample_002137,3.167161119,a small ocean full of life
+agiqa3k_sample_002437,2.711185223,a small ocean full of life
+agiqa3k_sample_002737,3.247078147,a small ocean full of life
+agiqa3k_sample_000059,0.441791736,barak obama as master chief
+agiqa3k_sample_000649,0.288039227,barak obama as master chief
+agiqa3k_sample_000948,3.627943604,barak obama as master chief
+agiqa3k_sample_001244,2.890691628,barak obama as master chief
+agiqa3k_sample_001541,3.895028099,barak obama as master chief
+agiqa3k_sample_001841,3.626710307,barak obama as master chief
+agiqa3k_sample_002141,3.173394589,barak obama as master chief
+agiqa3k_sample_002441,3.158021435,barak obama as master chief
+agiqa3k_sample_002741,3.5526433,barak obama as master chief
+agiqa3k_sample_000061,0.409963958,"a yellow rendition of venom, sci-fi style"
+agiqa3k_sample_000357,2.486699878,"a yellow rendition of venom, sci-fi style"
+agiqa3k_sample_000651,1.231874682,"a yellow rendition of venom, sci-fi style"
+agiqa3k_sample_000950,3.706511037,"a yellow rendition of venom, sci-fi style"
+agiqa3k_sample_001246,3.62556917,"a yellow rendition of venom, sci-fi style"
+agiqa3k_sample_001543,2.836266121,"a yellow rendition of venom, sci-fi style"
+agiqa3k_sample_001843,2.732709062,"a yellow rendition of venom, sci-fi style"
+agiqa3k_sample_002143,3.135757257,"a yellow rendition of venom, sci-fi style"
+agiqa3k_sample_002443,2.548396068,"a yellow rendition of venom, sci-fi style"
+agiqa3k_sample_002743,3.364507908,"a yellow rendition of venom, sci-fi style"
+agiqa3k_sample_000064,1.184861428,"monsters playing board games, baroque style"
+agiqa3k_sample_000360,3.169153524,"monsters playing board games, baroque style"
+agiqa3k_sample_000654,1.536125842,"monsters playing board games, baroque style"
+agiqa3k_sample_000953,3.066730889,"monsters playing board games, baroque style"
+agiqa3k_sample_001249,3.729311245,"monsters playing board games, baroque style"
+agiqa3k_sample_001546,2.479686745,"monsters playing board games, baroque style"
+agiqa3k_sample_001846,2.508900426,"monsters playing board games, baroque style"
+agiqa3k_sample_002146,3.531237092,"monsters playing board games, baroque style"
+agiqa3k_sample_002446,2.999704571,"monsters playing board games, baroque style"
+agiqa3k_sample_002746,3.882612824,"monsters playing board games, baroque style"
+agiqa3k_sample_000065,1.077419679,"an environmental concept art, anime style"
+agiqa3k_sample_000361,2.864560271,"an environmental concept art, anime style"
+agiqa3k_sample_000655,1.289002558,"an environmental concept art, anime style"
+agiqa3k_sample_000954,2.519261818,"an environmental concept art, anime style"
+agiqa3k_sample_001250,3.891247881,"an environmental concept art, anime style"
+agiqa3k_sample_001547,3.158021435,"an environmental concept art, anime style"
+agiqa3k_sample_001847,2.856177525,"an environmental concept art, anime style"
+agiqa3k_sample_002147,3.421504833,"an environmental concept art, anime style"
+agiqa3k_sample_002447,3.40931236,"an environmental concept art, anime style"
+agiqa3k_sample_002747,4.006765574,"an environmental concept art, anime style"
+agiqa3k_sample_000069,0.564086878,"synthwave astronaut tabby cat, baroque style"
+agiqa3k_sample_000364,3.465014103,"synthwave astronaut tabby cat, baroque style"
+agiqa3k_sample_000659,2.122737165,"synthwave astronaut tabby cat, baroque style"
+agiqa3k_sample_000958,3.417262215,"synthwave astronaut tabby cat, baroque style"
+agiqa3k_sample_001254,3.733265315,"synthwave astronaut tabby cat, baroque style"
+agiqa3k_sample_001551,3.239106761,"synthwave astronaut tabby cat, baroque style"
+agiqa3k_sample_001851,3.311510172,"synthwave astronaut tabby cat, baroque style"
+agiqa3k_sample_002151,3.237018522,"synthwave astronaut tabby cat, baroque style"
+agiqa3k_sample_002451,1.877263811,"synthwave astronaut tabby cat, baroque style"
+agiqa3k_sample_002751,3.363018944,"synthwave astronaut tabby cat, baroque style"
+agiqa3k_sample_000085,0.232521964,"grumpy minions sitting in a bar, anime style"
+agiqa3k_sample_000380,3.497739298,"grumpy minions sitting in a bar, anime style"
+agiqa3k_sample_000675,1.095887156,"grumpy minions sitting in a bar, anime style"
+agiqa3k_sample_000973,2.031562891,"grumpy minions sitting in a bar, anime style"
+agiqa3k_sample_001269,2.924247568,"grumpy minions sitting in a bar, anime style"
+agiqa3k_sample_001567,3.387308117,"grumpy minions sitting in a bar, anime style"
+agiqa3k_sample_001867,2.589300817,"grumpy minions sitting in a bar, anime style"
+agiqa3k_sample_002167,0.637168837,"grumpy minions sitting in a bar, anime style"
+agiqa3k_sample_002467,2.680048206,"grumpy minions sitting in a bar, anime style"
+agiqa3k_sample_002767,3.080096813,"grumpy minions sitting in a bar, anime style"
+agiqa3k_sample_000088,1.02748653,"a space shuttle flying in space, abstract style"
+agiqa3k_sample_000383,3.517088733,"a space shuttle flying in space, abstract style"
+agiqa3k_sample_000678,2.139899198,"a space shuttle flying in space, abstract style"
+agiqa3k_sample_000976,3.142688856,"a space shuttle flying in space, abstract style"
+agiqa3k_sample_001272,3.212187972,"a space shuttle flying in space, abstract style"
+agiqa3k_sample_001570,2.752822796,"a space shuttle flying in space, abstract style"
+agiqa3k_sample_001870,2.556888633,"a space shuttle flying in space, abstract style"
+agiqa3k_sample_002170,2.987495218,"a space shuttle flying in space, abstract style"
+agiqa3k_sample_002470,2.092525257,"a space shuttle flying in space, abstract style"
+agiqa3k_sample_002770,2.144474319,"a space shuttle flying in space, abstract style"
+agiqa3k_sample_000093,0.696883506,"photo of tony danza eating chili, abstract style"
+agiqa3k_sample_000388,3.227706657,"photo of tony danza eating chili, abstract style"
+agiqa3k_sample_000683,1.050286739,"photo of tony danza eating chili, abstract style"
+agiqa3k_sample_000981,2.702148916,"photo of tony danza eating chili, abstract style"
+agiqa3k_sample_001277,3.588447963,"photo of tony danza eating chili, abstract style"
+agiqa3k_sample_001575,2.355533995,"photo of tony danza eating chili, abstract style"
+agiqa3k_sample_001875,2.330703444,"photo of tony danza eating chili, abstract style"
+agiqa3k_sample_002175,2.154163679,"photo of tony danza eating chili, abstract style"
+agiqa3k_sample_002475,2.7906625,"photo of tony danza eating chili, abstract style"
+agiqa3k_sample_002775,2.820363609,"photo of tony danza eating chili, abstract style"
+agiqa3k_sample_000095,0.422156431,"moon sea with stars and galaxies, anime style"
+agiqa3k_sample_000390,3.52538037,"moon sea with stars and galaxies, anime style"
+agiqa3k_sample_000685,1.461634192,"moon sea with stars and galaxies, anime style"
+agiqa3k_sample_000983,3.470274726,"moon sea with stars and galaxies, anime style"
+agiqa3k_sample_001279,3.615310202,"moon sea with stars and galaxies, anime style"
+agiqa3k_sample_001577,3.114500264,"moon sea with stars and galaxies, anime style"
+agiqa3k_sample_001877,3.469682644,"moon sea with stars and galaxies, anime style"
+agiqa3k_sample_002177,3.080115584,"moon sea with stars and galaxies, anime style"
+agiqa3k_sample_002477,3.173394589,"moon sea with stars and galaxies, anime style"
+agiqa3k_sample_002777,3.325002769,"moon sea with stars and galaxies, anime style"
+agiqa3k_sample_000100,1.02123126,"a small garden buzzing with bees, anime style"
+agiqa3k_sample_000394,3.274006549,"a small garden buzzing with bees, anime style"
+agiqa3k_sample_000690,1.411682898,"a small garden buzzing with bees, anime style"
+agiqa3k_sample_000988,2.219265721,"a small garden buzzing with bees, anime style"
+agiqa3k_sample_001284,3.611900911,"a small garden buzzing with bees, anime style"
+agiqa3k_sample_001582,2.47896401,"a small garden buzzing with bees, anime style"
+agiqa3k_sample_001882,2.736797804,"a small garden buzzing with bees, anime style"
+agiqa3k_sample_002182,3.009178553,"a small garden buzzing with bees, anime style"
+agiqa3k_sample_002482,3.489909055,"a small garden buzzing with bees, anime style"
+agiqa3k_sample_002782,3.882612824,"a small garden buzzing with bees, anime style"
+agiqa3k_sample_000103,0.78808434,"a giant rock floating in the air, abstract style"
+agiqa3k_sample_000397,3.1259885,"a giant rock floating in the air, abstract style"
+agiqa3k_sample_000693,1.721981963,"a giant rock floating in the air, abstract style"
+agiqa3k_sample_000991,3.158021435,"a giant rock floating in the air, abstract style"
+agiqa3k_sample_001287,3.548579908,"a giant rock floating in the air, abstract style"
+agiqa3k_sample_001585,2.133296646,"a giant rock floating in the air, abstract style"
+agiqa3k_sample_001885,2.785369917,"a giant rock floating in the air, abstract style"
+agiqa3k_sample_002185,1.460690493,"a giant rock floating in the air, abstract style"
+agiqa3k_sample_002485,1.841449895,"a giant rock floating in the air, abstract style"
+agiqa3k_sample_002785,3.482467199,"a giant rock floating in the air, abstract style"
+agiqa3k_sample_000107,0.856484966,"spritesheet game asset vector art, realistic style"
+agiqa3k_sample_000401,2.971918712,"spritesheet game asset vector art, realistic style"
+agiqa3k_sample_000697,1.578814508,"spritesheet game asset vector art, realistic style"
+agiqa3k_sample_000995,2.699333701,"spritesheet game asset vector art, realistic style"
+agiqa3k_sample_001291,3.17765537,"spritesheet game asset vector art, realistic style"
+agiqa3k_sample_001589,2.54579025,"spritesheet game asset vector art, realistic style"
+agiqa3k_sample_001889,2.885703528,"spritesheet game asset vector art, realistic style"
+agiqa3k_sample_002189,2.891991441,"spritesheet game asset vector art, realistic style"
+agiqa3k_sample_002489,2.835190856,"spritesheet game asset vector art, realistic style"
+agiqa3k_sample_002789,2.794502694,"spritesheet game asset vector art, realistic style"
+agiqa3k_sample_000108,0.696426448,"portrait of a dancing eagle woman, abstract style"
+agiqa3k_sample_000402,1.87306074,"portrait of a dancing eagle woman, abstract style"
+agiqa3k_sample_000698,1.608891849,"portrait of a dancing eagle woman, abstract style"
+agiqa3k_sample_000996,3.27248283,"portrait of a dancing eagle woman, abstract style"
+agiqa3k_sample_001292,3.469682644,"portrait of a dancing eagle woman, abstract style"
+agiqa3k_sample_001590,2.568031711,"portrait of a dancing eagle woman, abstract style"
+agiqa3k_sample_001890,2.430025645,"portrait of a dancing eagle woman, abstract style"
+agiqa3k_sample_002190,2.991040101,"portrait of a dancing eagle woman, abstract style"
+agiqa3k_sample_002490,2.987495218,"portrait of a dancing eagle woman, abstract style"
+agiqa3k_sample_002790,3.061839408,"portrait of a dancing eagle woman, abstract style"
+agiqa3k_sample_000109,0.54290384,"photograph of beautiful landscape, baroque style"
+agiqa3k_sample_000403,3.090433934,"photograph of beautiful landscape, baroque style"
+agiqa3k_sample_000699,1.796846618,"photograph of beautiful landscape, baroque style"
+agiqa3k_sample_000997,3.174942147,"photograph of beautiful landscape, baroque style"
+agiqa3k_sample_001293,3.536641936,"photograph of beautiful landscape, baroque style"
+agiqa3k_sample_001591,3.665354297,"photograph of beautiful landscape, baroque style"
+agiqa3k_sample_001891,3.720100101,"photograph of beautiful landscape, baroque style"
+agiqa3k_sample_002191,3.653161823,"photograph of beautiful landscape, baroque style"
+agiqa3k_sample_002491,3.441138159,"photograph of beautiful landscape, baroque style"
+agiqa3k_sample_002791,3.703493793,"photograph of beautiful landscape, baroque style"
+agiqa3k_sample_000110,0.231318429,"painted portrait of intense woman, anime style"
+agiqa3k_sample_000404,2.805902798,"painted portrait of intense woman, anime style"
+agiqa3k_sample_000700,0.388286871,"painted portrait of intense woman, anime style"
+agiqa3k_sample_000998,3.548952321,"painted portrait of intense woman, anime style"
+agiqa3k_sample_001294,3.321758438,"painted portrait of intense woman, anime style"
+agiqa3k_sample_001592,2.785369917,"painted portrait of intense woman, anime style"
+agiqa3k_sample_001892,2.27858641,"painted portrait of intense woman, anime style"
+agiqa3k_sample_002192,2.545756544,"painted portrait of intense woman, anime style"
+agiqa3k_sample_002492,2.890851301,"painted portrait of intense woman, anime style"
+agiqa3k_sample_002792,3.659307,"painted portrait of intense woman, anime style"
+agiqa3k_sample_000113,0.731596555,"epic colourful scene from a dream, abstract style"
+agiqa3k_sample_000407,1.44367974,"epic colourful scene from a dream, abstract style"
+agiqa3k_sample_000703,2.41761037,"epic colourful scene from a dream, abstract style"
+agiqa3k_sample_001001,2.568031711,"epic colourful scene from a dream, abstract style"
+agiqa3k_sample_001297,3.73689006,"epic colourful scene from a dream, abstract style"
+agiqa3k_sample_001595,1.705822381,"epic colourful scene from a dream, abstract style"
+agiqa3k_sample_001895,3.820536448,"epic colourful scene from a dream, abstract style"
+agiqa3k_sample_002195,3.046700546,"epic colourful scene from a dream, abstract style"
+agiqa3k_sample_002495,3.1259885,"epic colourful scene from a dream, abstract style"
+agiqa3k_sample_002795,3.380663214,"epic colourful scene from a dream, abstract style"
+agiqa3k_sample_000114,0.631037248,"donut glazed with white chocolate, baroque style"
+agiqa3k_sample_000408,2.790068621,"donut glazed with white chocolate, baroque style"
+agiqa3k_sample_000704,2.402534584,"donut glazed with white chocolate, baroque style"
+agiqa3k_sample_001002,3.493385689,"donut glazed with white chocolate, baroque style"
+agiqa3k_sample_001298,3.40931236,"donut glazed with white chocolate, baroque style"
+agiqa3k_sample_001596,3.118812912,"donut glazed with white chocolate, baroque style"
+agiqa3k_sample_001896,2.703161695,"donut glazed with white chocolate, baroque style"
+agiqa3k_sample_002196,3.683010044,"donut glazed with white chocolate, baroque style"
+agiqa3k_sample_002496,3.174942147,"donut glazed with white chocolate, baroque style"
+agiqa3k_sample_002796,3.481534167,"donut glazed with white chocolate, baroque style"
+agiqa3k_sample_000122,0.672723404,"chinese demon god character design, top view"
+agiqa3k_sample_000416,2.092525257,"chinese demon god character design, top view"
+agiqa3k_sample_000712,2.034952727,"chinese demon god character design, top view"
+agiqa3k_sample_001010,3.374870467,"chinese demon god character design, top view"
+agiqa3k_sample_001306,3.291606502,"chinese demon god character design, top view"
+agiqa3k_sample_001604,1.089357651,"chinese demon god character design, top view"
+agiqa3k_sample_001904,3.351474113,"chinese demon god character design, top view"
+agiqa3k_sample_002204,3.404134969,"chinese demon god character design, top view"
+agiqa3k_sample_002504,2.70330186,"chinese demon god character design, top view"
+agiqa3k_sample_002804,3.374870467,"chinese demon god character design, top view"
+agiqa3k_sample_000134,1.084487051,"a biomechanical orchid heart fusion, close-up"
+agiqa3k_sample_000428,1.276698406,"a biomechanical orchid heart fusion, close-up"
+agiqa3k_sample_000724,1.996495394,"a biomechanical orchid heart fusion, close-up"
+agiqa3k_sample_001022,1.890135375,"a biomechanical orchid heart fusion, close-up"
+agiqa3k_sample_001318,3.035247107,"a biomechanical orchid heart fusion, close-up"
+agiqa3k_sample_001616,2.78310259,"a biomechanical orchid heart fusion, close-up"
+agiqa3k_sample_001916,2.71292186,"a biomechanical orchid heart fusion, close-up"
+agiqa3k_sample_002216,2.653379023,"a biomechanical orchid heart fusion, close-up"
+agiqa3k_sample_002516,2.61625477,"a biomechanical orchid heart fusion, close-up"
+agiqa3k_sample_002816,3.524109368,"a biomechanical orchid heart fusion, close-up"
+agiqa3k_sample_000140,0.809150671,"cute great old ones sitting in a bar, warm color"
+agiqa3k_sample_000434,2.86290332,"cute great old ones sitting in a bar, warm color"
+agiqa3k_sample_000730,0.729132965,"cute great old ones sitting in a bar, warm color"
+agiqa3k_sample_001028,2.817848923,"cute great old ones sitting in a bar, warm color"
+agiqa3k_sample_001324,3.792550504,"cute great old ones sitting in a bar, warm color"
+agiqa3k_sample_001622,1.510472273,"cute great old ones sitting in a bar, warm color"
+agiqa3k_sample_001922,3.180326333,"cute great old ones sitting in a bar, warm color"
+agiqa3k_sample_002222,1.679491953,"cute great old ones sitting in a bar, warm color"
+agiqa3k_sample_002522,3.262068577,"cute great old ones sitting in a bar, warm color"
+agiqa3k_sample_002822,1.432547651,"cute great old ones sitting in a bar, warm color"
+agiqa3k_sample_000143,0.653813422,"portrait of squids swarming the ocean, elevation view"
+agiqa3k_sample_000437,1.805635978,"portrait of squids swarming the ocean, elevation view"
+agiqa3k_sample_000733,1.255488616,"portrait of squids swarming the ocean, elevation view"
+agiqa3k_sample_001031,1.688692578,"portrait of squids swarming the ocean, elevation view"
+agiqa3k_sample_001327,3.4459796,"portrait of squids swarming the ocean, elevation view"
+agiqa3k_sample_001625,1.883753543,"portrait of squids swarming the ocean, elevation view"
+agiqa3k_sample_001925,2.968775923,"portrait of squids swarming the ocean, elevation view"
+agiqa3k_sample_002225,2.166015202,"portrait of squids swarming the ocean, elevation view"
+agiqa3k_sample_002525,1.890135375,"portrait of squids swarming the ocean, elevation view"
+agiqa3k_sample_002825,2.680501651,"portrait of squids swarming the ocean, elevation view"
+agiqa3k_sample_000147,0.577911226,"bill gates and jason statham fight m , hyper detail"
+agiqa3k_sample_000737,0.56846611,"bill gates and jason statham fight m , hyper detail"
+agiqa3k_sample_001035,2.258697793,"bill gates and jason statham fight m , hyper detail"
+agiqa3k_sample_001331,2.508900426,"bill gates and jason statham fight m , hyper detail"
+agiqa3k_sample_001629,3.079505301,"bill gates and jason statham fight m , hyper detail"
+agiqa3k_sample_001929,1.548541117,"bill gates and jason statham fight m , hyper detail"
+agiqa3k_sample_002229,1.432547651,"bill gates and jason statham fight m , hyper detail"
+agiqa3k_sample_002529,1.787713427,"bill gates and jason statham fight m , hyper detail"
+agiqa3k_sample_002829,2.087613583,"bill gates and jason statham fight m , hyper detail"
+agiqa3k_sample_000165,0.685483402,"a female hand holding a red fresh apple, long-shot"
+agiqa3k_sample_000457,2.864560271,"a female hand holding a red fresh apple, long-shot"
+agiqa3k_sample_000755,0.376135781,"a female hand holding a red fresh apple, long-shot"
+agiqa3k_sample_001053,2.653231999,"a female hand holding a red fresh apple, long-shot"
+agiqa3k_sample_001349,3.330307595,"a female hand holding a red fresh apple, long-shot"
+agiqa3k_sample_001647,2.991040101,"a female hand holding a red fresh apple, long-shot"
+agiqa3k_sample_001947,2.087696228,"a female hand holding a red fresh apple, long-shot"
+agiqa3k_sample_002247,2.51693257,"a female hand holding a red fresh apple, long-shot"
+agiqa3k_sample_002547,2.219265721,"a female hand holding a red fresh apple, long-shot"
+agiqa3k_sample_002847,2.844239553,"a female hand holding a red fresh apple, long-shot"
+agiqa3k_sample_000171,0.720129493,"grumpy disney princess sitting in a cave, cold color"
+agiqa3k_sample_000463,2.771702485,"grumpy disney princess sitting in a cave, cold color"
+agiqa3k_sample_000761,0.518653615,"grumpy disney princess sitting in a cave, cold color"
+agiqa3k_sample_001059,3.202378717,"grumpy disney princess sitting in a cave, cold color"
+agiqa3k_sample_001355,2.969682911,"grumpy disney princess sitting in a cave, cold color"
+agiqa3k_sample_001653,2.711185223,"grumpy disney princess sitting in a cave, cold color"
+agiqa3k_sample_001953,2.429909143,"grumpy disney princess sitting in a cave, cold color"
+agiqa3k_sample_002253,2.31896878,"grumpy disney princess sitting in a cave, cold color"
+agiqa3k_sample_002553,2.430025645,"grumpy disney princess sitting in a cave, cold color"
+agiqa3k_sample_002853,2.49210202,"grumpy disney princess sitting in a cave, cold color"
+agiqa3k_sample_000172,1.101591216,"art of a mimic from dungeons and dragons, top view"
+agiqa3k_sample_000464,1.763328481,"art of a mimic from dungeons and dragons, top view"
+agiqa3k_sample_000762,0.277575547,"art of a mimic from dungeons and dragons, top view"
+agiqa3k_sample_001060,1.474049467,"art of a mimic from dungeons and dragons, top view"
+agiqa3k_sample_001356,3.088169836,"art of a mimic from dungeons and dragons, top view"
+agiqa3k_sample_001654,1.995491019,"art of a mimic from dungeons and dragons, top view"
+agiqa3k_sample_001954,2.879719212,"art of a mimic from dungeons and dragons, top view"
+agiqa3k_sample_002254,3.220800678,"art of a mimic from dungeons and dragons, top view"
+agiqa3k_sample_002554,2.47896401,"art of a mimic from dungeons and dragons, top view"
+agiqa3k_sample_002854,2.429699357,"art of a mimic from dungeons and dragons, top view"
+agiqa3k_sample_000178,0.282183064,"a car crawling with human hands and feet, soft lighting"
+agiqa3k_sample_000470,2.211793876,"a car crawling with human hands and feet, soft lighting"
+agiqa3k_sample_000768,0.631037248,"a car crawling with human hands and feet, soft lighting"
+agiqa3k_sample_001066,3.212187972,"a car crawling with human hands and feet, soft lighting"
+agiqa3k_sample_001362,1.574691536,"a car crawling with human hands and feet, soft lighting"
+agiqa3k_sample_001660,2.251027408,"a car crawling with human hands and feet, soft lighting"
+agiqa3k_sample_001960,1.297700751,"a car crawling with human hands and feet, soft lighting"
+agiqa3k_sample_002260,1.165897295,"a car crawling with human hands and feet, soft lighting"
+agiqa3k_sample_002560,1.848675793,"a car crawling with human hands and feet, soft lighting"
+agiqa3k_sample_002860,1.768493308,"a car crawling with human hands and feet, soft lighting"
+agiqa3k_sample_000189,1.087057329,"lobster human hybrid in fashion photography, HDR lighting, baroque style"
+agiqa3k_sample_000481,2.494876872,"lobster human hybrid in fashion photography, HDR lighting, baroque style"
+agiqa3k_sample_000779,1.13493277,"lobster human hybrid in fashion photography, HDR lighting, baroque style"
+agiqa3k_sample_001077,2.846322945,"lobster human hybrid in fashion photography, HDR lighting, baroque style"
+agiqa3k_sample_001373,3.478508951,"lobster human hybrid in fashion photography, HDR lighting, baroque style"
+agiqa3k_sample_001671,3.17765537,"lobster human hybrid in fashion photography, HDR lighting, baroque style"
+agiqa3k_sample_001971,2.723036745,"lobster human hybrid in fashion photography, HDR lighting, baroque style"
+agiqa3k_sample_002271,3.1259885,"lobster human hybrid in fashion photography, HDR lighting, baroque style"
+agiqa3k_sample_002571,3.180285613,"lobster human hybrid in fashion photography, HDR lighting, baroque style"
+agiqa3k_sample_002871,3.013304279,"lobster human hybrid in fashion photography, HDR lighting, baroque style"
+agiqa3k_sample_000192,0.957159937,"beautiful ancient temple in a formal garden, top view, realistic style"
+agiqa3k_sample_000484,3.644083685,"beautiful ancient temple in a formal garden, top view, realistic style"
+agiqa3k_sample_000782,1.732152809,"beautiful ancient temple in a formal garden, top view, realistic style"
+agiqa3k_sample_001080,3.137696322,"beautiful ancient temple in a formal garden, top view, realistic style"
+agiqa3k_sample_001376,3.917578309,"beautiful ancient temple in a formal garden, top view, realistic style"
+agiqa3k_sample_001674,3.543429565,"beautiful ancient temple in a formal garden, top view, realistic style"
+agiqa3k_sample_001974,3.299580101,"beautiful ancient temple in a formal garden, top view, realistic style"
+agiqa3k_sample_002274,3.296107282,"beautiful ancient temple in a formal garden, top view, realistic style"
+agiqa3k_sample_002574,3.517088733,"beautiful ancient temple in a formal garden, top view, realistic style"
+agiqa3k_sample_002874,3.137840023,"beautiful ancient temple in a formal garden, top view, realistic style"
+agiqa3k_sample_000206,1.251244608,"robots creating new robots in a dirty factory, blurred detail, sci-fi style"
+agiqa3k_sample_000498,2.612101025,"robots creating new robots in a dirty factory, blurred detail, sci-fi style"
+agiqa3k_sample_000796,2.337752646,"robots creating new robots in a dirty factory, blurred detail, sci-fi style"
+agiqa3k_sample_001094,1.958408052,"robots creating new robots in a dirty factory, blurred detail, sci-fi style"
+agiqa3k_sample_001390,3.506852145,"robots creating new robots in a dirty factory, blurred detail, sci-fi style"
+agiqa3k_sample_001688,2.772204703,"robots creating new robots in a dirty factory, blurred detail, sci-fi style"
+agiqa3k_sample_001988,2.936364145,"robots creating new robots in a dirty factory, blurred detail, sci-fi style"
+agiqa3k_sample_002288,3.547400398,"robots creating new robots in a dirty factory, blurred detail, sci-fi style"
+agiqa3k_sample_002588,2.467831921,"robots creating new robots in a dirty factory, blurred detail, sci-fi style"
+agiqa3k_sample_002888,2.531454291,"robots creating new robots in a dirty factory, blurred detail, sci-fi style"
+agiqa3k_sample_000210,0.534118347,"an astronaut meeting an alien lizard humanoid, warm color, anime style"
+agiqa3k_sample_000502,3.808121173,"an astronaut meeting an alien lizard humanoid, warm color, anime style"
+agiqa3k_sample_000800,1.474049467,"an astronaut meeting an alien lizard humanoid, warm color, anime style"
+agiqa3k_sample_001098,3.581040815,"an astronaut meeting an alien lizard humanoid, warm color, anime style"
+agiqa3k_sample_001394,3.167161119,"an astronaut meeting an alien lizard humanoid, warm color, anime style"
+agiqa3k_sample_001692,3.31387068,"an astronaut meeting an alien lizard humanoid, warm color, anime style"
+agiqa3k_sample_001992,2.965504258,"an astronaut meeting an alien lizard humanoid, warm color, anime style"
+agiqa3k_sample_002292,2.946511745,"an astronaut meeting an alien lizard humanoid, warm color, anime style"
+agiqa3k_sample_002592,2.828703007,"an astronaut meeting an alien lizard humanoid, warm color, anime style"
+agiqa3k_sample_002892,3.430465396,"an astronaut meeting an alien lizard humanoid, warm color, anime style"
+agiqa3k_sample_000214,1.459434787,"render of rivendell dreamy beautiful landscape, close-up, baroque style"
+agiqa3k_sample_000506,3.17765537,"render of rivendell dreamy beautiful landscape, close-up, baroque style"
+agiqa3k_sample_000804,1.226859661,"render of rivendell dreamy beautiful landscape, close-up, baroque style"
+agiqa3k_sample_001102,2.799688701,"render of rivendell dreamy beautiful landscape, close-up, baroque style"
+agiqa3k_sample_001398,3.646722598,"render of rivendell dreamy beautiful landscape, close-up, baroque style"
+agiqa3k_sample_001696,3.752111454,"render of rivendell dreamy beautiful landscape, close-up, baroque style"
+agiqa3k_sample_001996,3.398708221,"render of rivendell dreamy beautiful landscape, close-up, baroque style"
+agiqa3k_sample_002296,3.417262215,"render of rivendell dreamy beautiful landscape, close-up, baroque style"
+agiqa3k_sample_002596,3.696383698,"render of rivendell dreamy beautiful landscape, close-up, baroque style"
+agiqa3k_sample_002896,2.924247568,"render of rivendell dreamy beautiful landscape, close-up, baroque style"
+agiqa3k_sample_000219,0.863248694,"a brand logo of henry cavill as a catholic nun, HDR lighting, baroque style"
+agiqa3k_sample_000511,2.983770234,"a brand logo of henry cavill as a catholic nun, HDR lighting, baroque style"
+agiqa3k_sample_000809,1.791293517,"a brand logo of henry cavill as a catholic nun, HDR lighting, baroque style"
+agiqa3k_sample_001107,2.458299452,"a brand logo of henry cavill as a catholic nun, HDR lighting, baroque style"
+agiqa3k_sample_001403,2.880053469,"a brand logo of henry cavill as a catholic nun, HDR lighting, baroque style"
+agiqa3k_sample_001701,2.600700921,"a brand logo of henry cavill as a catholic nun, HDR lighting, baroque style"
+agiqa3k_sample_002001,2.817848923,"a brand logo of henry cavill as a catholic nun, HDR lighting, baroque style"
+agiqa3k_sample_002301,2.726102068,"a brand logo of henry cavill as a catholic nun, HDR lighting, baroque style"
+agiqa3k_sample_002601,2.856177525,"a brand logo of henry cavill as a catholic nun, HDR lighting, baroque style"
+agiqa3k_sample_002901,3.10230551,"a brand logo of henry cavill as a catholic nun, HDR lighting, baroque style"
+agiqa3k_sample_000220,0.775738154,"sparkling heart blue mana tree inside a marble, warm color, top view"
+agiqa3k_sample_000512,2.946511745,"sparkling heart blue mana tree inside a marble, warm color, top view"
+agiqa3k_sample_000810,1.710849874,"sparkling heart blue mana tree inside a marble, warm color, top view"
+agiqa3k_sample_001108,3.024436368,"sparkling heart blue mana tree inside a marble, warm color, top view"
+agiqa3k_sample_001404,3.102285456,"sparkling heart blue mana tree inside a marble, warm color, top view"
+agiqa3k_sample_001702,2.10471773,"sparkling heart blue mana tree inside a marble, warm color, top view"
+agiqa3k_sample_002002,3.1665648,"sparkling heart blue mana tree inside a marble, warm color, top view"
+agiqa3k_sample_002302,3.214232789,"sparkling heart blue mana tree inside a marble, warm color, top view"
+agiqa3k_sample_002602,2.395499044,"sparkling heart blue mana tree inside a marble, warm color, top view"
+agiqa3k_sample_002902,2.999704571,"sparkling heart blue mana tree inside a marble, warm color, top view"
+agiqa3k_sample_000222,0.653301426,"interior of cosmic highway created by the gods, cold color, top view"
+agiqa3k_sample_000514,1.726751061,"interior of cosmic highway created by the gods, cold color, top view"
+agiqa3k_sample_000812,1.389857248,"interior of cosmic highway created by the gods, cold color, top view"
+agiqa3k_sample_001110,3.094936968,"interior of cosmic highway created by the gods, cold color, top view"
+agiqa3k_sample_001406,3.410108325,"interior of cosmic highway created by the gods, cold color, top view"
+agiqa3k_sample_001704,3.114500264,"interior of cosmic highway created by the gods, cold color, top view"
+agiqa3k_sample_002004,3.094936968,"interior of cosmic highway created by the gods, cold color, top view"
+agiqa3k_sample_002304,2.943352484,"interior of cosmic highway created by the gods, cold color, top view"
+agiqa3k_sample_002604,3.239106761,"interior of cosmic highway created by the gods, cold color, top view"
+agiqa3k_sample_002904,2.689956442,"interior of cosmic highway created by the gods, cold color, top view"
+agiqa3k_sample_000223,1.389857248,"small group of nomads staying at ancient ruins, cold color, elevation view"
+agiqa3k_sample_000515,2.900809578,"small group of nomads staying at ancient ruins, cold color, elevation view"
+agiqa3k_sample_000813,2.011416275,"small group of nomads staying at ancient ruins, cold color, elevation view"
+agiqa3k_sample_001111,2.235402975,"small group of nomads staying at ancient ruins, cold color, elevation view"
+agiqa3k_sample_001407,3.031345691,"small group of nomads staying at ancient ruins, cold color, elevation view"
+agiqa3k_sample_001705,2.701605789,"small group of nomads staying at ancient ruins, cold color, elevation view"
+agiqa3k_sample_002005,2.557728222,"small group of nomads staying at ancient ruins, cold color, elevation view"
+agiqa3k_sample_002305,2.390596612,"small group of nomads staying at ancient ruins, cold color, elevation view"
+agiqa3k_sample_002605,2.957643834,"small group of nomads staying at ancient ruins, cold color, elevation view"
+agiqa3k_sample_002905,3.080115584,"small group of nomads staying at ancient ruins, cold color, elevation view"
+agiqa3k_sample_000224,0.778970376,"lovers being pulled apart across space and time, warm color, close-up"
+agiqa3k_sample_000516,2.54176312,"lovers being pulled apart across space and time, warm color, close-up"
+agiqa3k_sample_000814,0.791238626,"lovers being pulled apart across space and time, warm color, close-up"
+agiqa3k_sample_001112,2.75903949,"lovers being pulled apart across space and time, warm color, close-up"
+agiqa3k_sample_001408,3.1259885,"lovers being pulled apart across space and time, warm color, close-up"
+agiqa3k_sample_001706,2.354782696,"lovers being pulled apart across space and time, warm color, close-up"
+agiqa3k_sample_002006,1.482901598,"lovers being pulled apart across space and time, warm color, close-up"
+agiqa3k_sample_002306,2.379342601,"lovers being pulled apart across space and time, warm color, close-up"
+agiqa3k_sample_002606,1.472090597,"lovers being pulled apart across space and time, warm color, close-up"
+agiqa3k_sample_002906,2.965504258,"lovers being pulled apart across space and time, warm color, close-up"
+agiqa3k_sample_000227,0.970486009,"a sketch drawing of a hamster in a fruit basket, cold color, long-shot"
+agiqa3k_sample_000519,3.299094897,"a sketch drawing of a hamster in a fruit basket, cold color, long-shot"
+agiqa3k_sample_000817,2.258761363,"a sketch drawing of a hamster in a fruit basket, cold color, long-shot"
+agiqa3k_sample_001115,2.782294356,"a sketch drawing of a hamster in a fruit basket, cold color, long-shot"
+agiqa3k_sample_001411,2.641294027,"a sketch drawing of a hamster in a fruit basket, cold color, long-shot"
+agiqa3k_sample_001709,2.345378943,"a sketch drawing of a hamster in a fruit basket, cold color, long-shot"
+agiqa3k_sample_002009,3.068964724,"a sketch drawing of a hamster in a fruit basket, cold color, long-shot"
+agiqa3k_sample_002309,2.366720668,"a sketch drawing of a hamster in a fruit basket, cold color, long-shot"
+agiqa3k_sample_002609,2.66591587,"a sketch drawing of a hamster in a fruit basket, cold color, long-shot"
+agiqa3k_sample_002909,3.094936968,"a sketch drawing of a hamster in a fruit basket, cold color, long-shot"
+agiqa3k_sample_000234,0.755684059,"a mechanical human arm sticking out of the earth, cold color, soft lighting"
+agiqa3k_sample_000526,2.456699832,"a mechanical human arm sticking out of the earth, cold color, soft lighting"
+agiqa3k_sample_000824,0.205947714,"a mechanical human arm sticking out of the earth, cold color, soft lighting"
+agiqa3k_sample_001121,2.736797804,"a mechanical human arm sticking out of the earth, cold color, soft lighting"
+agiqa3k_sample_001417,3.453076131,"a mechanical human arm sticking out of the earth, cold color, soft lighting"
+agiqa3k_sample_001716,2.456239571,"a mechanical human arm sticking out of the earth, cold color, soft lighting"
+agiqa3k_sample_002016,3.079505301,"a mechanical human arm sticking out of the earth, cold color, soft lighting"
+agiqa3k_sample_002316,2.343118719,"a mechanical human arm sticking out of the earth, cold color, soft lighting"
+agiqa3k_sample_002616,2.885703528,"a mechanical human arm sticking out of the earth, cold color, soft lighting"
+agiqa3k_sample_002916,3.808121173,"a mechanical human arm sticking out of the earth, cold color, soft lighting"
+agiqa3k_sample_000247,0.726968261,"a saint noble high priestess pray for god in church, elevation view, HDR lighting"
+agiqa3k_sample_000538,2.218965969,"a saint noble high priestess pray for god in church, elevation view, HDR lighting"
+agiqa3k_sample_000837,0.59256494,"a saint noble high priestess pray for god in church, elevation view, HDR lighting"
+agiqa3k_sample_001133,1.739360402,"a saint noble high priestess pray for god in church, elevation view, HDR lighting"
+agiqa3k_sample_001429,3.280058289,"a saint noble high priestess pray for god in church, elevation view, HDR lighting"
+agiqa3k_sample_001729,2.971918712,"a saint noble high priestess pray for god in church, elevation view, HDR lighting"
+agiqa3k_sample_002029,3.057832635,"a saint noble high priestess pray for god in church, elevation view, HDR lighting"
+agiqa3k_sample_002329,2.75903949,"a saint noble high priestess pray for god in church, elevation view, HDR lighting"
+agiqa3k_sample_002629,2.891991441,"a saint noble high priestess pray for god in church, elevation view, HDR lighting"
+agiqa3k_sample_002929,2.740407521,"a saint noble high priestess pray for god in church, elevation view, HDR lighting"
+agiqa3k_sample_000249,0.826793192,"a female elven warrior wearing platinum breastplate, close-up, hyper detail"
+agiqa3k_sample_000540,3.536641936,"a female elven warrior wearing platinum breastplate, close-up, hyper detail"
+agiqa3k_sample_000839,0.720093959,"a female elven warrior wearing platinum breastplate, close-up, hyper detail"
+agiqa3k_sample_001135,3.364639327,"a female elven warrior wearing platinum breastplate, close-up, hyper detail"
+agiqa3k_sample_001431,4.048514165,"a female elven warrior wearing platinum breastplate, close-up, hyper detail"
+agiqa3k_sample_001731,3.635603955,"a female elven warrior wearing platinum breastplate, close-up, hyper detail"
+agiqa3k_sample_002031,3.584646223,"a female elven warrior wearing platinum breastplate, close-up, hyper detail"
+agiqa3k_sample_002331,3.535787107,"a female elven warrior wearing platinum breastplate, close-up, hyper detail"
+agiqa3k_sample_002631,3.797711871,"a female elven warrior wearing platinum breastplate, close-up, hyper detail"
+agiqa3k_sample_002931,3.750701609,"a female elven warrior wearing platinum breastplate, close-up, hyper detail"
+agiqa3k_sample_000255,1.152883399,"magician god holding a divine staff character design, long-shot, HDR lighting"
+agiqa3k_sample_000546,2.706378634,"magician god holding a divine staff character design, long-shot, HDR lighting"
+agiqa3k_sample_000845,1.03178009,"magician god holding a divine staff character design, long-shot, HDR lighting"
+agiqa3k_sample_001141,3.153995905,"magician god holding a divine staff character design, long-shot, HDR lighting"
+agiqa3k_sample_001437,3.478508951,"magician god holding a divine staff character design, long-shot, HDR lighting"
+agiqa3k_sample_001737,3.118812912,"magician god holding a divine staff character design, long-shot, HDR lighting"
+agiqa3k_sample_002037,2.089340898,"magician god holding a divine staff character design, long-shot, HDR lighting"
+agiqa3k_sample_002337,3.10450053,"magician god holding a divine staff character design, long-shot, HDR lighting"
+agiqa3k_sample_002637,3.102285456,"magician god holding a divine staff character design, long-shot, HDR lighting"
+agiqa3k_sample_002937,3.050789396,"magician god holding a divine staff character design, long-shot, HDR lighting"
+agiqa3k_sample_000265,0.57602485,"a blue anatomically correct human brain made of metal, warm color, long-shot, anime style"
+agiqa3k_sample_000556,2.885036013,"a blue anatomically correct human brain made of metal, warm color, long-shot, anime style"
+agiqa3k_sample_000855,1.232688407,"a blue anatomically correct human brain made of metal, warm color, long-shot, anime style"
+agiqa3k_sample_001151,2.271216891,"a blue anatomically correct human brain made of metal, warm color, long-shot, anime style"
+agiqa3k_sample_001447,2.808425637,"a blue anatomically correct human brain made of metal, warm color, long-shot, anime style"
+agiqa3k_sample_001747,3.048674194,"a blue anatomically correct human brain made of metal, warm color, long-shot, anime style"
+agiqa3k_sample_002047,2.295092835,"a blue anatomically correct human brain made of metal, warm color, long-shot, anime style"
+agiqa3k_sample_002347,2.438348501,"a blue anatomically correct human brain made of metal, warm color, long-shot, anime style"
+agiqa3k_sample_002647,3.033904884,"a blue anatomically correct human brain made of metal, warm color, long-shot, anime style"
+agiqa3k_sample_002947,2.616801603,"a blue anatomically correct human brain made of metal, warm color, long-shot, anime style"
+agiqa3k_sample_000276,0.530505137,"portrait photo still of a spooky scarecrow holding a gift, top view, close-up, sci-fi style"
+agiqa3k_sample_000566,3.197097634,"portrait photo still of a spooky scarecrow holding a gift, top view, close-up, sci-fi style"
+agiqa3k_sample_000866,0.44196185,"portrait photo still of a spooky scarecrow holding a gift, top view, close-up, sci-fi style"
+agiqa3k_sample_001162,3.10133505,"portrait photo still of a spooky scarecrow holding a gift, top view, close-up, sci-fi style"
+agiqa3k_sample_001458,3.307507387,"portrait photo still of a spooky scarecrow holding a gift, top view, close-up, sci-fi style"
+agiqa3k_sample_001758,3.249433797,"portrait photo still of a spooky scarecrow holding a gift, top view, close-up, sci-fi style"
+agiqa3k_sample_002058,3.075619946,"portrait photo still of a spooky scarecrow holding a gift, top view, close-up, sci-fi style"
+agiqa3k_sample_002358,3.483126252,"portrait photo still of a spooky scarecrow holding a gift, top view, close-up, sci-fi style"
+agiqa3k_sample_002658,3.024436368,"portrait photo still of a spooky scarecrow holding a gift, top view, close-up, sci-fi style"
+agiqa3k_sample_002958,3.348349994,"portrait photo still of a spooky scarecrow holding a gift, top view, close-up, sci-fi style"
+agiqa3k_sample_000278,1.146784292,"dark grey skinned female goblin with an oversized red axe, elevation view, close-up, abstract style"
+agiqa3k_sample_000568,2.963619274,"dark grey skinned female goblin with an oversized red axe, elevation view, close-up, abstract style"
+agiqa3k_sample_000868,1.363526821,"dark grey skinned female goblin with an oversized red axe, elevation view, close-up, abstract style"
+agiqa3k_sample_001164,2.69321342,"dark grey skinned female goblin with an oversized red axe, elevation view, close-up, abstract style"
+agiqa3k_sample_001460,2.628670045,"dark grey skinned female goblin with an oversized red axe, elevation view, close-up, abstract style"
+agiqa3k_sample_001760,1.289002558,"dark grey skinned female goblin with an oversized red axe, elevation view, close-up, abstract style"
+agiqa3k_sample_002060,2.139899198,"dark grey skinned female goblin with an oversized red axe, elevation view, close-up, abstract style"
+agiqa3k_sample_002360,1.111229725,"dark grey skinned female goblin with an oversized red axe, elevation view, close-up, abstract style"
+agiqa3k_sample_002660,1.271370324,"dark grey skinned female goblin with an oversized red axe, elevation view, close-up, abstract style"
+agiqa3k_sample_002960,2.714341389,"dark grey skinned female goblin with an oversized red axe, elevation view, close-up, abstract style"
+agiqa3k_sample_000279,0.686697692,"table with everything ready for 5 o'clock at flower garden, elevation view, long-shot, baroque style"
+agiqa3k_sample_000569,3.250130605,"table with everything ready for 5 o'clock at flower garden, elevation view, long-shot, baroque style"
+agiqa3k_sample_000869,1.474049467,"table with everything ready for 5 o'clock at flower garden, elevation view, long-shot, baroque style"
+agiqa3k_sample_001165,2.243796519,"table with everything ready for 5 o'clock at flower garden, elevation view, long-shot, baroque style"
+agiqa3k_sample_001461,2.247340947,"table with everything ready for 5 o'clock at flower garden, elevation view, long-shot, baroque style"
+agiqa3k_sample_001761,2.36794927,"table with everything ready for 5 o'clock at flower garden, elevation view, long-shot, baroque style"
+agiqa3k_sample_002061,2.714341389,"table with everything ready for 5 o'clock at flower garden, elevation view, long-shot, baroque style"
+agiqa3k_sample_002361,3.10133505,"table with everything ready for 5 o'clock at flower garden, elevation view, long-shot, baroque style"
+agiqa3k_sample_002661,2.983770234,"table with everything ready for 5 o'clock at flower garden, elevation view, long-shot, baroque style"
+agiqa3k_sample_002961,2.958190852,"table with everything ready for 5 o'clock at flower garden, elevation view, long-shot, baroque style"
+agiqa3k_sample_000284,0.838644715,"portrait of beautiful female supermodel wearing olive dress, top view, soft lighting, baroque style"
+agiqa3k_sample_000574,3.149691545,"portrait of beautiful female supermodel wearing olive dress, top view, soft lighting, baroque style"
+agiqa3k_sample_000874,1.073086947,"portrait of beautiful female supermodel wearing olive dress, top view, soft lighting, baroque style"
+agiqa3k_sample_001170,2.798535131,"portrait of beautiful female supermodel wearing olive dress, top view, soft lighting, baroque style"
+agiqa3k_sample_001466,3.047185079,"portrait of beautiful female supermodel wearing olive dress, top view, soft lighting, baroque style"
+agiqa3k_sample_001766,3.311978472,"portrait of beautiful female supermodel wearing olive dress, top view, soft lighting, baroque style"
+agiqa3k_sample_002066,2.69074642,"portrait of beautiful female supermodel wearing olive dress, top view, soft lighting, baroque style"
+agiqa3k_sample_002366,3.071061023,"portrait of beautiful female supermodel wearing olive dress, top view, soft lighting, baroque style"
+agiqa3k_sample_002666,1.94279623,"portrait of beautiful female supermodel wearing olive dress, top view, soft lighting, baroque style"
+agiqa3k_sample_002966,3.075619946,"portrait of beautiful female supermodel wearing olive dress, top view, soft lighting, baroque style"
+agiqa3k_sample_000285,0.282183064,"portrait of an aesthetic kawaii goth woman with long dreads, top view, HDR lighting, anime style"
+agiqa3k_sample_000575,2.71557697,"portrait of an aesthetic kawaii goth woman with long dreads, top view, HDR lighting, anime style"
+agiqa3k_sample_000875,1.051972114,"portrait of an aesthetic kawaii goth woman with long dreads, top view, HDR lighting, anime style"
+agiqa3k_sample_001171,2.935379657,"portrait of an aesthetic kawaii goth woman with long dreads, top view, HDR lighting, anime style"
+agiqa3k_sample_001467,3.358399036,"portrait of an aesthetic kawaii goth woman with long dreads, top view, HDR lighting, anime style"
+agiqa3k_sample_001767,0.812315573,"portrait of an aesthetic kawaii goth woman with long dreads, top view, HDR lighting, anime style"
+agiqa3k_sample_002067,2.245596149,"portrait of an aesthetic kawaii goth woman with long dreads, top view, HDR lighting, anime style"
+agiqa3k_sample_002367,2.429909143,"portrait of an aesthetic kawaii goth woman with long dreads, top view, HDR lighting, anime style"
+agiqa3k_sample_002667,2.49210202,"portrait of an aesthetic kawaii goth woman with long dreads, top view, HDR lighting, anime style"
+agiqa3k_sample_002967,2.86290332,"portrait of an aesthetic kawaii goth woman with long dreads, top view, HDR lighting, anime style"
+agiqa3k_sample_000288,0.931603649,"a beautiful painting of old golden samovars of russian empire, close-up, blurred detail, abstract style"
+agiqa3k_sample_000578,2.784549692,"a beautiful painting of old golden samovars of russian empire, close-up, blurred detail, abstract style"
+agiqa3k_sample_000878,0.537282046,"a beautiful painting of old golden samovars of russian empire, close-up, blurred detail, abstract style"
+agiqa3k_sample_001174,3.10230551,"a beautiful painting of old golden samovars of russian empire, close-up, blurred detail, abstract style"
+agiqa3k_sample_001470,3.374870467,"a beautiful painting of old golden samovars of russian empire, close-up, blurred detail, abstract style"
+agiqa3k_sample_001770,2.474162417,"a beautiful painting of old golden samovars of russian empire, close-up, blurred detail, abstract style"
+agiqa3k_sample_002070,3.054879367,"a beautiful painting of old golden samovars of russian empire, close-up, blurred detail, abstract style"
+agiqa3k_sample_002370,3.238617735,"a beautiful painting of old golden samovars of russian empire, close-up, blurred detail, abstract style"
+agiqa3k_sample_002670,3.238617735,"a beautiful painting of old golden samovars of russian empire, close-up, blurred detail, abstract style"
+agiqa3k_sample_002970,3.116693004,"a beautiful painting of old golden samovars of russian empire, close-up, blurred detail, abstract style"

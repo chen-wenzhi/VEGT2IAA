@@ -1,0 +1,12 @@
+Verify the image by filling only the null values in the JSON template.
+
+Rules:
+1. Output only valid, clean JSON, with no code fences.
+2. Strictly preserve the template structure without any modifications; only replace each null with the number 0 or 1, do not use strings or booleans, do not add/rename/remove/expand/infer any keys, and keep empty sections exactly `{}`.
+3. For `_exist`, output 1 only if the entity is visible in the image; otherwise output 0 and all clauses under that entity must be 0.
+4. For entity and global clauses, output 1 only when there is clear visual evidence that the clause is satisfied; otherwise output 0.
+5. For negative clauses, output 1 if the prohibited content does not appear; output 0 if it appears.
+
+Verification JSON template:
+
+{{VERIFICATION_TEMPLATE_JSON}}
